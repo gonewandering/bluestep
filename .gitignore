@@ -1,0 +1,21 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# KiCad: lock files and per-user window state
+~*.lck
+*.kicad_prl
+
+# Freerouting binaries, about 129 MB: download them as described in README.md.
+# The checksum list is kept so a download can be verified.
+tools/freerouting/*
+!tools/freerouting/*-checksums.txt
+
+# Intermediate boards and logs from the routing attempts. They stay on disk; only the
+# board as it was reviewed (docs/design-review.md) is kept in the repository.
+hardware/kicad/runs/*
+!hardware/kicad/runs/routed_v3_before_review_fixes.kicad_pcb
