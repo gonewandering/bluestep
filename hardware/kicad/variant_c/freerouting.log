@@ -1,0 +1,123 @@
+2026-11-23 17:17:33.521 INFO   Freerouting v2.5.0 (build-date: 2026-10-05)
+2026-11-23 17:17:33.796 INFO   Hardware: 10 CPU cores, 369 CPU score, 8192 MB RAM
+2026-11-23 17:17:33.797 WARN   GUI is disabled and you don't have a console available, so the only feedback from Freerouting is in the log.
+2026-11-23 17:17:35.082 INFO   [BD575B\8F32F9] Loading board file 'bt-step-c.dsn'...
+2026-11-23 17:17:35.148 INFO   Layer 'In1.Cu' contains a power plane / large copper pour covering >=30% of the board; associated net(s) configured for plane routing.
+2026-11-23 17:17:35.148 INFO   Layer 'In2.Cu' contains a power plane / large copper pour covering >=30% of the board; associated net(s) configured for plane routing.
+2026-11-23 17:17:35.171 INFO   [BD575B\8F32F9] Job 'BD575B\8F32F9' started at 2026-11-24T01:17:35.171378Z.
+2026-11-23 17:17:35.249 WARN   Design Warning: Board has 27 pre-existing clearance violation(s) in the loaded design (before routing):
+  - 27 unfixable violation(s) (cannot be resolved by Freerouting):
+      * 4 pin-to-pin clearance violations:
+          - J2.B4A9 [net VBUS_OUT] <-> J2.B1A12 [net GND]
+          - J2.A4B9 [net VBUS_OUT] <-> J2.A1B12 [net GND]
+          - J1.B4A9 [net VBUS_IN] <-> J1.B1A12 [net GND]
+          - J1.A4B9 [net VBUS_IN] <-> J1.A1B12 [net GND]
+      * 23 fixed trace/via clearance violations (first 5 shown):
+          - U4.11 [net GND] <-> FixedVia#785 [net GND]
+          - U1.65 [net GND] <-> FixedVia#779 [net GND]
+          - U1.64 [net GND] <-> FixedVia#775 [net GND]
+          - U1.63 [net GND] <-> FixedVia#778 [net GND]
+          - U1.62 [net GND] <-> FixedVia#777 [net GND]
+          ... and 18 more
+  - 0 potentially fixable violations
+Notice: Freerouting does not modify component placement, board outlines, or fixed items.
+Resolving these 27 unfixable violation(s) is the responsibility of the board author in their EDA tool (e.g. KiCad).
+2026-11-23 17:17:35.281 INFO   [BD575B\8F32F9] Pipeline thread limits: autorouter pass is single-threaded, optimizer.max_threads=9.
+2026-11-23 17:17:35.350 INFO   [BD575B\8F32F9] Fanout stage started on board 'b8917b4ecf1d52dcd827304acf0101f5' with 289 of 320 SMD pins needing fanout (0 already connected, 31 netless).
+2026-11-23 17:17:42.555 INFO   [BD575B\8F32F9] Fanout pass #1 on board 'd4252bc04da915750c20550076453ba8' completed in 7.16 seconds with 256 SMD pins fanouted, 6 not routed, 0 insert errors, +59 extra vias (0 SMD pins still to check in pass, ripup costs=100).
+2026-11-23 17:17:46.052 INFO   [BD575B\8F32F9] Fanout pass #2 on board 'c56f30274aaadd0af7a21ee4c00b3018' completed in 3.48 seconds with 86 SMD pins fanouted, 8 not routed, 0 insert errors, +13 extra vias (0 SMD pins still to check in pass, ripup costs=200).
+2026-11-23 17:17:48.848 INFO   [BD575B\8F32F9] Fanout pass #3 on board '3ee6202eb7c338d995a59718268b9063' completed in 2.78 seconds with 58 SMD pins fanouted, 7 not routed, 0 insert errors, +6 extra vias (0 SMD pins still to check in pass, ripup costs=300).
+2026-11-23 17:17:51.115 INFO   [BD575B\8F32F9] Fanout pass #4 on board 'ff3191d5856bf0f33cdd5d5198720b4a' completed in 2.25 seconds with 47 SMD pins fanouted, 6 not routed, 0 insert errors, +7 extra vias (0 SMD pins still to check in pass, ripup costs=400).
+2026-11-23 17:17:53.353 INFO   [BD575B\8F32F9] Fanout pass #5 on board 'f44ec9f5d880cf152f24e22af5cdd68b' completed in 2.23 seconds with 41 SMD pins fanouted, 6 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=500).
+2026-11-23 17:17:55.277 INFO   [BD575B\8F32F9] Fanout pass #6 on board 'f7b2d17651f780199e7bb1daca8df91a' completed in 1.91 seconds with 45 SMD pins fanouted, 6 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=600).
+2026-11-23 17:17:56.721 INFO   [BD575B\8F32F9] Fanout pass #7 on board '049c4889dd9ea8dce49ccffa7f3b14b1' completed in 1.43 seconds with 37 SMD pins fanouted, 6 not routed, 0 insert errors, +1 extra via (0 SMD pins still to check in pass, ripup costs=700).
+2026-11-23 17:17:58.115 INFO   [BD575B\8F32F9] Fanout pass #8 on board 'e67849235b71a3f953ad72bea99f1b1a' completed in 1.38 seconds with 34 SMD pins fanouted, 6 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=800).
+2026-11-23 17:17:59.557 INFO   [BD575B\8F32F9] Fanout pass #9 on board 'ae706664f96e4b69a5a5f91d18eb6f3a' completed in 1.43 seconds with 35 SMD pins fanouted, 6 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=900).
+2026-11-23 17:18:00.951 INFO   [BD575B\8F32F9] Fanout pass #10 on board '7efce8ae67cc38c2e0f0669c942ab42b' completed in 1.38 seconds with 33 SMD pins fanouted, 6 not routed, 0 insert errors, +3 extra vias (0 SMD pins still to check in pass, ripup costs=1000).
+2026-11-23 17:18:02.347 INFO   [BD575B\8F32F9] Fanout pass #11 on board '4b0bc89d00f5f976e92c6a5d4da66e70' completed in 1.38 seconds with 34 SMD pins fanouted, 6 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=1100).
+2026-11-23 17:18:03.772 INFO   [BD575B\8F32F9] Fanout pass #12 on board 'a72e930ad4bb7e44eef683b427364601' completed in 1.41 seconds with 36 SMD pins fanouted, 6 not routed, 0 insert errors, +2 extra vias (0 SMD pins still to check in pass, ripup costs=1200).
+2026-11-23 17:18:05.403 INFO   [BD575B\8F32F9] Fanout pass #13 on board '765829fe2428c6ce75f992aa413eb655' completed in 1.62 seconds with 34 SMD pins fanouted, 6 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=1300).
+2026-11-23 17:18:06.709 INFO   [BD575B\8F32F9] Fanout pass #14 on board 'afb64c73088f8b3c984f18f5a7f74e05' completed in 1.29 seconds with 32 SMD pins fanouted, 6 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=1400).
+2026-11-23 17:18:08.093 INFO   [BD575B\8F32F9] Fanout pass #15 on board '506c1d26da7ce43eba1d58eb1c28c185' completed in 1.37 seconds with 33 SMD pins fanouted, 6 not routed, 0 insert errors, +2 extra vias (0 SMD pins still to check in pass, ripup costs=1500).
+2026-11-23 17:18:09.433 INFO   [BD575B\8F32F9] Fanout pass #16 on board '31ab8217c4e2ff993484f8577fb5a3a2' completed in 1.33 seconds with 32 SMD pins fanouted, 6 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=1600).
+2026-11-23 17:18:10.772 INFO   [BD575B\8F32F9] Fanout pass #17 on board 'ec5d43d5b1bffe28216b798d3337fd8e' completed in 1.33 seconds with 32 SMD pins fanouted, 7 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=1700).
+2026-11-23 17:18:12.175 INFO   [BD575B\8F32F9] Fanout pass #18 on board '0a283cc28065e03cae0c6e7f6c212a76' completed in 1.39 seconds with 39 SMD pins fanouted, 6 not routed, 0 insert errors, +1 extra via (0 SMD pins still to check in pass, ripup costs=1800).
+2026-11-23 17:18:13.726 INFO   [BD575B\8F32F9] Fanout pass #19 on board '4a5628f7e18eecaf555008a6860b6652' completed in 1.54 seconds with 44 SMD pins fanouted, 4 not routed, 0 insert errors, +3 extra vias (0 SMD pins still to check in pass, ripup costs=1900).
+2026-11-23 17:18:15.107 INFO   [BD575B\8F32F9] Fanout pass #20 on board '4e770f888724aa6483105abe4e49c7a5' completed in 1.37 seconds with 40 SMD pins fanouted, 7 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=2000).
+2026-11-23 17:18:15.212 INFO   [BD575B\8F32F9] Fanout stage completed: started with 289 total SMD pins, completed in 39.83 seconds, escaped pins: 264/289 (91.3%), using 39.42 total CPU seconds, 29.33 GB total allocated, and 252.1 MB peak heap usage.
+2026-11-23 17:18:15.557 INFO   [BD575B\8F32F9] Auto-routing stage started on board '4e770f888724aa6483105abe4e49c7a5' with baseline score 675.25 for 57 unrouted items.
+2026-11-23 17:18:33.777 INFO   [BD575B\8F32F9] Auto-routing pass #1 on board '4e770f888724aa6483105abe4e49c7a5' was completed in 18.09 seconds with score 839.79 (28 unrouted and 27 violations), using 57.54 CPU seconds and the job allocated 49.67 GB of memory so far.
+2026-11-23 17:18:47.004 INFO   [BD575B\8F32F9] Auto-routing pass #2 on board 'ecb5affe09c2bf3738d04308a9bea942' was completed in 13.10 seconds with score 754.68 (43 unrouted and 27 violations), using 70.50 CPU seconds and the job allocated 63.63 GB of memory so far.
+2026-11-23 17:19:02.187 INFO   [BD575B\8F32F9] Auto-routing pass #3 on board '6e69af8f25cb8780a7bb7b1865398b04' was completed in 15.06 seconds with score 794.40 (36 unrouted and 27 violations), using 85.44 CPU seconds and the job allocated 79.27 GB of memory so far.
+2026-11-23 17:19:15.294 INFO   [BD575B\8F32F9] Auto-routing pass #4 on board '39aa13490cf1b99e539ed6db6887b103' was completed in 12.98 seconds with score 777.37 (39 unrouted and 27 violations), using 98.40 CPU seconds and the job allocated 93.20 GB of memory so far.
+2026-11-23 17:19:27.621 INFO   [BD575B\8F32F9] Auto-routing pass #5 on board '602210342ca61ae2eea148feb6f0227e' was completed in 12.20 seconds with score 811.42 (33 unrouted and 27 violations), using 111.38 CPU seconds and the job allocated 106.85 GB of memory so far.
+2026-11-23 17:19:37.778 INFO   [BD575B\8F32F9] Auto-routing pass #6 on board '9a20353f419b01cc79de6445da8feb85' was completed in 10.03 seconds with score 771.70 (40 unrouted and 27 violations), using 121.35 CPU seconds and the job allocated 117.51 GB of memory so far.
+2026-11-23 17:19:46.555 INFO   [BD575B\8F32F9] Auto-routing pass #7 on board '516e957c14adef93ab94bf2043be1109' was completed in 8.65 seconds with score 817.09 (32 unrouted and 27 violations), using 129.33 CPU seconds and the job allocated 126.04 GB of memory so far.
+2026-11-23 17:19:55.909 INFO   [BD575B\8F32F9] Auto-routing pass #8 on board 'ecb5affe09c2bf3738d04308a9bea942' was completed in 0.00 seconds with score 839.79 (28 unrouted and 27 violations), using 139.30 CPU seconds and the job allocated 136.85 GB of memory so far.
+2026-11-23 17:20:07.868 INFO   [BD575B\8F32F9] Auto-routing pass #9 on board 'ecb5affe09c2bf3738d04308a9bea942' was completed in 11.95 seconds with score 777.37 (39 unrouted and 27 violations), using 151.25 CPU seconds and the job allocated 149.75 GB of memory so far.
+2026-11-23 17:20:22.882 INFO   [BD575B\8F32F9] Auto-routing pass #10 on board '8703b18a6e27bc44362006d2c4df27b0' was completed in 14.89 seconds with score 811.42 (33 unrouted and 27 violations), using 166.08 CPU seconds and the job allocated 166.20 GB of memory so far.
+2026-11-23 17:20:38.840 INFO   [BD575B\8F32F9] Auto-routing pass #11 on board 'f25e7c85d8b78d3a321dfe23e0cd7699' was completed in 15.71 seconds with score 771.70 (40 unrouted and 27 violations), using 181.02 CPU seconds and the job allocated 182.91 GB of memory so far.
+2026-11-23 17:20:54.675 INFO   [BD575B\8F32F9] Auto-routing pass #12 on board 'ecb5affe09c2bf3738d04308a9bea942' was completed in 0.00 seconds with score 839.79 (28 unrouted and 27 violations), using 197.00 CPU seconds and the job allocated 200.29 GB of memory so far.
+2026-11-23 17:21:06.560 INFO   [BD575B\8F32F9] Auto-routing pass #13 on board 'ecb5affe09c2bf3738d04308a9bea942' was completed in 11.88 seconds with score 777.37 (39 unrouted and 27 violations), using 209.00 CPU seconds and the job allocated 213.61 GB of memory so far.
+2026-11-23 17:21:21.241 INFO   [BD575B\8F32F9] Auto-routing pass #14 on board '5b82e338e63df6e4c4b9737bf42d1722' was completed in 14.56 seconds with score 811.42 (33 unrouted and 27 violations), using 224.00 CPU seconds and the job allocated 230.97 GB of memory so far.
+2026-11-23 17:21:35.611 INFO   [BD575B\8F32F9] Auto-routing pass #15 on board '0f97d5109abc5eeb077c35b8d25076e4' was completed in 14.24 seconds with score 766.03 (41 unrouted and 27 violations), using 238.03 CPU seconds and the job allocated 248.03 GB of memory so far.
+2026-11-23 17:21:51.415 INFO   [BD575B\8F32F9] Auto-routing pass #16 on board 'ecb5affe09c2bf3738d04308a9bea942' was completed in 0.00 seconds with score 839.79 (28 unrouted and 27 violations), using 254.03 CPU seconds and the job allocated 266.78 GB of memory so far.
+2026-11-23 17:22:03.311 INFO   [BD575B\8F32F9] Auto-routing pass #17 on board 'ecb5affe09c2bf3738d04308a9bea942' was completed in 11.89 seconds with score 777.37 (39 unrouted and 27 violations), using 265.01 CPU seconds and the job allocated 279.58 GB of memory so far.
+2026-11-23 17:22:18.605 INFO   [BD575B\8F32F9] Auto-routing pass #18 on board 'f283f8a6b76ed3c2197f828dd077e936' was completed in 15.17 seconds with score 811.42 (33 unrouted and 27 violations), using 281.00 CPU seconds and the job allocated 297.60 GB of memory so far.
+2026-11-23 17:22:18.619 INFO   [BD575B\8F32F9] The router's best score (839.79) has not improved by more than 0.5 points since pass #8. Stopping the auto-router after 18 passes (28 items still unconnected).
+The following connections could not be routed -- please review your design (e.g. check pad clearances, trace width rules, and available routing space):
+  Net 'GND' (1 unrouted connection):
+    - C19-2  ->  U6-8
+  Net 'VBUS_IN' (6 unrouted connections):
+    - C3-1  ->  via
+    - C1-1  ->  via
+    - via  ->  U4-8
+    - U5-3  ->  C3-1
+    - R10-1  ->  U6-5
+    - D1-1  ->  C1-1
+  Net 'VMOT' (11 unrouted connections):
+    - U2-21  ->  U2-20
+    - U2-20  ->  U2-17
+    - U2-21  ->  U2-24
+    - C15-2  ->  C18-1
+    - C16-1  ->  C15-2
+    - U2-21  ->  C17-1
+    - C16-1  ->  U2-17
+    - C19-1  ->  U6-6
+    - C19-1  ->  U2-24
+    - R14-1  ->  U6-6
+    - C15-2  ->  C10-1
+  Net 'TMC_CPI' (1 unrouted connection):
+    - U2-14  ->  C14-1
+  Net 'TMC_CPO' (1 unrouted connection):
+    - C14-2  ->  U2-15
+  Net 'TMC_CSN' (1 unrouted connection):
+    - U2-26  ->  U1-14
+  Net 'MOT_B1' (1 unrouted connection):
+    - U2-18  ->  J3-3
+  Net 'MOT_B2' (1 unrouted connection):
+    - J3-4  ->  U2-19
+  Net 'TMC_DIAG0' (1 unrouted connection):
+    - U1-12  ->  U2-11
+  Net 'TMC_SLEEPN' (1 unrouted connection):
+    - U2-25  ->  R21-2
+  Net 'SPI_MOSI' (1 unrouted connection):
+    - U2-28  ->  U1-15
+  Net 'CC1_IN' (1 unrouted connection):
+    - U4-7  ->  J1-A5
+  Net 'VBUS_OUT' (2 unrouted connections):
+    - U7-6  ->  R41-1
+    - C25-1  ->  J2-B4A9
+  Net 'VBUS_SNS' (1 unrouted connection):
+    - U1-5  ->  R5-2
+  Net 'PD_PGn' (1 unrouted connection):
+    - U1-19  ->  U4-10
+  Net 'OUT_FLTn' (1 unrouted connection):
+    - U7-4  ->  U1-20
+  Net 'OUT_ILM' (1 unrouted connection):
+    - R36-1  ->  U7-9
+2026-11-23 17:22:19.207 INFO   [BD575B\8F32F9] Auto-routing stage completed: started with 212 unrouted nets, completed in 283.81 seconds, final score: 839.79 (28 unrouted and 27 violations), using 281.00 total CPU seconds, 297.60 GB total allocated, and 453.6 MB peak heap usage.
+2026-11-23 17:22:19.323 INFO   [BD575B\8F32F9] Skipping optimization stage: the board has 28 unrouted connection(s) (optimizer only runs on completely routed boards).
+2026-11-23 17:22:19.343 INFO   [BD575B\8F32F9] Job 'BD575B\8F32F9' finished with state: COMPLETED (elapsed: 4 minutes 44.17 seconds, finished at UTC: 2026-11-24T01:22:19.342444Z).
+2026-11-23 17:22:19.386 INFO   Saving output file '/Users/lindsay/Projects/bt-step/hardware/kicad/variant_c/bt-step-c.ses' (SES)...
+2026-11-23 17:22:19.387 INFO   Successfully saved output file '/Users/lindsay/Projects/bt-step/hardware/kicad/variant_c/bt-step-c.ses' (82844 bytes).

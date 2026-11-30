@@ -1,0 +1,111 @@
+2026-11-23 20:19:00.875 INFO   Freerouting v2.5.0 (build-date: 2026-10-05)
+2026-11-23 20:19:01.141 INFO   Hardware: 10 CPU cores, 374 CPU score, 8192 MB RAM
+2026-11-23 20:19:01.143 WARN   GUI is disabled and you don't have a console available, so the only feedback from Freerouting is in the log.
+2026-11-23 20:19:02.449 INFO   [9C771D\5AEE25] Loading board file 'bt-step.r2.dsn'...
+2026-11-23 20:19:02.589 WARN   Power-plane validation failed:
+- Dedicated power layer 'In2.Cu' has overlapping conduction areas: Area (ID 5, Net(s): [VBUS_OUT]) and Area (ID 4, Net(s): [VMOT]) overlap.
+- Dedicated power layer 'In2.Cu' has overlapping conduction areas: Area (ID 5, Net(s): [VBUS_OUT]) and Area (ID 3, Net(s): [VBUS_IN]) overlap.
+
+Proper Definition and Best Practices for Power Planes:
+1. What Belongs on a Power Plane:
+   - Solid Copper Pours: A single, uninterrupted sheet of copper assigned to one voltage (e.g., +3.3V).
+   - Split Planes: Multiple distinct voltage zones divided by thin isolation gaps (puzzle pieces).
+   - Vias and Anti-Pads: Plated holes passing through the board, surrounded by circular voids (anti-pads) to prevent shorting.
+   - Thermal Reliefs: Spoked connections for vias or pins that connect to the plane, facilitating soldering.
+2. Why Signal Wires/Traces are Banned:
+   - Destroyed Return Paths: High-speed signals on adjacent layers couple to the solid plane below/above as return paths. Crossing a trace gap detours return currents, causing severe EMI and signal integrity issues.
+   - Compromised Power Delivery: Power planes should provide the lowest impedance path. Routing traces chops up the copper, creating bottleneck restrictions and voltage drops.
+
+2026-11-23 20:19:02.599 INFO   [9C771D\5AEE25] Job '9C771D\5AEE25' started at 2026-11-24T04:19:02.598649Z.
+2026-11-23 20:19:02.785 WARN   Design Warning: Board has 66 pre-existing clearance violation(s) in the loaded design (before routing):
+  - 66 unfixable violation(s) (cannot be resolved by Freerouting):
+      * 4 pin-to-pin clearance violations:
+          - J1.B4A9 [net VBUS_IN] <-> J1.B1A12 [net GND]
+          - J1.A4B9 [net VBUS_IN] <-> J1.A1B12 [net GND]
+          - J2.B4A9 [net VBUS_OUT] <-> J2.B1A12 [net GND]
+          - J2.A4B9 [net VBUS_OUT] <-> J2.A1B12 [net GND]
+      * 62 fixed trace/via clearance violations (first 5 shown):
+          - FixedVia#1411 [net VBUS_OUT] <-> FixedVia#1406 [net VBUS_OUT]
+          - FixedVia#1411 [net VBUS_OUT] <-> FixedVia#1406 [net VBUS_OUT]
+          - FixedVia#1411 [net VBUS_OUT] <-> FixedVia#1406 [net VBUS_OUT]
+          - FixedVia#1411 [net VBUS_OUT] <-> FixedVia#1406 [net VBUS_OUT]
+          - FixedVia#1410 [net VBUS_OUT] <-> FixedVia#1408 [net VBUS_OUT]
+          ... and 57 more
+  - 0 potentially fixable violations
+Notice: Freerouting does not modify component placement, board outlines, or fixed items.
+Resolving these 66 unfixable violation(s) is the responsibility of the board author in their EDA tool (e.g. KiCad).
+2026-11-23 20:19:02.820 INFO   [9C771D\5AEE25] Pipeline thread limits: autorouter pass is single-threaded, optimizer.max_threads=9.
+2026-11-23 20:19:03.050 INFO   [9C771D\5AEE25] Fanout stage started on board 'c3f9803916048ec00905073d7ed7de3a' with 170 of 314 SMD pins needing fanout (113 already connected, 31 netless).
+2026-11-23 20:20:11.387 WARN   BasicBoard.normalizeTraces: reached 2000 iterations for net 'GND' — stopping to prevent hang. The board geometry for this net may be oscillating (split/combine cycle); traces are kept as-is and further normalization for this net is suppressed on this board candidate.
+2026-11-23 20:20:42.126 WARN   BasicBoard.normalizeTraces: reached 2000 iterations for net 'VBUS_IN' — stopping to prevent hang. The board geometry for this net may be oscillating (split/combine cycle); traces are kept as-is and further normalization for this net is suppressed on this board candidate.
+2026-11-23 20:20:42.503 INFO   [9C771D\5AEE25] Fanout pass #1 on board '6139224a7b32a017ab7d98fe78b77789' completed in 99.34 seconds with 42 SMD pins fanouted, 7 not routed, 0 insert errors, +4 extra vias (0 SMD pins still to check in pass, ripup costs=100).
+2026-11-23 20:20:43.087 INFO   [9C771D\5AEE25] Fanout pass #2 on board '8026033f5b545693453956595e73fbc2' completed in 0.57 seconds with 34 SMD pins fanouted, 2 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=200).
+2026-11-23 20:20:43.740 INFO   [9C771D\5AEE25] Fanout pass #3 on board 'ec4e585f997eb577e29308a536a0679f' completed in 0.64 seconds with 34 SMD pins fanouted, 2 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=300).
+2026-11-23 20:20:44.313 INFO   [9C771D\5AEE25] Fanout pass #4 on board '559813266c9e088ce4e4a4cca2c135bf' completed in 0.56 seconds with 34 SMD pins fanouted, 2 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=400).
+2026-11-23 20:20:44.948 INFO   [9C771D\5AEE25] Fanout pass #5 on board '324346a4cf898b1956b3be8d5e5a35bf' completed in 0.62 seconds with 34 SMD pins fanouted, 2 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=500).
+2026-11-23 20:20:44.948 INFO   Fanout stopped after 5 passes: no progress for 3 consecutive passes.
+2026-11-23 20:20:45.043 INFO   [9C771D\5AEE25] Fanout stage completed: started with 283 total SMD pins, completed in 101.90 seconds, escaped pins: 279/283 (98.6%), using 101.69 total CPU seconds, 67.20 GB total allocated, and 206.1 MB peak heap usage.
+2026-11-23 20:20:45.371 INFO   [9C771D\5AEE25] Auto-routing stage started on board '324346a4cf898b1956b3be8d5e5a35bf' with baseline score 862.09 for 23 unrouted items.
+2026-11-23 20:20:47.074 INFO   [9C771D\5AEE25] Auto-routing pass #1 on board '324346a4cf898b1956b3be8d5e5a35bf' was completed in 1.57 seconds with score 879.41 (20 unrouted and 66 violations), using 103.17 CPU seconds and the job allocated 68.26 GB of memory so far.
+2026-11-23 20:20:48.635 INFO   [9C771D\5AEE25] Auto-routing pass #2 on board '3200f7d822c3ea17fdff7b83a4bad738' was completed in 1.44 seconds with score 873.64 (21 unrouted and 66 violations), using 105.17 CPU seconds and the job allocated 69.93 GB of memory so far.
+2026-11-23 20:20:50.049 INFO   [9C771D\5AEE25] Auto-routing pass #3 on board 'fad94f3032ff81ebdfa703663df4cbd0' was completed in 1.30 seconds with score 867.86 (22 unrouted and 66 violations), using 106.17 CPU seconds and the job allocated 70.73 GB of memory so far.
+2026-11-23 20:20:51.289 INFO   [9C771D\5AEE25] Auto-routing pass #4 on board '25a37960a1b8b5927b58027b9d3295ab' was completed in 1.13 seconds with score 873.64 (21 unrouted and 66 violations), using 107.18 CPU seconds and the job allocated 71.52 GB of memory so far.
+2026-11-23 20:20:52.690 INFO   [9C771D\5AEE25] Auto-routing pass #5 on board '2860746fb42ffb1bbb406ab666603eb1' was completed in 1.29 seconds with score 867.86 (22 unrouted and 66 violations), using 109.18 CPU seconds and the job allocated 73.22 GB of memory so far.
+2026-11-23 20:20:53.994 INFO   [9C771D\5AEE25] Auto-routing pass #6 on board '920b33e5573fdeffde059b632a0a7b60' was completed in 1.19 seconds with score 873.64 (21 unrouted and 66 violations), using 110.18 CPU seconds and the job allocated 74.02 GB of memory so far.
+2026-11-23 20:20:55.311 INFO   [9C771D\5AEE25] Auto-routing pass #7 on board '6ba17adc47f3daf99fb9fa905bd372db' was completed in 1.21 seconds with score 873.64 (21 unrouted and 66 violations), using 111.18 CPU seconds and the job allocated 74.81 GB of memory so far.
+2026-11-23 20:20:56.753 INFO   [9C771D\5AEE25] Auto-routing pass #8 on board '3200f7d822c3ea17fdff7b83a4bad738' was completed in 0.00 seconds with score 879.41 (20 unrouted and 66 violations), using 113.18 CPU seconds and the job allocated 76.50 GB of memory so far.
+2026-11-23 20:22:16.316 WARN   BasicBoard.normalizeTraces: reached 2000 iterations for net 'GND' — stopping to prevent hang. The board geometry for this net may be oscillating (split/combine cycle); traces are kept as-is and further normalization for this net is suppressed on this board candidate.
+2026-11-23 20:22:17.530 INFO   [9C771D\5AEE25] Auto-routing pass #9 on board '3200f7d822c3ea17fdff7b83a4bad738' was completed in 80.76 seconds with score 873.64 (21 unrouted and 66 violations), using 193.45 CPU seconds and the job allocated 131.44 GB of memory so far.
+2026-11-23 20:22:18.983 INFO   [9C771D\5AEE25] Auto-routing pass #10 on board '6fa7175b623440e67cdbacb26f75648b' was completed in 1.34 seconds with score 867.86 (22 unrouted and 66 violations), using 195.46 CPU seconds and the job allocated 133.08 GB of memory so far.
+2026-11-23 20:22:20.644 INFO   [9C771D\5AEE25] Auto-routing pass #11 on board '4569328a8648cd5da6fccb3073e35714' was completed in 1.45 seconds with score 867.86 (22 unrouted and 66 violations), using 196.46 CPU seconds and the job allocated 133.95 GB of memory so far.
+2026-11-23 20:22:22.104 INFO   [9C771D\5AEE25] Auto-routing pass #12 on board '3200f7d822c3ea17fdff7b83a4bad738' was completed in 0.00 seconds with score 879.41 (20 unrouted and 66 violations), using 198.47 CPU seconds and the job allocated 135.61 GB of memory so far.
+2026-11-23 20:23:43.175 WARN   BasicBoard.normalizeTraces: reached 2000 iterations for net 'GND' — stopping to prevent hang. The board geometry for this net may be oscillating (split/combine cycle); traces are kept as-is and further normalization for this net is suppressed on this board candidate.
+2026-11-23 20:23:44.377 INFO   [9C771D\5AEE25] Auto-routing pass #13 on board '3200f7d822c3ea17fdff7b83a4bad738' was completed in 82.26 seconds with score 873.64 (21 unrouted and 66 violations), using 279.78 CPU seconds and the job allocated 190.15 GB of memory so far.
+2026-11-23 20:23:45.831 INFO   [9C771D\5AEE25] Auto-routing pass #14 on board 'f543ad461a5d6c7261ac8603dd2b51dc' was completed in 1.34 seconds with score 867.86 (22 unrouted and 66 violations), using 281.79 CPU seconds and the job allocated 191.89 GB of memory so far.
+2026-11-23 20:23:47.274 INFO   [9C771D\5AEE25] Auto-routing pass #15 on board '3a8fae882e58748b1c072c2776681dc2' was completed in 1.33 seconds with score 867.86 (22 unrouted and 66 violations), using 282.79 CPU seconds and the job allocated 192.74 GB of memory so far.
+2026-11-23 20:23:48.707 INFO   [9C771D\5AEE25] Auto-routing pass #16 on board '3200f7d822c3ea17fdff7b83a4bad738' was completed in 0.00 seconds with score 879.41 (20 unrouted and 66 violations), using 284.80 CPU seconds and the job allocated 194.39 GB of memory so far.
+2026-11-23 20:25:08.459 WARN   BasicBoard.normalizeTraces: reached 2000 iterations for net 'GND' — stopping to prevent hang. The board geometry for this net may be oscillating (split/combine cycle); traces are kept as-is and further normalization for this net is suppressed on this board candidate.
+2026-11-23 20:25:09.661 INFO   [9C771D\5AEE25] Auto-routing pass #17 on board '3200f7d822c3ea17fdff7b83a4bad738' was completed in 80.94 seconds with score 873.64 (21 unrouted and 66 violations), using 365.05 CPU seconds and the job allocated 249.23 GB of memory so far.
+2026-11-23 20:25:10.991 INFO   [9C771D\5AEE25] Auto-routing pass #18 on board 'f543ad461a5d6c7261ac8603dd2b51dc' was completed in 1.32 seconds with score 867.86 (22 unrouted and 66 violations), using 366.04 CPU seconds and the job allocated 250.01 GB of memory so far.
+2026-11-23 20:25:11.008 INFO   [9C771D\5AEE25] The router's best score (879.41) has not improved by more than 0.5 points since pass #8. Stopping the auto-router after 18 passes (20 items still unconnected).
+The following connections could not be routed -- please review your design (e.g. check pad clearances, trace width rules, and available routing space):
+  Net 'GND' (9 unrouted connections):
+    - C8-2  ->  R6-2
+    - U1-58  ->  U1-59
+    - U2-6  ->  U2-4
+    - U2-2  ->  U2-4
+    - U2-30  ->  U2-32
+    - U2-8  ->  U2-10
+    - R11-2  ->  C10-2
+    - R13-2  ->  J1-1
+    - C3-2  ->  C4-2
+  Net 'VBUS_IN' (2 unrouted connections):
+    - C3-1  ->  C1-1
+    - C3-1  ->  R5-1
+  Net 'VMOT_SNS' (1 unrouted connection):
+    - via  ->  R15-1
+  Net 'VMOT_EN' (1 unrouted connection):
+    - U1-16  ->  U6-1
+  Net 'VMOT_FLTn' (1 unrouted connection):
+    - U1-17  ->  U6-4
+  Net 'TMC_DRV_ENN' (1 unrouted connection):
+    - R17-2  ->  U1-22
+  Net 'USB_DP' (1 unrouted connection):
+    - U8-1  ->  U8-6
+  Net 'TMC_SLEEPN' (1 unrouted connection):
+    - R21-2  ->  U2-25
+  Net 'OUT_EN' (1 unrouted connection):
+    - via  ->  U7-1
+  Net 'OUT_CC1' (1 unrouted connection):
+    - via  ->  R37-2
+  Net 'OUT_CC2' (1 unrouted connection):
+    - R38-2  ->  via
+  Net 'BUCK_FB' (1 unrouted connection):
+    - R7-2  ->  R8-1
+  Net 'BUCK_SW' (1 unrouted connection):
+    - L1-1  ->  C5-2
+2026-11-23 20:25:11.554 INFO   [9C771D\5AEE25] Auto-routing stage completed: started with 26 unrouted nets, completed in 368.63 seconds, final score: 879.41 (20 unrouted and 66 violations), using 367.05 total CPU seconds, 250.86 GB total allocated, and 223.4 MB peak heap usage.
+2026-11-23 20:25:11.658 INFO   [9C771D\5AEE25] Skipping optimization stage: the board has 20 unrouted connection(s) (optimizer only runs on completely routed boards).
+2026-11-23 20:25:11.672 INFO   [9C771D\5AEE25] Job '9C771D\5AEE25' finished with state: COMPLETED (elapsed: 6 minutes 9.07 seconds, finished at UTC: 2026-11-24T04:25:11.671925Z).
+2026-11-23 20:25:11.685 INFO   Saving output file '/Users/lindsay/Projects/bt-step/hardware/kicad/bt-step.r2.ses' (SES)...
+2026-11-23 20:25:11.688 INFO   Successfully saved output file '/Users/lindsay/Projects/bt-step/hardware/kicad/bt-step.r2.ses' (68819 bytes).

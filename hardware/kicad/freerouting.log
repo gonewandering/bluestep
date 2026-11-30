@@ -1,0 +1,107 @@
+2026-11-23 17:33:53.657 INFO   Freerouting v2.5.0 (build-date: 2026-10-05)
+2026-11-23 17:33:53.921 INFO   Hardware: 10 CPU cores, 373 CPU score, 8192 MB RAM
+2026-11-23 17:33:53.923 WARN   GUI is disabled and you don't have a console available, so the only feedback from Freerouting is in the log.
+2026-11-23 17:33:55.225 INFO   [5E7F7C\F92057] Loading board file 'bt-step.dsn'...
+2026-11-23 17:33:55.284 INFO   Layer 'In1.Cu' contains a power plane / large copper pour covering >=30% of the board; associated net(s) configured for plane routing.
+2026-11-23 17:33:55.284 INFO   Layer 'In2.Cu' contains a power plane / large copper pour covering >=30% of the board; associated net(s) configured for plane routing.
+2026-11-23 17:33:55.300 INFO   [5E7F7C\F92057] Job '5E7F7C\F92057' started at 2026-11-24T01:33:55.300584Z.
+2026-11-23 17:33:55.368 WARN   Design Warning: Board has 27 pre-existing clearance violation(s) in the loaded design (before routing):
+  - 27 unfixable violation(s) (cannot be resolved by Freerouting):
+      * 4 pin-to-pin clearance violations:
+          - J1.B4A9 [net VBUS_IN] <-> J1.B1A12 [net GND]
+          - J1.A4B9 [net VBUS_IN] <-> J1.A1B12 [net GND]
+          - J2.B4A9 [net VBUS_OUT] <-> J2.B1A12 [net GND]
+          - J2.A4B9 [net VBUS_OUT] <-> J2.A1B12 [net GND]
+      * 23 fixed trace/via clearance violations (first 5 shown):
+          - U4.11 [net GND] <-> FixedVia#788 [net GND]
+          - U1.65 [net GND] <-> FixedVia#778 [net GND]
+          - U1.64 [net GND] <-> FixedVia#780 [net GND]
+          - U1.63 [net GND] <-> FixedVia#781 [net GND]
+          - U1.62 [net GND] <-> FixedVia#785 [net GND]
+          ... and 18 more
+  - 0 potentially fixable violations
+Notice: Freerouting does not modify component placement, board outlines, or fixed items.
+Resolving these 27 unfixable violation(s) is the responsibility of the board author in their EDA tool (e.g. KiCad).
+2026-11-23 17:33:55.399 INFO   [5E7F7C\F92057] Pipeline thread limits: autorouter pass is single-threaded, optimizer.max_threads=9.
+2026-11-23 17:33:55.464 INFO   [5E7F7C\F92057] Fanout stage started on board '49eb7ffe00ec0db26678ac6de298f1fd' with 289 of 320 SMD pins needing fanout (0 already connected, 31 netless).
+2026-11-23 17:34:01.447 INFO   [5E7F7C\F92057] Fanout pass #1 on board 'e861088dcb6d5696d0aa5d85dcaee534' completed in 5.94 seconds with 258 SMD pins fanouted, 6 not routed, 0 insert errors, +66 extra vias (0 SMD pins still to check in pass, ripup costs=100).
+2026-11-23 17:34:03.911 INFO   [5E7F7C\F92057] Fanout pass #2 on board '8b68bae2a6ac6fe825cda7c5a911237a' completed in 2.45 seconds with 85 SMD pins fanouted, 9 not routed, 0 insert errors, +17 extra vias (0 SMD pins still to check in pass, ripup costs=200).
+2026-11-23 17:34:06.263 INFO   [5E7F7C\F92057] Fanout pass #3 on board 'bc635a0049555323d7956a027b239920' completed in 2.34 seconds with 62 SMD pins fanouted, 6 not routed, 0 insert errors, +5 extra vias (0 SMD pins still to check in pass, ripup costs=300).
+2026-11-23 17:34:07.675 INFO   [5E7F7C\F92057] Fanout pass #4 on board 'ea14115017fd27d41b636ad02ce8b879' completed in 1.40 seconds with 43 SMD pins fanouted, 6 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=400).
+2026-11-23 17:34:09.168 INFO   [5E7F7C\F92057] Fanout pass #5 on board '14a4756dea9a8292212bd2ce03ba36f9' completed in 1.48 seconds with 48 SMD pins fanouted, 4 not routed, 0 insert errors, +3 extra vias (0 SMD pins still to check in pass, ripup costs=500).
+2026-11-23 17:34:10.635 INFO   [5E7F7C\F92057] Fanout pass #6 on board 'c0171a4090c179a8675dde8ac1cd1ad7' completed in 1.45 seconds with 49 SMD pins fanouted, 5 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=600).
+2026-11-23 17:34:12.057 INFO   [5E7F7C\F92057] Fanout pass #7 on board '065ee641303c5d7062bd6afccd508e28' completed in 1.41 seconds with 49 SMD pins fanouted, 4 not routed, 0 insert errors, +1 extra via (0 SMD pins still to check in pass, ripup costs=700).
+2026-11-23 17:34:13.431 INFO   [5E7F7C\F92057] Fanout pass #8 on board 'cd174c1f8975948dbf3f29fb12b4cddb' completed in 1.36 seconds with 47 SMD pins fanouted, 4 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=800).
+2026-11-23 17:34:14.604 INFO   [5E7F7C\F92057] Fanout pass #9 on board '453272db49f32c10c2d65eb311dff9b8' completed in 1.16 seconds with 41 SMD pins fanouted, 5 not routed, 0 insert errors, +5 extra vias (0 SMD pins still to check in pass, ripup costs=900).
+2026-11-23 17:34:16.044 INFO   [5E7F7C\F92057] Fanout pass #10 on board '81358c18184b39ceda3c7fcd8b2659c0' completed in 1.43 seconds with 42 SMD pins fanouted, 4 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=1000).
+2026-11-23 17:34:17.235 INFO   [5E7F7C\F92057] Fanout pass #11 on board '850d93b6ac4dfb728886f4f824045a0d' completed in 1.18 seconds with 42 SMD pins fanouted, 4 not routed, 0 insert errors, +3 extra vias (0 SMD pins still to check in pass, ripup costs=1100).
+2026-11-23 17:34:19.394 INFO   [5E7F7C\F92057] Fanout pass #12 on board 'd35c416fbed87cdaeb9ac6ea17f61aad' completed in 2.15 seconds with 34 SMD pins fanouted, 4 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=1200).
+2026-11-23 17:34:20.541 INFO   [5E7F7C\F92057] Fanout pass #13 on board 'c41e191819073bb229082ba0050b1785' completed in 1.13 seconds with 31 SMD pins fanouted, 5 not routed, 0 insert errors, +3 extra vias (0 SMD pins still to check in pass, ripup costs=1300).
+2026-11-23 17:34:21.805 INFO   [5E7F7C\F92057] Fanout pass #14 on board '96925fb81d35ad4985e457bc90ed01e4' completed in 1.25 seconds with 35 SMD pins fanouted, 4 not routed, 0 insert errors, +1 extra via (0 SMD pins still to check in pass, ripup costs=1400).
+2026-11-23 17:34:22.870 INFO   [5E7F7C\F92057] Fanout pass #15 on board '681b7aa955a9f724ee82b744fe252330' completed in 1.05 seconds with 31 SMD pins fanouted, 5 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=1500).
+2026-11-23 17:34:24.538 INFO   [5E7F7C\F92057] Fanout pass #16 on board '38109b60a57c0db24e895b8ff66f3eab' completed in 1.66 seconds with 33 SMD pins fanouted, 5 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=1600).
+2026-11-23 17:34:26.083 INFO   [5E7F7C\F92057] Fanout pass #17 on board '4a3c65a671c7bf379bab1dc813fb2c63' completed in 1.53 seconds with 35 SMD pins fanouted, 4 not routed, 0 insert errors, +5 extra vias (0 SMD pins still to check in pass, ripup costs=1700).
+2026-11-23 17:34:27.783 INFO   [5E7F7C\F92057] Fanout pass #18 on board '1b5d745bbc45337ea3fd27e09bfe7acd' completed in 1.69 seconds with 32 SMD pins fanouted, 5 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=1800).
+2026-11-23 17:34:28.838 INFO   [5E7F7C\F92057] Fanout pass #19 on board '5953b7cc493649bc604a0e5375cf5ae6' completed in 1.04 seconds with 28 SMD pins fanouted, 5 not routed, 0 insert errors, +2 extra vias (0 SMD pins still to check in pass, ripup costs=1900).
+2026-11-23 17:34:29.920 INFO   [5E7F7C\F92057] Fanout pass #20 on board 'b8eab68c312a7d42c5fef0bdcae89c21' completed in 1.07 seconds with 28 SMD pins fanouted, 5 not routed, 0 insert errors, +3 extra vias (0 SMD pins still to check in pass, ripup costs=2000).
+2026-11-23 17:34:30.024 INFO   [5E7F7C\F92057] Fanout stage completed: started with 289 total SMD pins, completed in 34.53 seconds, escaped pins: 270/289 (93.4%), using 34.38 total CPU seconds, 27.69 GB total allocated, and 209.1 MB peak heap usage.
+2026-11-23 17:34:30.363 INFO   [5E7F7C\F92057] Auto-routing stage started on board 'b8eab68c312a7d42c5fef0bdcae89c21' with baseline score 676.62 for 57 unrouted items.
+2026-11-23 17:34:44.527 INFO   [5E7F7C\F92057] Auto-routing pass #1 on board 'b8eab68c312a7d42c5fef0bdcae89c21' was completed in 14.04 seconds with score 800.91 (35 unrouted and 27 violations), using 47.97 CPU seconds and the job allocated 42.98 GB of memory so far.
+2026-11-23 17:34:50.303 INFO   [5E7F7C\F92057] Auto-routing pass #2 on board '047a1de0bfd3fc87b8b1c2cf97f0f6b3' was completed in 5.66 seconds with score 772.66 (40 unrouted and 27 violations), using 53.98 CPU seconds and the job allocated 49.39 GB of memory so far.
+2026-11-23 17:34:55.518 INFO   [5E7F7C\F92057] Auto-routing pass #3 on board '24a0f1dbfc358fc3949d4499d95d4db2' was completed in 5.09 seconds with score 840.46 (28 unrouted and 27 violations), using 58.98 CPU seconds and the job allocated 54.33 GB of memory so far.
+2026-11-23 17:35:00.292 INFO   [5E7F7C\F92057] Auto-routing pass #4 on board '4a965c9bfe92fe7d96b564143f8cbfad' was completed in 4.64 seconds with score 806.56 (34 unrouted and 27 violations), using 63.98 CPU seconds and the job allocated 59.57 GB of memory so far.
+2026-11-23 17:35:03.947 INFO   [5E7F7C\F92057] Auto-routing pass #5 on board 'dbc42f585b9edf175197a46ced315f93' was completed in 3.53 seconds with score 840.46 (28 unrouted and 27 violations), using 68.00 CPU seconds and the job allocated 63.33 GB of memory so far.
+2026-11-23 17:35:08.198 INFO   [5E7F7C\F92057] Auto-routing pass #6 on board '66475924b1d832566651e55602011d2a' was completed in 4.12 seconds with score 834.81 (29 unrouted and 27 violations), using 71.99 CPU seconds and the job allocated 67.54 GB of memory so far.
+2026-11-23 17:35:11.990 INFO   [5E7F7C\F92057] Auto-routing pass #7 on board '08da506adbe7e457c8b24a3d94d3b354' was completed in 3.65 seconds with score 857.41 (25 unrouted and 27 violations), using 76.00 CPU seconds and the job allocated 71.58 GB of memory so far.
+2026-11-23 17:35:15.830 INFO   [5E7F7C\F92057] Auto-routing pass #8 on board '7089ff51ffbf4d0e025ff72ced87c3c7' was completed in 3.70 seconds with score 857.41 (25 unrouted and 27 violations), using 79.01 CPU seconds and the job allocated 74.70 GB of memory so far.
+2026-11-23 17:35:19.373 INFO   [5E7F7C\F92057] Auto-routing pass #9 on board '7089ff51ffbf4d0e025ff72ced87c3c7' was completed in 3.53 seconds with score 834.81 (29 unrouted and 27 violations), using 82.99 CPU seconds and the job allocated 78.86 GB of memory so far.
+2026-11-23 17:35:24.625 INFO   [5E7F7C\F92057] Auto-routing pass #10 on board '762dfe872333dad372eaec716571b52f' was completed in 5.12 seconds with score 851.76 (26 unrouted and 27 violations), using 88.01 CPU seconds and the job allocated 84.38 GB of memory so far.
+2026-11-23 17:35:29.090 INFO   [5E7F7C\F92057] Auto-routing pass #11 on board '052d1237413a4c4eba85561e131428c5' was completed in 4.22 seconds with score 840.46 (28 unrouted and 27 violations), using 93.01 CPU seconds and the job allocated 89.70 GB of memory so far.
+2026-11-23 17:35:34.874 INFO   [5E7F7C\F92057] Auto-routing pass #12 on board 'c9aa7e122822d0cddefbc8722f670f44' was completed in 5.66 seconds with score 857.41 (25 unrouted and 27 violations), using 98.01 CPU seconds and the job allocated 95.27 GB of memory so far.
+2026-11-23 17:35:38.418 INFO   [5E7F7C\F92057] Auto-routing pass #13 on board 'e171fa26464b4f284f164ee2832ec6a9' was completed in 3.42 seconds with score 846.11 (27 unrouted and 27 violations), using 102.01 CPU seconds and the job allocated 99.51 GB of memory so far.
+2026-11-23 17:35:43.616 INFO   [5E7F7C\F92057] Auto-routing pass #14 on board '357fc0f61ff8790ceb59576b9fb5e984' was completed in 5.07 seconds with score 868.71 (23 unrouted and 27 violations), using 107.01 CPU seconds and the job allocated 103.92 GB of memory so far.
+2026-11-23 17:35:47.559 INFO   [5E7F7C\F92057] Auto-routing pass #15 on board 'a5c8a238e1dec5dba3442490a9b71cf2' was completed in 3.81 seconds with score 857.41 (25 unrouted and 27 violations), using 111.00 CPU seconds and the job allocated 108.20 GB of memory so far.
+2026-11-23 17:35:51.354 INFO   [5E7F7C\F92057] Auto-routing pass #16 on board 'bbce7cca7f99dd876379d0cf6f991fa2' was completed in 3.66 seconds with score 874.36 (22 unrouted and 27 violations), using 115.01 CPU seconds and the job allocated 112.58 GB of memory so far.
+2026-11-23 17:35:55.287 INFO   [5E7F7C\F92057] Auto-routing pass #17 on board '62204d0f86f42620cd08598e569e7af5' was completed in 3.80 seconds with score 857.41 (25 unrouted and 27 violations), using 119.01 CPU seconds and the job allocated 116.88 GB of memory so far.
+2026-11-23 17:35:59.265 INFO   [5E7F7C\F92057] Auto-routing pass #18 on board 'b344e83538f1cde0d15a2118ce89c173' was completed in 3.85 seconds with score 874.36 (22 unrouted and 27 violations), using 122.99 CPU seconds and the job allocated 121.21 GB of memory so far.
+2026-11-23 17:36:03.186 INFO   [5E7F7C\F92057] Auto-routing pass #19 on board '7e2f317fbc63cd81d95d1b515c3dbae1' was completed in 3.79 seconds with score 857.41 (25 unrouted and 27 violations), using 126.00 CPU seconds and the job allocated 124.43 GB of memory so far.
+2026-11-23 17:36:07.110 INFO   [5E7F7C\F92057] Auto-routing pass #20 on board '7ced6786c25cf5b6120698b5b79ded28' was completed in 3.79 seconds with score 874.36 (22 unrouted and 27 violations), using 130.01 CPU seconds and the job allocated 128.82 GB of memory so far.
+2026-11-23 17:36:10.999 INFO   [5E7F7C\F92057] Auto-routing pass #21 on board '0662b8177bff21b059c54303250454ad' was completed in 3.76 seconds with score 857.41 (25 unrouted and 27 violations), using 134.00 CPU seconds and the job allocated 133.21 GB of memory so far.
+2026-11-23 17:36:14.942 INFO   [5E7F7C\F92057] Auto-routing pass #22 on board 'e1fd75375075eafed2942ef0efdae05a' was completed in 3.81 seconds with score 874.36 (22 unrouted and 27 violations), using 138.00 CPU seconds and the job allocated 137.58 GB of memory so far.
+2026-11-23 17:36:18.837 INFO   [5E7F7C\F92057] Auto-routing pass #23 on board 'd2ad0209875be3f9c227c466a52206dc' was completed in 3.76 seconds with score 857.41 (25 unrouted and 27 violations), using 141.99 CPU seconds and the job allocated 141.98 GB of memory so far.
+2026-11-23 17:36:22.745 INFO   [5E7F7C\F92057] Auto-routing pass #24 on board 'fe4bc28262cb294720798614a33dd48d' was completed in 3.78 seconds with score 874.36 (22 unrouted and 27 violations), using 145.99 CPU seconds and the job allocated 146.38 GB of memory so far.
+2026-11-23 17:36:26.676 INFO   [5E7F7C\F92057] Auto-routing pass #25 on board '7fe723db280f4d3207cc828896e22490' was completed in 3.80 seconds with score 857.41 (25 unrouted and 27 violations), using 150.00 CPU seconds and the job allocated 150.72 GB of memory so far.
+2026-11-23 17:36:30.595 INFO   [5E7F7C\F92057] Auto-routing pass #26 on board '018df74ccb882ad1ae7f007d7a6c33c5' was completed in 3.79 seconds with score 874.36 (22 unrouted and 27 violations), using 153.99 CPU seconds and the job allocated 155.08 GB of memory so far.
+2026-11-23 17:36:30.610 INFO   [5E7F7C\F92057] The router's score (874.36) has not improved by more than 0.5 points in the last 10 passes (22 items still unconnected). Stopping the auto-router.
+The following connections could not be routed -- please review your design (e.g. check pad clearances, trace width rules, and available routing space):
+  Net 'VBUS_IN' (14 unrouted connections):
+    - U4-8  ->  U4-1
+    - C1-1  ->  U4-1
+    - C4-1  ->  C3-1
+    - R10-1  ->  U6-5
+    - R33-1  ->  U7-5
+    - C3-1  ->  U5-3
+    - U4-8  ->  J1-A4B9
+    - U5-3  ->  U4-8
+    - J1-B4A9  ->  J1-A4B9
+    - D1-1  ->  R5-1
+    - conductionarea  ->  J1-B4A9
+    - conductionarea  ->  R5-1
+    - conductionarea  ->  R10-1
+    - U7-5  ->  U6-5
+  Net 'VMOT' (6 unrouted connections):
+    - C17-1  ->  U2-21
+    - C17-1  ->  U2-24
+    - C16-1  ->  U2-17
+    - R14-1  ->  U6-6
+    - U2-24  ->  U6-6
+    - U2-24  ->  D2-1
+  Net 'TMC_OV' (1 unrouted connection):
+    - U1-31  ->  U2-13
+  Net 'TMC_CPI' (1 unrouted connection):
+    - C14-1  ->  U2-14
+2026-11-23 17:36:30.972 INFO   [5E7F7C\F92057] Auto-routing stage completed: started with 213 unrouted nets, completed in 155.45 seconds, final score: 874.36 (22 unrouted and 27 violations), using 153.99 total CPU seconds, 155.08 GB total allocated, and 376.1 MB peak heap usage.
+2026-11-23 17:36:31.107 INFO   [5E7F7C\F92057] Skipping optimization stage: the board has 22 unrouted connection(s) (optimizer only runs on completely routed boards).
+2026-11-23 17:36:31.125 INFO   [5E7F7C\F92057] Job '5E7F7C\F92057' finished with state: COMPLETED (elapsed: 2 minutes 35.82 seconds, finished at UTC: 2026-11-24T01:36:31.124605Z).
+2026-11-23 17:36:31.162 INFO   Saving output file '/Users/lindsay/Projects/bt-step/hardware/kicad/bt-step.ses' (SES)...
+2026-11-23 17:36:31.165 INFO   Successfully saved output file '/Users/lindsay/Projects/bt-step/hardware/kicad/bt-step.ses' (88919 bytes).

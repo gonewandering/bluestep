@@ -1,0 +1,1905 @@
+{
+ "parts": [
+  {
+   "ref": "J1",
+   "value": "USB-C IN",
+   "lib_id": "btstep:TYPE-C-31-M-12",
+   "footprint": "btstep:USB-C_SMD-TYPE-C-31-M-12_1",
+   "lcsc": "C165948",
+   "dnp": false,
+   "note": ""
+  },
+  {
+   "ref": "U8",
+   "value": "USBLC6-2SC6",
+   "lib_id": "btstep:USBLC6-2SC6",
+   "footprint": "btstep:SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL",
+   "lcsc": "C7519",
+   "dnp": false,
+   "note": ""
+  },
+  {
+   "ref": "U4",
+   "value": "CH224Q",
+   "lib_id": "btstep:CH224Q_C46061833",
+   "footprint": "btstep:DFN-10_L2.0-W2.0-P0.40-BL-EP",
+   "lcsc": "C46061833",
+   "dnp": false,
+   "note": "CFG1 120k = 20 V request, I2C enabled (addr 0x22)"
+  },
+  {
+   "ref": "D1",
+   "value": "SMBJ22A",
+   "lib_id": "btstep:SMBJ22A_C224015",
+   "footprint": "btstep:SMB_L4.6-W3.6-LS5.3-RD",
+   "lcsc": "C224015",
+   "dnp": false,
+   "note": ""
+  },
+  {
+   "ref": "C1",
+   "value": "1u/50V",
+   "lib_id": "btstep_generic:C",
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "lcsc": "C15849",
+   "dnp": false,
+   "note": ""
+  },
+  {
+   "ref": "R1",
+   "value": "120k 1%",
+   "lib_id": "btstep_generic:R",
+   "footprint": "Resistor_SMD:R_0402_1005Metric",
+   "lcsc": "C25750",
+   "dnp": false,
+   "note": ""
+  },
+  {
+   "ref": "R5",
+   "value": "100k 1%",
+   "lib_id": "btstep_generic:R",
+   "footprint": "Resistor_SMD:R_0402_1005Metric",
+   "lcsc": "C25741",
+   "dnp": false,
+   "note": ""
+  },
+  {
+   "ref": "R6",
+   "value": "10k 1%",
+   "lib_id": "btstep_generic:R",
+   "footprint": "Resistor_SMD:R_0402_1005Metric",
+   "lcsc": "C25744",
+   "dnp": false,
+   "note": ""
+  },
+  {
+   "ref": "C2",
+   "value": "10n",
+   "lib_id": "btstep_generic:C",
+   "footprint": "Capacitor_SMD:C_0402_1005Metric",
+   "lcsc": "C15195",
+   "dnp": false,
+   "note": ""
+  },
+  {
+   "ref": "U5",
+   "value": "TPS62933DRLR",
+   "lib_id": "btstep:TPS62933DRLR",
+   "footprint": "btstep:SOT-583-8_L2.1-W1.2-P0.50-LS1.6-BR",
+   "lcsc": "C3200405",
+   "dnp": false,
+   "note": ""
+  },
+  {
+   "ref": "L1",
+   "value": "4.7uH",
+   "lib_id": "btstep:WPN4020H4R7MT",
+   "footprint": "btstep:IND-SMD_L4.0-W4.0",
+   "lcsc": "C98363",
+   "dnp": false,
+   "note": ""
+  },
+  {
+   "ref": "C3",
+   "value": "10u/50V",
+   "lib_id": "btstep_generic:C",
+   "footprint": "Capacitor_SMD:C_1206_3216Metric",
+   "lcsc": "C13585",
+   "dnp": false,
+   "note": ""
+  },
+  {
+   "ref": "C4",
+   "value": "100n/50V",
+   "lib_id": "btstep_generic:C",
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "lcsc": "C1591",
+   "dnp": false,
+   "note": ""
+  },
+  {
+   "ref": "C5",
+   "value": "100n",
+   "lib_id": "btstep_generic:C",
+   "footprint": "Capacitor_SMD:C_0402_1005Metric",
+   "lcsc": "C1525",
+   "dnp": false,
+   "note": ""
+  },
+  {
+   "ref": "C6",
+   "value": "10n",
+   "lib_id": "btstep_generic:C",
+   "footprint": "Capacitor_SMD:C_0402_1005Metric",
+   "lcsc": "C15195",
+   "dnp": false,
+   "note": ""
+  },
+  {
+   "ref": "R7",
+   "value": "31.6k 1%",
+   "lib_id": "btstep_generic:R",
+   "footprint": "Resistor_SMD:R_0402_1005Metric",
+   "lcsc": "C11463",
+   "dnp": false,
+   "note": ""
+  },
+  {
+   "ref": "R8",
+   "value": "10k 1%",
+   "lib_id": "btstep_generic:R",
+   "footprint": "Resistor_SMD:R_0402_1005Metric",
+   "lcsc": "C25744",
+   "dnp": false,
+   "note": ""
+  },
+  {
+   "ref": "C7",
+   "value": "22u/10V",
+   "lib_id": "btstep_generic:C",
+   "footprint": "Capacitor_SMD:C_0805_2012Metric",
+   "lcsc": "C45783",
+   "dnp": false,
+   "note": ""
+  },
+  {
+   "ref": "C8",
+   "value": "22u/10V",
+   "lib_id": "btstep_generic:C",
+   "footprint": "Capacitor_SMD:C_0805_2012Metric",
+   "lcsc": "C45783",
+   "dnp": false,
+   "note": ""
+  },
+  {
+   "ref": "U6",
+   "value": "TPS259470ARPWR",
+   "lib_id": "btstep:TPS259470ARPWR",
+   "footprint": "btstep:VQFN-10_L2.0-W2.0-P0.45-TL",
+   "lcsc": "C3662799",
+   "dnp": false,
+   "note": ""
+  },
+  {
+   "ref": "D2",
+   "value": "SMBJ22A",
+   "lib_id": "btstep:SMBJ22A_C224015",
+   "footprint": "btstep:SMB_L4.6-W3.6-LS5.3-RD",
+   "lcsc": "C224015",
+   "dnp": false,
+   "note": ""
+  },
+  {
+   "ref": "C10",
+   "value": "47u/35V polymer",
+   "lib_id": "btstep:EEHZA1V470P",
+   "footprint": "btstep:CAP-SMD_BD6.3-L6.6-W6.6-FD",
+   "lcsc": "C178639",
+   "dnp": false,
+   "note": ""
+  },
+  {
+   "ref": "R9",
+   "value": "100k",
+   "lib_id": "btstep_generic:R",
+   "footprint": "Resistor_SMD:R_0402_1005Metric",
+   "lcsc": "C25741",
+   "dnp": false,
+   "note": ""
+  },
+  {
+   "ref": "R10",
+   "value": "187k 1%",
+   "lib_id": "btstep_generic:R",
+   "footprint": "Resistor_SMD:R_0402_1005Metric",
+   "lcsc": "C25761",
+   "dnp": false,
+   "note": ""
+  },
+  {
+   "ref": "R11",
+   "value": "10k 1%",
+   "lib_id": "btstep_generic:R",
+   "footprint": "Resistor_SMD:R_0402_1005Metric",
+   "lcsc": "C25744",
+   "dnp": false,
+   "note": ""
+  },
+  {
+   "ref": "C9",
+   "value": "330p",
+   "lib_id": "btstep_generic:C",
+   "footprint": "Capacitor_SMD:C_0402_1005Metric",
+   "lcsc": "C13533",
+   "dnp": false,
+   "note": ""
+  },
+  {
+   "ref": "R13",
+   "value": "1.33k 1%",
+   "lib_id": "btstep_generic:R",
+   "footprint": "Resistor_SMD:R_0402_1005Metric",
+   "lcsc": "C276261",
+   "dnp": false,
+   "note": ""
+  },
+  {
+   "ref": "R14",
+   "value": "100k 1%",
+   "lib_id": "btstep_generic:R",
+   "footprint": "Resistor_SMD:R_0402_1005Metric",
+   "lcsc": "C25741",
+   "dnp": false,
+   "note": ""
+  },
+  {
+   "ref": "R15",
+   "value": "10k 1%",
+   "lib_id": "btstep_generic:R",
+   "footprint": "Resistor_SMD:R_0402_1005Metric",
+   "lcsc": "C25744",
+   "dnp": false,
+   "note": ""
+  },
+  {
+   "ref": "C11",
+   "value": "10n",
+   "lib_id": "btstep_generic:C",
+   "footprint": "Capacitor_SMD:C_0402_1005Metric",
+   "lcsc": "C15195",
+   "dnp": false,
+   "note": ""
+  },
+  {
+   "ref": "U7",
+   "value": "TPS259470ARPWR",
+   "lib_id": "btstep:TPS259470ARPWR",
+   "footprint": "btstep:VQFN-10_L2.0-W2.0-P0.45-TL",
+   "lcsc": "C3662799",
+   "dnp": false,
+   "note": ""
+  },
+  {
+   "ref": "J2",
+   "value": "USB-C OUT",
+   "lib_id": "btstep:TYPE-C-31-M-12",
+   "footprint": "btstep:USB-C_SMD-TYPE-C-31-M-12_1",
+   "lcsc": "C165948",
+   "dnp": false,
+   "note": ""
+  },
+  {
+   "ref": "R32",
+   "value": "4k7",
+   "lib_id": "btstep_generic:R",
+   "footprint": "Resistor_SMD:R_0402_1005Metric",
+   "lcsc": "C25900",
+   "dnp": false,
+   "note": ""
+  },
+  {
+   "ref": "R33",
+   "value": "187k 1%",
+   "lib_id": "btstep_generic:R",
+   "footprint": "Resistor_SMD:R_0402_1005Metric",
+   "lcsc": "C25761",
+   "dnp": false,
+   "note": ""
+  },
+  {
+   "ref": "R34",
+   "value": "10k 1%",
+   "lib_id": "btstep_generic:R",
+   "footprint": "Resistor_SMD:R_0402_1005Metric",
+   "lcsc": "C25744",
+   "dnp": false,
+   "note": ""
+  },
+  {
+   "ref": "C24",
+   "value": "220p",
+   "lib_id": "btstep_generic:C",
+   "footprint": "Capacitor_SMD:C_0402_1005Metric",
+   "lcsc": "C1530",
+   "dnp": false,
+   "note": ""
+  },
+  {
+   "ref": "R36",
+   "value": "1.1k 1%",
+   "lib_id": "btstep_generic:R",
+   "footprint": "Resistor_SMD:R_0402_1005Metric",
+   "lcsc": "C25860",
+   "dnp": false,
+   "note": ""
+  },
+  {
+   "ref": "C25",
+   "value": "1u/50V",
+   "lib_id": "btstep_generic:C",
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "lcsc": "C15849",
+   "dnp": false,
+   "note": ""
+  },
+  {
+   "ref": "R41",
+   "value": "22k",
+   "lib_id": "btstep_generic:R",
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "lcsc": "C31850",
+   "dnp": false,
+   "note": ""
+  },
+  {
+   "ref": "R37",
+   "value": "4k7",
+   "lib_id": "btstep_generic:R",
+   "footprint": "Resistor_SMD:R_0402_1005Metric",
+   "lcsc": "C25900",
+   "dnp": false,
+   "note": ""
+  },
+  {
+   "ref": "R38",
+   "value": "4k7",
+   "lib_id": "btstep_generic:R",
+   "footprint": "Resistor_SMD:R_0402_1005Metric",
+   "lcsc": "C25900",
+   "dnp": false,
+   "note": ""
+  },
+  {
+   "ref": "R39",
+   "value": "10k",
+   "lib_id": "btstep_generic:R",
+   "footprint": "Resistor_SMD:R_0402_1005Metric",
+   "lcsc": "C25744",
+   "dnp": false,
+   "note": ""
+  },
+  {
+   "ref": "R40",
+   "value": "10k",
+   "lib_id": "btstep_generic:R",
+   "footprint": "Resistor_SMD:R_0402_1005Metric",
+   "lcsc": "C25744",
+   "dnp": false,
+   "note": ""
+  },
+  {
+   "ref": "U1",
+   "value": "ESP32-S3-MINI-1U-N8",
+   "lib_id": "btstep:ESP32-S3-MINI-1U-N8",
+   "footprint": "btstep:BULETM-SMD_ESPRESSIF_ESP32-S3-MINI-1U-N8",
+   "lcsc": "C2980299",
+   "dnp": false,
+   "note": ""
+  },
+  {
+   "ref": "C21",
+   "value": "22u/10V",
+   "lib_id": "btstep_generic:C",
+   "footprint": "Capacitor_SMD:C_0805_2012Metric",
+   "lcsc": "C45783",
+   "dnp": false,
+   "note": ""
+  },
+  {
+   "ref": "C22",
+   "value": "100n",
+   "lib_id": "btstep_generic:C",
+   "footprint": "Capacitor_SMD:C_0402_1005Metric",
+   "lcsc": "C1525",
+   "dnp": false,
+   "note": ""
+  },
+  {
+   "ref": "R27",
+   "value": "10k",
+   "lib_id": "btstep_generic:R",
+   "footprint": "Resistor_SMD:R_0402_1005Metric",
+   "lcsc": "C25744",
+   "dnp": false,
+   "note": ""
+  },
+  {
+   "ref": "C23",
+   "value": "1u",
+   "lib_id": "btstep_generic:C",
+   "footprint": "Capacitor_SMD:C_0402_1005Metric",
+   "lcsc": "C52923",
+   "dnp": false,
+   "note": ""
+  },
+  {
+   "ref": "SW1",
+   "value": "BOOT / pair",
+   "lib_id": "btstep:TS-1088-AR02016",
+   "footprint": "btstep:SW-SMD_L3.9-W3.0-P4.45",
+   "lcsc": "C720477",
+   "dnp": false,
+   "note": ""
+  },
+  {
+   "ref": "LED1",
+   "value": "RGB CA",
+   "lib_id": "btstep:XL-1615RGBC-RF",
+   "footprint": "btstep:LED-ARRAY-SMD_4P-L1.6-W1.5-BR_XL-1615RGBC-RF",
+   "lcsc": "C965840",
+   "dnp": false,
+   "note": ""
+  },
+  {
+   "ref": "R29",
+   "value": "470",
+   "lib_id": "btstep_generic:R",
+   "footprint": "Resistor_SMD:R_0402_1005Metric",
+   "lcsc": "C25117",
+   "dnp": false,
+   "note": ""
+  },
+  {
+   "ref": "R30",
+   "value": "100",
+   "lib_id": "btstep_generic:R",
+   "footprint": "Resistor_SMD:R_0402_1005Metric",
+   "lcsc": "C25076",
+   "dnp": false,
+   "note": ""
+  },
+  {
+   "ref": "R31",
+   "value": "100",
+   "lib_id": "btstep_generic:R",
+   "footprint": "Resistor_SMD:R_0402_1005Metric",
+   "lcsc": "C25076",
+   "dnp": false,
+   "note": ""
+  },
+  {
+   "ref": "U2",
+   "value": "TMC5240ATJ+T",
+   "lib_id": "btstep:TMC5240ATJ+T",
+   "footprint": "btstep:TQFN-32_L5.0-W5.0-P0.50-BL-EP3.1",
+   "lcsc": "C7494373",
+   "dnp": false,
+   "note": "IREF 15k: CURRENT_RANGE 3A -> ~2.4 A peak full scale (verify KIFS in datasheet)"
+  },
+  {
+   "ref": "J3",
+   "value": "MOTOR",
+   "lib_id": "btstep:S4B-PH-SM4-K-TB",
+   "footprint": "btstep:CONN-SMD_S4B-PH-SM4-K-TB-LF-SN",
+   "lcsc": "C265332",
+   "dnp": false,
+   "note": ""
+  },
+  {
+   "ref": "R16",
+   "value": "15k 1%",
+   "lib_id": "btstep_generic:R",
+   "footprint": "Resistor_SMD:R_0402_1005Metric",
+   "lcsc": "C25756",
+   "dnp": false,
+   "note": ""
+  },
+  {
+   "ref": "C12",
+   "value": "2u2",
+   "lib_id": "btstep_generic:C",
+   "footprint": "Capacitor_SMD:C_0402_1005Metric",
+   "lcsc": "C12530",
+   "dnp": false,
+   "note": ""
+  },
+  {
+   "ref": "C13",
+   "value": "100n",
+   "lib_id": "btstep_generic:C",
+   "footprint": "Capacitor_SMD:C_0402_1005Metric",
+   "lcsc": "C1525",
+   "dnp": false,
+   "note": ""
+  },
+  {
+   "ref": "R17",
+   "value": "10k",
+   "lib_id": "btstep_generic:R",
+   "footprint": "Resistor_SMD:R_0402_1005Metric",
+   "lcsc": "C25744",
+   "dnp": false,
+   "note": ""
+  },
+  {
+   "ref": "R21",
+   "value": "10k",
+   "lib_id": "btstep_generic:R",
+   "footprint": "Resistor_SMD:R_0402_1005Metric",
+   "lcsc": "C25744",
+   "dnp": true,
+   "note": ""
+  },
+  {
+   "ref": "C14",
+   "value": "22n/50V",
+   "lib_id": "btstep_generic:C",
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "lcsc": "C21122",
+   "dnp": false,
+   "note": ""
+  },
+  {
+   "ref": "C15",
+   "value": "1u/16V",
+   "lib_id": "btstep_generic:C",
+   "footprint": "Capacitor_SMD:C_0402_1005Metric",
+   "lcsc": "C52923",
+   "dnp": false,
+   "note": ""
+  },
+  {
+   "ref": "C16",
+   "value": "100n/50V",
+   "lib_id": "btstep_generic:C",
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "lcsc": "C1591",
+   "dnp": false,
+   "note": ""
+  },
+  {
+   "ref": "C17",
+   "value": "100n/50V",
+   "lib_id": "btstep_generic:C",
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "lcsc": "C1591",
+   "dnp": false,
+   "note": ""
+  },
+  {
+   "ref": "C18",
+   "value": "1u/50V",
+   "lib_id": "btstep_generic:C",
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "lcsc": "C15849",
+   "dnp": false,
+   "note": ""
+  },
+  {
+   "ref": "C19",
+   "value": "1u/50V",
+   "lib_id": "btstep_generic:C",
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "lcsc": "C15849",
+   "dnp": false,
+   "note": ""
+  },
+  {
+   "ref": "R23",
+   "value": "1k",
+   "lib_id": "btstep_generic:R",
+   "footprint": "Resistor_SMD:R_0402_1005Metric",
+   "lcsc": "C11702",
+   "dnp": false,
+   "note": ""
+  },
+  {
+   "ref": "R24",
+   "value": "10k",
+   "lib_id": "btstep_generic:R",
+   "footprint": "Resistor_SMD:R_0402_1005Metric",
+   "lcsc": "C25744",
+   "dnp": false,
+   "note": ""
+  },
+  {
+   "ref": "J4",
+   "value": "AUX (endstop)",
+   "lib_id": "btstep:SM03B-SRSS-TB",
+   "footprint": "btstep:CONN-SMD_SM03B-SRSS-TB-LF-SN-P",
+   "lcsc": "C160403",
+   "dnp": false,
+   "note": ""
+  },
+  {
+   "ref": "U3",
+   "value": "MT6701CT-STD-R",
+   "lib_id": "btstep:MT6701CT-STD-R",
+   "footprint": "btstep:SOP-8_L4.9-W3.9-P1.27-LS6.0-BL",
+   "lcsc": "C3003196",
+   "dnp": false,
+   "note": ""
+  },
+  {
+   "ref": "C20",
+   "value": "100n",
+   "lib_id": "btstep_generic:C",
+   "footprint": "Capacitor_SMD:C_0402_1005Metric",
+   "lcsc": "C1525",
+   "dnp": false,
+   "note": ""
+  }
+ ],
+ "nets": {
+  "GND": [
+   [
+    "J1",
+    "A1B12"
+   ],
+   [
+    "J1",
+    "B1A12"
+   ],
+   [
+    "J1",
+    "4"
+   ],
+   [
+    "J1",
+    "3"
+   ],
+   [
+    "J1",
+    "2"
+   ],
+   [
+    "J1",
+    "1"
+   ],
+   [
+    "U8",
+    "2"
+   ],
+   [
+    "U4",
+    "11"
+   ],
+   [
+    "D1",
+    "2"
+   ],
+   [
+    "C1",
+    "2"
+   ],
+   [
+    "R1",
+    "2"
+   ],
+   [
+    "R6",
+    "2"
+   ],
+   [
+    "C2",
+    "2"
+   ],
+   [
+    "U5",
+    "4"
+   ],
+   [
+    "C3",
+    "2"
+   ],
+   [
+    "C4",
+    "2"
+   ],
+   [
+    "C6",
+    "2"
+   ],
+   [
+    "R8",
+    "2"
+   ],
+   [
+    "C7",
+    "2"
+   ],
+   [
+    "C8",
+    "2"
+   ],
+   [
+    "U6",
+    "8"
+   ],
+   [
+    "D2",
+    "2"
+   ],
+   [
+    "C10",
+    "2"
+   ],
+   [
+    "R9",
+    "2"
+   ],
+   [
+    "R11",
+    "2"
+   ],
+   [
+    "C9",
+    "2"
+   ],
+   [
+    "R13",
+    "2"
+   ],
+   [
+    "R15",
+    "2"
+   ],
+   [
+    "C11",
+    "2"
+   ],
+   [
+    "U7",
+    "8"
+   ],
+   [
+    "J2",
+    "A1B12"
+   ],
+   [
+    "J2",
+    "B1A12"
+   ],
+   [
+    "J2",
+    "4"
+   ],
+   [
+    "J2",
+    "3"
+   ],
+   [
+    "J2",
+    "2"
+   ],
+   [
+    "J2",
+    "1"
+   ],
+   [
+    "R32",
+    "2"
+   ],
+   [
+    "R34",
+    "2"
+   ],
+   [
+    "C24",
+    "2"
+   ],
+   [
+    "R36",
+    "2"
+   ],
+   [
+    "C25",
+    "2"
+   ],
+   [
+    "R41",
+    "2"
+   ],
+   [
+    "U1",
+    "1"
+   ],
+   [
+    "U1",
+    "2"
+   ],
+   [
+    "U1",
+    "42"
+   ],
+   [
+    "U1",
+    "43"
+   ],
+   [
+    "U1",
+    "46"
+   ],
+   [
+    "U1",
+    "47"
+   ],
+   [
+    "U1",
+    "48"
+   ],
+   [
+    "U1",
+    "49"
+   ],
+   [
+    "U1",
+    "50"
+   ],
+   [
+    "U1",
+    "51"
+   ],
+   [
+    "U1",
+    "52"
+   ],
+   [
+    "U1",
+    "53"
+   ],
+   [
+    "U1",
+    "54"
+   ],
+   [
+    "U1",
+    "55"
+   ],
+   [
+    "U1",
+    "56"
+   ],
+   [
+    "U1",
+    "57"
+   ],
+   [
+    "U1",
+    "58"
+   ],
+   [
+    "U1",
+    "59"
+   ],
+   [
+    "U1",
+    "60"
+   ],
+   [
+    "U1",
+    "61"
+   ],
+   [
+    "U1",
+    "62"
+   ],
+   [
+    "U1",
+    "63"
+   ],
+   [
+    "U1",
+    "64"
+   ],
+   [
+    "U1",
+    "65"
+   ],
+   [
+    "C21",
+    "2"
+   ],
+   [
+    "C22",
+    "2"
+   ],
+   [
+    "C23",
+    "2"
+   ],
+   [
+    "SW1",
+    "2"
+   ],
+   [
+    "U2",
+    "2"
+   ],
+   [
+    "U2",
+    "4"
+   ],
+   [
+    "U2",
+    "6"
+   ],
+   [
+    "U2",
+    "7"
+   ],
+   [
+    "U2",
+    "8"
+   ],
+   [
+    "U2",
+    "10"
+   ],
+   [
+    "U2",
+    "30"
+   ],
+   [
+    "U2",
+    "32"
+   ],
+   [
+    "U2",
+    "33"
+   ],
+   [
+    "R16",
+    "2"
+   ],
+   [
+    "C12",
+    "2"
+   ],
+   [
+    "C13",
+    "2"
+   ],
+   [
+    "C16",
+    "2"
+   ],
+   [
+    "C17",
+    "2"
+   ],
+   [
+    "C18",
+    "2"
+   ],
+   [
+    "C19",
+    "2"
+   ],
+   [
+    "J4",
+    "3"
+   ],
+   [
+    "U3",
+    "4"
+   ],
+   [
+    "C20",
+    "2"
+   ]
+  ],
+  "VBUS_IN": [
+   [
+    "J1",
+    "A4B9"
+   ],
+   [
+    "J1",
+    "B4A9"
+   ],
+   [
+    "U4",
+    "1"
+   ],
+   [
+    "U4",
+    "8"
+   ],
+   [
+    "D1",
+    "1"
+   ],
+   [
+    "C1",
+    "1"
+   ],
+   [
+    "R5",
+    "1"
+   ],
+   [
+    "U5",
+    "3"
+   ],
+   [
+    "C3",
+    "1"
+   ],
+   [
+    "C4",
+    "1"
+   ],
+   [
+    "U6",
+    "5"
+   ],
+   [
+    "R10",
+    "1"
+   ],
+   [
+    "U7",
+    "5"
+   ],
+   [
+    "R33",
+    "1"
+   ]
+  ],
+  "CC1_IN": [
+   [
+    "J1",
+    "A5"
+   ],
+   [
+    "U4",
+    "6"
+   ]
+  ],
+  "USB_DN": [
+   [
+    "J1",
+    "B7"
+   ],
+   [
+    "J1",
+    "A7"
+   ],
+   [
+    "U8",
+    "3"
+   ],
+   [
+    "U8",
+    "4"
+   ],
+   [
+    "U1",
+    "23"
+   ]
+  ],
+  "USB_DP": [
+   [
+    "J1",
+    "A6"
+   ],
+   [
+    "J1",
+    "B6"
+   ],
+   [
+    "U8",
+    "1"
+   ],
+   [
+    "U8",
+    "6"
+   ],
+   [
+    "U1",
+    "24"
+   ]
+  ],
+  "CC2_IN": [
+   [
+    "J1",
+    "B5"
+   ],
+   [
+    "U4",
+    "7"
+   ]
+  ],
+  "+3V3": [
+   [
+    "U8",
+    "5"
+   ],
+   [
+    "L1",
+    "2"
+   ],
+   [
+    "R7",
+    "1"
+   ],
+   [
+    "C7",
+    "1"
+   ],
+   [
+    "C8",
+    "1"
+   ],
+   [
+    "R37",
+    "1"
+   ],
+   [
+    "R38",
+    "1"
+   ],
+   [
+    "U1",
+    "3"
+   ],
+   [
+    "C21",
+    "1"
+   ],
+   [
+    "C22",
+    "1"
+   ],
+   [
+    "R27",
+    "1"
+   ],
+   [
+    "LED1",
+    "2"
+   ],
+   [
+    "U2",
+    "5"
+   ],
+   [
+    "C13",
+    "1"
+   ],
+   [
+    "R17",
+    "1"
+   ],
+   [
+    "R21",
+    "1"
+   ],
+   [
+    "R24",
+    "1"
+   ],
+   [
+    "J4",
+    "1"
+   ],
+   [
+    "U3",
+    "1"
+   ],
+   [
+    "U3",
+    "2"
+   ],
+   [
+    "C20",
+    "1"
+   ]
+  ],
+  "I2C_SCL": [
+   [
+    "U4",
+    "2"
+   ],
+   [
+    "U1",
+    "14"
+   ]
+  ],
+  "I2C_SDA": [
+   [
+    "U4",
+    "3"
+   ],
+   [
+    "U1",
+    "13"
+   ]
+  ],
+  "PD_CFG1": [
+   [
+    "U4",
+    "9"
+   ],
+   [
+    "R1",
+    "1"
+   ]
+  ],
+  "PD_PGn": [
+   [
+    "U4",
+    "10"
+   ],
+   [
+    "U1",
+    "15"
+   ]
+  ],
+  "VBUS_SNS": [
+   [
+    "R5",
+    "2"
+   ],
+   [
+    "R6",
+    "1"
+   ],
+   [
+    "C2",
+    "1"
+   ],
+   [
+    "U1",
+    "5"
+   ]
+  ],
+  "BUCK_FB": [
+   [
+    "U5",
+    "8"
+   ],
+   [
+    "R7",
+    "2"
+   ],
+   [
+    "R8",
+    "1"
+   ]
+  ],
+  "BUCK_SS": [
+   [
+    "U5",
+    "7"
+   ],
+   [
+    "C6",
+    "1"
+   ]
+  ],
+  "BUCK_BST": [
+   [
+    "U5",
+    "6"
+   ],
+   [
+    "C5",
+    "1"
+   ]
+  ],
+  "BUCK_SW": [
+   [
+    "U5",
+    "5"
+   ],
+   [
+    "L1",
+    "1"
+   ],
+   [
+    "C5",
+    "2"
+   ]
+  ],
+  "VMOT_ILM": [
+   [
+    "U6",
+    "9"
+   ],
+   [
+    "R13",
+    "1"
+   ]
+  ],
+  "VMOT_DVDT": [
+   [
+    "U6",
+    "7"
+   ],
+   [
+    "C9",
+    "1"
+   ]
+  ],
+  "VMOT": [
+   [
+    "U6",
+    "6"
+   ],
+   [
+    "D2",
+    "1"
+   ],
+   [
+    "C10",
+    "1"
+   ],
+   [
+    "R14",
+    "1"
+   ],
+   [
+    "U2",
+    "17"
+   ],
+   [
+    "U2",
+    "20"
+   ],
+   [
+    "U2",
+    "21"
+   ],
+   [
+    "U2",
+    "24"
+   ],
+   [
+    "C15",
+    "2"
+   ],
+   [
+    "C16",
+    "1"
+   ],
+   [
+    "C17",
+    "1"
+   ],
+   [
+    "C18",
+    "1"
+   ],
+   [
+    "C19",
+    "1"
+   ]
+  ],
+  "VMOT_FLTn": [
+   [
+    "U6",
+    "4"
+   ],
+   [
+    "U1",
+    "17"
+   ]
+  ],
+  "VMOT_OVLO": [
+   [
+    "U6",
+    "2"
+   ],
+   [
+    "R10",
+    "2"
+   ],
+   [
+    "R11",
+    "1"
+   ]
+  ],
+  "VMOT_EN": [
+   [
+    "U6",
+    "1"
+   ],
+   [
+    "R9",
+    "1"
+   ],
+   [
+    "U1",
+    "16"
+   ]
+  ],
+  "VMOT_SNS": [
+   [
+    "R14",
+    "2"
+   ],
+   [
+    "R15",
+    "1"
+   ],
+   [
+    "C11",
+    "1"
+   ],
+   [
+    "U1",
+    "6"
+   ]
+  ],
+  "OUT_ILM": [
+   [
+    "U7",
+    "9"
+   ],
+   [
+    "R36",
+    "1"
+   ]
+  ],
+  "OUT_DVDT": [
+   [
+    "U7",
+    "7"
+   ],
+   [
+    "C24",
+    "1"
+   ]
+  ],
+  "VBUS_OUT": [
+   [
+    "U7",
+    "6"
+   ],
+   [
+    "J2",
+    "A4B9"
+   ],
+   [
+    "J2",
+    "B4A9"
+   ],
+   [
+    "C25",
+    "1"
+   ],
+   [
+    "R41",
+    "1"
+   ]
+  ],
+  "OUT_FLTn": [
+   [
+    "U7",
+    "4"
+   ],
+   [
+    "U1",
+    "40"
+   ]
+  ],
+  "OUT_OVLO": [
+   [
+    "U7",
+    "2"
+   ],
+   [
+    "R33",
+    "2"
+   ],
+   [
+    "R34",
+    "1"
+   ]
+  ],
+  "OUT_EN": [
+   [
+    "U7",
+    "1"
+   ],
+   [
+    "R32",
+    "1"
+   ],
+   [
+    "U1",
+    "35"
+   ]
+  ],
+  "OUT_CC1": [
+   [
+    "J2",
+    "A5"
+   ],
+   [
+    "R37",
+    "2"
+   ],
+   [
+    "R39",
+    "1"
+   ]
+  ],
+  "OUT_CC2": [
+   [
+    "J2",
+    "B5"
+   ],
+   [
+    "R38",
+    "2"
+   ],
+   [
+    "R40",
+    "1"
+   ]
+  ],
+  "OUT_CC1_SNS": [
+   [
+    "R39",
+    "2"
+   ],
+   [
+    "U1",
+    "8"
+   ]
+  ],
+  "OUT_CC2_SNS": [
+   [
+    "R40",
+    "2"
+   ],
+   [
+    "U1",
+    "9"
+   ]
+  ],
+  "BTN_BOOT": [
+   [
+    "U1",
+    "4"
+   ],
+   [
+    "SW1",
+    "1"
+   ]
+  ],
+  "TMC_OV": [
+   [
+    "U1",
+    "19"
+   ],
+   [
+    "U2",
+    "13"
+   ]
+  ],
+  "TMC_DIAG1": [
+   [
+    "U1",
+    "20"
+   ],
+   [
+    "U2",
+    "12"
+   ]
+  ],
+  "TMC_DIAG0": [
+   [
+    "U1",
+    "21"
+   ],
+   [
+    "U2",
+    "11"
+   ]
+  ],
+  "TMC_DRV_ENN": [
+   [
+    "U1",
+    "22"
+   ],
+   [
+    "U2",
+    "9"
+   ],
+   [
+    "R17",
+    "2"
+   ]
+  ],
+  "AUX_IN": [
+   [
+    "U1",
+    "25"
+   ],
+   [
+    "U2",
+    "31"
+   ],
+   [
+    "R23",
+    "2"
+   ],
+   [
+    "R24",
+    "2"
+   ]
+  ],
+  "SPI_MISO": [
+   [
+    "U1",
+    "26"
+   ],
+   [
+    "U2",
+    "29"
+   ]
+  ],
+  "SPI_MOSI": [
+   [
+    "U1",
+    "27"
+   ],
+   [
+    "U2",
+    "28"
+   ]
+  ],
+  "SPI_SCK": [
+   [
+    "U1",
+    "28"
+   ],
+   [
+    "U2",
+    "27"
+   ]
+  ],
+  "TMC_CSN": [
+   [
+    "U1",
+    "29"
+   ],
+   [
+    "U2",
+    "26"
+   ]
+  ],
+  "TMC_SLEEPN": [
+   [
+    "U1",
+    "30"
+   ],
+   [
+    "U2",
+    "25"
+   ],
+   [
+    "R21",
+    "2"
+   ]
+  ],
+  "ENC_CSN": [
+   [
+    "U1",
+    "32"
+   ],
+   [
+    "U3",
+    "8"
+   ]
+  ],
+  "ENC_CLK": [
+   [
+    "U1",
+    "33"
+   ],
+   [
+    "U3",
+    "7"
+   ]
+  ],
+  "ENC_DO": [
+   [
+    "U1",
+    "34"
+   ],
+   [
+    "U3",
+    "6"
+   ]
+  ],
+  "LED_R": [
+   [
+    "U1",
+    "36"
+   ],
+   [
+    "R29",
+    "2"
+   ]
+  ],
+  "LED_G": [
+   [
+    "U1",
+    "37"
+   ],
+   [
+    "R30",
+    "2"
+   ]
+  ],
+  "LED_B": [
+   [
+    "U1",
+    "38"
+   ],
+   [
+    "R31",
+    "2"
+   ]
+  ],
+  "ESP_EN": [
+   [
+    "U1",
+    "45"
+   ],
+   [
+    "R27",
+    "2"
+   ],
+   [
+    "C23",
+    "1"
+   ]
+  ],
+  "LED_RK": [
+   [
+    "LED1",
+    "1"
+   ],
+   [
+    "R29",
+    "1"
+   ]
+  ],
+  "LED_GK": [
+   [
+    "LED1",
+    "4"
+   ],
+   [
+    "R30",
+    "1"
+   ]
+  ],
+  "LED_BK": [
+   [
+    "LED1",
+    "3"
+   ],
+   [
+    "R31",
+    "1"
+   ]
+  ],
+  "TMC_IREF": [
+   [
+    "U2",
+    "1"
+   ],
+   [
+    "R16",
+    "1"
+   ]
+  ],
+  "TMC_1V8": [
+   [
+    "U2",
+    "3"
+   ],
+   [
+    "C12",
+    "1"
+   ]
+  ],
+  "TMC_CPI": [
+   [
+    "U2",
+    "14"
+   ],
+   [
+    "C14",
+    "1"
+   ]
+  ],
+  "TMC_CPO": [
+   [
+    "U2",
+    "15"
+   ],
+   [
+    "C14",
+    "2"
+   ]
+  ],
+  "TMC_VCP": [
+   [
+    "U2",
+    "16"
+   ],
+   [
+    "C15",
+    "1"
+   ]
+  ],
+  "MOT_B1": [
+   [
+    "U2",
+    "18"
+   ],
+   [
+    "J3",
+    "1"
+   ]
+  ],
+  "MOT_B2": [
+   [
+    "U2",
+    "19"
+   ],
+   [
+    "J3",
+    "2"
+   ]
+  ],
+  "MOT_A2": [
+   [
+    "U2",
+    "22"
+   ],
+   [
+    "J3",
+    "3"
+   ]
+  ],
+  "MOT_A1": [
+   [
+    "U2",
+    "23"
+   ],
+   [
+    "J3",
+    "4"
+   ]
+  ],
+  "AUX_RAW": [
+   [
+    "R23",
+    "1"
+   ],
+   [
+    "J4",
+    "2"
+   ]
+  ]
+ }
+}

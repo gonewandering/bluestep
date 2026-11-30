@@ -1,0 +1,5 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "btstep")(type "KiCad")(uri "${KIPRJMOD}/lib/btstep.kicad_sym")(options "")(descr "LCSC parts via easyeda2kicad"))
+  (lib (name "btstep_generic")(type "KiCad")(uri "${KIPRJMOD}/lib/btstep_generic.kicad_sym")(options "")(descr "Generic passives and power symbols"))
+)

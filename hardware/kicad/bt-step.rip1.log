@@ -1,0 +1,127 @@
+2026-11-23 18:58:26.999 INFO   Freerouting v2.5.0 (build-date: 2026-10-05)
+2026-11-23 18:58:27.266 INFO   Hardware: 10 CPU cores, 372 CPU score, 8192 MB RAM
+2026-11-23 18:58:27.268 WARN   GUI is disabled and you don't have a console available, so the only feedback from Freerouting is in the log.
+2026-11-23 18:58:28.565 INFO   [7D50B8\6C5F22] Loading board file 'bt-step.r2.dsn'...
+2026-11-23 18:58:28.709 INFO   Layer 'In1.Cu' contains a power plane / large copper pour covering >=30% of the board; associated net(s) configured for plane routing.
+2026-11-23 18:58:28.738 INFO   [7D50B8\6C5F22] Job '7D50B8\6C5F22' started at 2026-11-24T02:58:28.738650Z.
+2026-11-23 18:58:28.999 WARN   Design Warning: Board has 27 pre-existing clearance violation(s) in the loaded design (before routing):
+  - 27 unfixable violation(s) (cannot be resolved by Freerouting):
+      * 4 pin-to-pin clearance violations:
+          - J1.B4A9 [net VBUS_IN] <-> J1.B1A12 [net GND]
+          - J1.A4B9 [net VBUS_IN] <-> J1.A1B12 [net GND]
+          - J2.B4A9 [net VBUS_OUT] <-> J2.B1A12 [net GND]
+          - J2.A4B9 [net VBUS_OUT] <-> J2.A1B12 [net GND]
+      * 23 fixed trace/via clearance violations (first 5 shown):
+          - U4.11 [net GND] <-> FixedVia#1581 [net GND]
+          - U1.65 [net GND] <-> FixedVia#1582 [net GND]
+          - U1.64 [net GND] <-> FixedVia#1585 [net GND]
+          - U1.63 [net GND] <-> FixedVia#1557 [net GND]
+          - U1.62 [net GND] <-> FixedVia#1574 [net GND]
+          ... and 18 more
+  - 0 potentially fixable violations
+Notice: Freerouting does not modify component placement, board outlines, or fixed items.
+Resolving these 27 unfixable violation(s) is the responsibility of the board author in their EDA tool (e.g. KiCad).
+2026-11-23 18:58:29.035 INFO   [7D50B8\6C5F22] Pipeline thread limits: autorouter pass is single-threaded, optimizer.max_threads=9.
+2026-11-23 18:58:29.354 INFO   [7D50B8\6C5F22] Fanout stage started on board '45a8173d50129b58ccff944b908e0109' with 238 of 320 SMD pins needing fanout (51 already connected, 31 netless).
+2026-11-23 18:58:31.489 INFO   [7D50B8\6C5F22] Fanout pass #1 on board 'b8e3d4105c1299b72f03aa507ca04a45' completed in 1.96 seconds with 78 SMD pins fanouted, 5 not routed, 0 insert errors, +13 extra vias (0 SMD pins still to check in pass, ripup costs=100).
+2026-11-23 18:58:40.695 WARN   BasicBoard.normalizeTraces: reached 2000 iterations for net 'TMC_OV' — stopping to prevent hang. The board geometry for this net may be oscillating (split/combine cycle); traces are kept as-is and further normalization for this net is suppressed on this board candidate.
+2026-11-23 18:58:59.702 WARN   BasicBoard.normalizeTraces: reached 2000 iterations for net 'SPI_MISO' — stopping to prevent hang. The board geometry for this net may be oscillating (split/combine cycle); traces are kept as-is and further normalization for this net is suppressed on this board candidate.
+2026-11-23 18:59:00.336 INFO   [7D50B8\6C5F22] Fanout pass #2 on board '86d83de4f1b37471e76744518ca58a9d' completed in 28.83 seconds with 39 SMD pins fanouted, 4 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=200).
+2026-11-23 18:59:01.567 INFO   [7D50B8\6C5F22] Fanout pass #3 on board '60a6098d4819874b21dd3e5ff1c9dedd' completed in 1.21 seconds with 34 SMD pins fanouted, 6 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=300).
+2026-11-23 18:59:02.810 INFO   [7D50B8\6C5F22] Fanout pass #4 on board '89355993504928227b97c310fdabe0f6' completed in 1.22 seconds with 31 SMD pins fanouted, 7 not routed, 0 insert errors, +2 extra vias (0 SMD pins still to check in pass, ripup costs=400).
+2026-11-23 18:59:07.080 WARN   BasicBoard.normalizeTraces: reached 2000 iterations for net 'PD_PGn' — stopping to prevent hang. The board geometry for this net may be oscillating (split/combine cycle); traces are kept as-is and further normalization for this net is suppressed on this board candidate.
+2026-11-23 18:59:08.030 INFO   [7D50B8\6C5F22] Fanout pass #5 on board '9876642c583e39e5a86b96426ebc5f1c' completed in 5.20 seconds with 31 SMD pins fanouted, 6 not routed, 0 insert errors, +1 extra via (0 SMD pins still to check in pass, ripup costs=500).
+2026-11-23 18:59:09.179 INFO   [7D50B8\6C5F22] Fanout pass #6 on board '6ad85a8b9d51b8cc9d7fc800bd6a1e38' completed in 1.13 seconds with 32 SMD pins fanouted, 6 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=600).
+2026-11-23 18:59:10.261 INFO   [7D50B8\6C5F22] Fanout pass #7 on board '770b173fa87620f76b989b68200e787b' completed in 1.06 seconds with 29 SMD pins fanouted, 9 not routed, 0 insert errors, +1 extra via (0 SMD pins still to check in pass, ripup costs=700).
+2026-11-23 18:59:11.307 INFO   [7D50B8\6C5F22] Fanout pass #8 on board '7a83e17d26f59ef9ad06a4242adcb488' completed in 1.03 seconds with 27 SMD pins fanouted, 7 not routed, 0 insert errors, +1 extra via (0 SMD pins still to check in pass, ripup costs=800).
+2026-11-23 18:59:12.321 INFO   [7D50B8\6C5F22] Fanout pass #9 on board '818823ffc8b2224d023a270b5b6a0b0b' completed in 1.00 seconds with 27 SMD pins fanouted, 7 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=900).
+2026-11-23 18:59:13.356 INFO   [7D50B8\6C5F22] Fanout pass #10 on board '57d65517229f484a048d677a0eabd0af' completed in 1.02 seconds with 27 SMD pins fanouted, 7 not routed, 0 insert errors, +1 extra via (0 SMD pins still to check in pass, ripup costs=1000).
+2026-11-23 18:59:14.372 INFO   [7D50B8\6C5F22] Fanout pass #11 on board '809bc423acaeca4978957ce7d4aff956' completed in 1.00 seconds with 27 SMD pins fanouted, 7 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=1100).
+2026-11-23 18:59:15.412 INFO   [7D50B8\6C5F22] Fanout pass #12 on board '8f3cc8b762418dcb9ce61532d3e2c797' completed in 1.02 seconds with 27 SMD pins fanouted, 7 not routed, 0 insert errors, +1 extra via (0 SMD pins still to check in pass, ripup costs=1200).
+2026-11-23 18:59:16.417 INFO   [7D50B8\6C5F22] Fanout pass #13 on board '5190780481342e106ea5c17be3d211db' completed in 0.99 seconds with 27 SMD pins fanouted, 7 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=1300).
+2026-11-23 18:59:17.439 INFO   [7D50B8\6C5F22] Fanout pass #14 on board '32ea4bf55ad80850ed7262c763630278' completed in 1.00 seconds with 27 SMD pins fanouted, 7 not routed, 0 insert errors, +1 extra via (0 SMD pins still to check in pass, ripup costs=1400).
+2026-11-23 18:59:18.451 INFO   [7D50B8\6C5F22] Fanout pass #15 on board 'd325cd669f389ab81c257e1e1c134fff' completed in 0.99 seconds with 27 SMD pins fanouted, 7 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=1500).
+2026-11-23 18:59:19.490 INFO   [7D50B8\6C5F22] Fanout pass #16 on board '97aa9fd511c60a75206165f49dd71532' completed in 1.02 seconds with 27 SMD pins fanouted, 7 not routed, 0 insert errors, +1 extra via (0 SMD pins still to check in pass, ripup costs=1600).
+2026-11-23 18:59:20.505 INFO   [7D50B8\6C5F22] Fanout pass #17 on board '28bc157b8c802d9de4b89c587c3758bb' completed in 1.00 seconds with 27 SMD pins fanouted, 7 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=1700).
+2026-11-23 18:59:21.547 INFO   [7D50B8\6C5F22] Fanout pass #18 on board '261e32dda2c524dc98001fe46d5f47cd' completed in 1.02 seconds with 27 SMD pins fanouted, 7 not routed, 0 insert errors, +1 extra via (0 SMD pins still to check in pass, ripup costs=1800).
+2026-11-23 18:59:22.564 INFO   [7D50B8\6C5F22] Fanout pass #19 on board '1f0fe7aa24a3c7382f790dc77b2111dc' completed in 1.00 seconds with 27 SMD pins fanouted, 7 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=1900).
+2026-11-23 18:59:23.592 INFO   [7D50B8\6C5F22] Fanout pass #20 on board '9b9c4c1f4ac29deba3a67d9b70c79a78' completed in 1.01 seconds with 27 SMD pins fanouted, 7 not routed, 0 insert errors, +1 extra via (0 SMD pins still to check in pass, ripup costs=2000).
+2026-11-23 18:59:23.723 INFO   [7D50B8\6C5F22] Fanout stage completed: started with 289 total SMD pins, completed in 54.23 seconds, escaped pins: 276/289 (95.5%), using 53.98 total CPU seconds, 76.02 GB total allocated, and 299.0 MB peak heap usage.
+2026-11-23 18:59:24.158 INFO   [7D50B8\6C5F22] Auto-routing stage started on board '9b9c4c1f4ac29deba3a67d9b70c79a78' with baseline score 719.45 for 49 unrouted items.
+2026-11-23 18:59:29.964 WARN   BasicBoard.normalizeTraces: reached 2000 iterations for net 'BTN_BOOT' — stopping to prevent hang. The board geometry for this net may be oscillating (split/combine cycle); traces are kept as-is and further normalization for this net is suppressed on this board candidate.
+2026-11-23 18:59:37.220 INFO   [7D50B8\6C5F22] Auto-routing pass #1 on board '9b9c4c1f4ac29deba3a67d9b70c79a78' was completed in 12.90 seconds with score 799.22 (35 unrouted and 27 violations), using 67.38 CPU seconds and the job allocated 91.60 GB of memory so far.
+2026-11-23 18:59:49.669 WARN   BasicBoard.normalizeTraces: reached 2000 iterations for net 'TMC_CSN' — stopping to prevent hang. The board geometry for this net may be oscillating (split/combine cycle); traces are kept as-is and further normalization for this net is suppressed on this board candidate.
+2026-11-23 18:59:53.360 INFO   [7D50B8\6C5F22] Auto-routing pass #2 on board 'bf3355f026cfb4d4e7b1eb6dd86c6091' was completed in 15.97 seconds with score 856.20 (25 unrouted and 27 violations), using 83.36 CPU seconds and the job allocated 114.85 GB of memory so far.
+2026-11-23 19:00:00.418 INFO   [7D50B8\6C5F22] Auto-routing pass #3 on board '5954645e9f61c41616aebf5f7418f222' was completed in 6.88 seconds with score 856.20 (25 unrouted and 27 violations), using 90.33 CPU seconds and the job allocated 123.29 GB of memory so far.
+2026-11-23 19:00:07.329 INFO   [7D50B8\6C5F22] Auto-routing pass #4 on board '650908957ac1e074b597633547ae2d51' was completed in 6.74 seconds with score 850.50 (26 unrouted and 27 violations), using 97.30 CPU seconds and the job allocated 131.46 GB of memory so far.
+2026-11-23 19:00:13.887 INFO   [7D50B8\6C5F22] Auto-routing pass #5 on board 'd87720020bda183f3dfcba43a5ef5860' was completed in 6.39 seconds with score 856.20 (25 unrouted and 27 violations), using 103.27 CPU seconds and the job allocated 138.61 GB of memory so far.
+2026-11-23 19:00:20.275 INFO   [7D50B8\6C5F22] Auto-routing pass #6 on board 'e05ef466c641f1cbc4af4c2f6e8a305a' was completed in 6.22 seconds with score 850.50 (26 unrouted and 27 violations), using 110.24 CPU seconds and the job allocated 146.66 GB of memory so far.
+2026-11-23 19:00:27.249 INFO   [7D50B8\6C5F22] Auto-routing pass #7 on board '7505934d6acf9b4e69da8e522c267ec0' was completed in 6.80 seconds with score 850.50 (26 unrouted and 27 violations), using 117.18 CPU seconds and the job allocated 154.59 GB of memory so far.
+2026-11-23 19:00:34.020 INFO   [7D50B8\6C5F22] Auto-routing pass #8 on board 'fb5782a402db7577acc9bc750b2d89cf' was completed in 6.60 seconds with score 856.20 (25 unrouted and 27 violations), using 123.11 CPU seconds and the job allocated 161.45 GB of memory so far.
+2026-11-23 19:00:40.402 INFO   [7D50B8\6C5F22] Auto-routing pass #9 on board '23a601cc69a9f6b115c85e71fe6aecef' was completed in 6.21 seconds with score 850.50 (26 unrouted and 27 violations), using 130.01 CPU seconds and the job allocated 169.36 GB of memory so far.
+2026-11-23 19:00:47.574 INFO   [7D50B8\6C5F22] Auto-routing pass #10 on board '1e25c8a42ab335bab58efd0b90a1ca4b' was completed in 7.00 seconds with score 856.20 (25 unrouted and 27 violations), using 136.99 CPU seconds and the job allocated 177.90 GB of memory so far.
+2026-11-23 19:00:53.457 INFO   [7D50B8\6C5F22] Auto-routing pass #11 on board '72b44a4fdf4ade2ed29fc2e616bc0e0e' was completed in 5.71 seconds with score 861.90 (24 unrouted and 27 violations), using 142.93 CPU seconds and the job allocated 184.78 GB of memory so far.
+2026-11-23 19:01:00.476 INFO   [7D50B8\6C5F22] Auto-routing pass #12 on board 'ecf87eff69b3265c2bbd86ea8f566a51' was completed in 6.84 seconds with score 861.90 (24 unrouted and 27 violations), using 149.84 CPU seconds and the job allocated 192.71 GB of memory so far.
+2026-11-23 19:01:08.599 WARN   BasicBoard.normalizeTraces: reached 2000 iterations for net 'BTN_BOOT' — stopping to prevent hang. The board geometry for this net may be oscillating (split/combine cycle); traces are kept as-is and further normalization for this net is suppressed on this board candidate.
+2026-11-23 19:01:10.512 INFO   [7D50B8\6C5F22] Auto-routing pass #13 on board 'ecf87eff69b3265c2bbd86ea8f566a51' was completed in 10.02 seconds with score 856.20 (25 unrouted and 27 violations), using 159.79 CPU seconds and the job allocated 204.92 GB of memory so far.
+2026-11-23 19:01:16.895 INFO   [7D50B8\6C5F22] Auto-routing pass #14 on board '4018e050c9bdf2fe34f3c483b5044165' was completed in 6.21 seconds with score 861.90 (24 unrouted and 27 violations), using 165.75 CPU seconds and the job allocated 211.81 GB of memory so far.
+2026-11-23 19:01:24.245 INFO   [7D50B8\6C5F22] Auto-routing pass #15 on board 'd826dd63bf7170f127a49726367ca397' was completed in 7.01 seconds with score 861.90 (24 unrouted and 27 violations), using 172.67 CPU seconds and the job allocated 219.58 GB of memory so far.
+2026-11-23 19:01:31.072 INFO   [7D50B8\6C5F22] Auto-routing pass #16 on board '57ef3ba888206490ba15a1628ccf30e9' was completed in 6.66 seconds with score 861.90 (24 unrouted and 27 violations), using 179.65 CPU seconds and the job allocated 227.91 GB of memory so far.
+2026-11-23 19:01:37.890 INFO   [7D50B8\6C5F22] Auto-routing pass #17 on board '7454815c34fa3f386dababf3b93c29f8' was completed in 6.64 seconds with score 867.60 (23 unrouted and 27 violations), using 186.63 CPU seconds and the job allocated 236.15 GB of memory so far.
+2026-11-23 19:01:44.802 INFO   [7D50B8\6C5F22] Auto-routing pass #18 on board '03d74c9fdda759e4e493164d5ec4a441' was completed in 6.73 seconds with score 867.60 (23 unrouted and 27 violations), using 193.58 CPU seconds and the job allocated 244.30 GB of memory so far.
+2026-11-23 19:01:51.623 INFO   [7D50B8\6C5F22] Auto-routing pass #19 on board '04e28d15c564f5691d618ce8fdbe66f2' was completed in 6.65 seconds with score 861.90 (24 unrouted and 27 violations), using 200.55 CPU seconds and the job allocated 252.43 GB of memory so far.
+2026-11-23 19:01:59.344 INFO   [7D50B8\6C5F22] Auto-routing pass #20 on board '03d74c9fdda759e4e493164d5ec4a441' was completed in 0.00 seconds with score 867.60 (23 unrouted and 27 violations), using 207.47 CPU seconds and the job allocated 260.48 GB of memory so far.
+2026-11-23 19:02:06.722 WARN   BasicBoard.normalizeTraces: reached 2000 iterations for net 'BTN_BOOT' — stopping to prevent hang. The board geometry for this net may be oscillating (split/combine cycle); traces are kept as-is and further normalization for this net is suppressed on this board candidate.
+2026-11-23 19:02:09.550 INFO   [7D50B8\6C5F22] Auto-routing pass #21 on board '03d74c9fdda759e4e493164d5ec4a441' was completed in 10.19 seconds with score 867.60 (23 unrouted and 27 violations), using 217.39 CPU seconds and the job allocated 272.51 GB of memory so far.
+2026-11-23 19:02:16.375 INFO   [7D50B8\6C5F22] Auto-routing pass #22 on board '75ab3d06413edd704122c49835eb60e6' was completed in 6.65 seconds with score 861.90 (24 unrouted and 27 violations), using 224.35 CPU seconds and the job allocated 280.70 GB of memory so far.
+2026-11-23 19:02:23.277 INFO   [7D50B8\6C5F22] Auto-routing pass #23 on board '751c79221dd20887a549a7b3e5264e36' was completed in 6.73 seconds with score 867.60 (23 unrouted and 27 violations), using 231.31 CPU seconds and the job allocated 288.99 GB of memory so far.
+2026-11-23 19:02:30.265 INFO   [7D50B8\6C5F22] Auto-routing pass #24 on board '03d74c9fdda759e4e493164d5ec4a441' was completed in 0.00 seconds with score 867.60 (23 unrouted and 27 violations), using 238.27 CPU seconds and the job allocated 297.11 GB of memory so far.
+2026-11-23 19:02:37.593 WARN   BasicBoard.normalizeTraces: reached 2000 iterations for net 'BTN_BOOT' — stopping to prevent hang. The board geometry for this net may be oscillating (split/combine cycle); traces are kept as-is and further normalization for this net is suppressed on this board candidate.
+2026-11-23 19:02:40.417 INFO   [7D50B8\6C5F22] Auto-routing pass #25 on board '03d74c9fdda759e4e493164d5ec4a441' was completed in 10.13 seconds with score 867.60 (23 unrouted and 27 violations), using 248.23 CPU seconds and the job allocated 309.31 GB of memory so far.
+2026-11-23 19:02:47.154 INFO   [7D50B8\6C5F22] Auto-routing pass #26 on board '5620a02c475b38024a8fcffce828a899' was completed in 6.56 seconds with score 861.90 (24 unrouted and 27 violations), using 255.19 CPU seconds and the job allocated 317.60 GB of memory so far.
+2026-11-23 19:02:54.022 INFO   [7D50B8\6C5F22] Auto-routing pass #27 on board 'a568deb41624778ec311d022b4f3faec' was completed in 6.69 seconds with score 867.60 (23 unrouted and 27 violations), using 262.15 CPU seconds and the job allocated 325.76 GB of memory so far.
+2026-11-23 19:02:54.047 INFO   [7D50B8\6C5F22] The router's best score (867.60) has not improved by more than 0.5 points since pass #17. Stopping the auto-router after 27 passes (23 items still unconnected).
+The following connections could not be routed -- please review your design (e.g. check pad clearances, trace width rules, and available routing space):
+  Net 'GND' (3 unrouted connections):
+    - C17-2  ->  R16-2
+    - U1-59  ->  U1-58
+    - U1-57  ->  C2-2
+  Net '+3V3' (2 unrouted connections):
+    - via  ->  R24-1
+    - C7-1  ->  R21-1
+  Net 'TMC_OV' (2 unrouted connections):
+    - U2-13  ->  via
+    - U2-13  ->  U1-33
+  Net 'VMOT' (1 unrouted connection):
+    - C15-2  ->  C16-1
+  Net 'TMC_SLEEPN' (1 unrouted connection):
+    - U2-25  ->  R21-2
+  Net 'SPI_MOSI' (1 unrouted connection):
+    - U1-29  ->  U2-28
+  Net 'AUX_IN' (2 unrouted connections):
+    - via  ->  R23-2
+    - U2-31  ->  R23-2
+  Net 'VBUS_OUT' (1 unrouted connection):
+    - R41-1  ->  U7-6
+  Net 'BTN_BOOT' (1 unrouted connection):
+    - SW1-1  ->  U1-4
+  Net 'VBUS_SNS' (1 unrouted connection):
+    - R6-1  ->  via
+  Net 'I2C_SDA' (1 unrouted connection):
+    - via  ->  U1-14
+  Net 'USB_DP' (1 unrouted connection):
+    - U8-1  ->  J1-B6
+  Net 'VBUS_IN' (4 unrouted connections):
+    - U4-1  ->  via
+    - U5-3  ->  via
+    - U5-3  ->  R5-1
+    - R5-1  ->  C4-1
+  Net 'CC1_IN' (1 unrouted connection):
+    - U4-7  ->  J1-A5
+  Net 'BUCK_FB' (1 unrouted connection):
+    - U5-8  ->  R7-2
+2026-11-23 19:02:54.525 INFO   [7D50B8\6C5F22] Auto-routing stage completed: started with 80 unrouted nets, completed in 265.33 seconds, final score: 867.60 (23 unrouted and 27 violations), using 262.15 total CPU seconds, 325.76 GB total allocated, and 460.1 MB peak heap usage.
+2026-11-23 19:02:54.699 INFO   [7D50B8\6C5F22] Skipping optimization stage: the board has 23 unrouted connection(s) (optimizer only runs on completely routed boards).
+2026-11-23 19:02:54.724 INFO   [7D50B8\6C5F22] Job '7D50B8\6C5F22' finished with state: COMPLETED (elapsed: 4 minutes 25.99 seconds, finished at UTC: 2026-11-24T03:02:54.723791Z).
+2026-11-23 19:02:54.730 INFO   Saving output file '/Users/lindsay/Projects/bt-step/hardware/kicad/bt-step.r2.ses' (SES)...
+2026-11-23 19:02:54.732 INFO   Successfully saved output file '/Users/lindsay/Projects/bt-step/hardware/kicad/bt-step.r2.ses' (156187 bytes).

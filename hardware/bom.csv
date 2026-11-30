@@ -1,0 +1,22 @@
+ref,function,part,package,lcsc,qty,jlc_class,stock_2026-11-23 (JLC/LCSC),notes
+U1,MCU + Wi-Fi/BLE,ESP32-S3-MINI-1U-N8,15.4x15.4x2.4 module,C2980299,1,Extended,2636/2340,u.FL antenna
+U2,stepper driver + motion controller,TMC5240ATJ+T,TQFN-32 5x5,C7494373,1,Extended,2532/2532,
+U3,magnetic encoder,MT6701CT-STD-R,SOP-8,C3003196,1,Extended,465/0,PCB underside centred on shaft
+U4,USB PD sink,CH224Q,DFN-10 2x2,C46061833,1,Extended,19492/12819,CFG1 120k = 20 V; I2C status
+U5,3V3 buck,TPS62933DRLR,SOT-583,C3200405,1,Extended,10640/9961,
+U6,VMOT eFuse,TPS259470ARPWR,VQFN-HR-10 2x2,C3662799,1,Extended,4750/4487,ILM 1.33k = 2.5 A
+U7,OUT eFuse,TPS259470ARPWR,VQFN-HR-10 2x2,C3662799,1,Extended,4750/4487,ILM 1.1k = 3 A
+U8,USB ESD,USBLC6-2SC6,SOT-23-6,C7519,1,Extended,36391/32780,
+L1,buck inductor 4.7 uH,Sunlord WPN4020H4R7MT,4x4x2,C98363,1,Extended,31752/-,
+D1 D2,TVS,Littelfuse SMBJ22A,SMB,C224015,2,Extended,1827/1825,alt BORN C151920
+C10,VMOT bulk 47 uF 35 V,Panasonic EEH-ZA1V470P,6.3 dia x 5.8,C178639,1,Extended,7823/7667,6.1 mm max height
+J1 J2,USB-C IN / OUT,HRO TYPE-C-31-M-12,top-mount 16P,C165948,2,Extended,464430/445905,4 THT shell legs
+J3,motor connector,JST S4B-PH-SM4-K-TB,PH 2.0 4P SMD RA,C265332,1,Extended,2442/2442,11.9x8.6 footprint
+J4,AUX (endstop),JST SM03B-SRSS-TB,SH 1.0 3P SMD RA,C160403,1,Extended,20962/19640,
+LED1,status LED,XINGLIGHT XL-1615RGBC-RF,1.6x1.5 RGB CA,C965840,1,Extended,586110/573500,
+SW1,BOOT / pair,XUNPU TS-1088-AR02016,3.9x3.0x2.0,C720477,1,Basic,782990/501010,
+passives,R/C (see kicad/bom_generated.csv),,0402/0603/0805/1206,match at order,~60,mostly Basic,,
+AE1,2.4 GHz FPC antenna,u.FL FPC ~35x9 mm,adhesive,,1,,,buy separately
+M1,encoder magnet,diametric NdFeB 8x2.5 mm N35+,,,1,,,buy separately
+MOT1,motor,17HS4401(S) class 1.7 A 1.5 ohm 2.8 mH 40 mm,NEMA 17,,1,,,confirm rear shaft access + M3 through-screws
+HW1,screws,M3 button head ~16 mm longer than motor originals,,,4,,,measure originals first

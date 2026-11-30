@@ -1,0 +1,206 @@
+2026-11-25 16:34:50.371 INFO   Freerouting v2.5.0 (build-date: 2026-10-05)
+2026-11-25 16:34:50.641 INFO   Hardware: 10 CPU cores, 374 CPU score, 8192 MB RAM
+2026-11-25 16:34:50.645 WARN   GUI is disabled and you don't have a console available, so the only feedback from Freerouting is in the log.
+2026-11-25 16:34:51.948 INFO   [E5876D\469085] Loading board file 'bt-step-battery.dsn'...
+2026-11-25 16:34:52.066 WARN   Power-plane validation failed:
+- Dedicated power layer 'In2.Cu' has overlapping conduction areas: Area (ID 8, Net(s): [GND]) and Area (ID 4, Net(s): [VMOT]) overlap.
+- Dedicated power layer 'In2.Cu' has overlapping conduction areas: Area (ID 7, Net(s): [VBUS_IN]) and Area (ID 6, Net(s): [VBUS_IN]) overlap.
+- Dedicated power layer 'In2.Cu' has overlapping conduction areas: Area (ID 7, Net(s): [VBUS_IN]) and Area (ID 4, Net(s): [VMOT]) overlap.
+- Dedicated power layer 'In2.Cu' has overlapping conduction areas: Area (ID 6, Net(s): [VBUS_IN]) and Area (ID 4, Net(s): [VMOT]) overlap.
+- Dedicated power layer 'In2.Cu' has overlapping conduction areas: Area (ID 6, Net(s): [VBUS_IN]) and Area (ID 3, Net(s): [VBUS_IN]) overlap.
+- Dedicated power layer 'In2.Cu' has overlapping conduction areas: Area (ID 5, Net(s): [VBUS_OUT]) and Area (ID 4, Net(s): [VMOT]) overlap.
+- Dedicated power layer 'In2.Cu' has overlapping conduction areas: Area (ID 5, Net(s): [VBUS_OUT]) and Area (ID 3, Net(s): [VBUS_IN]) overlap.
+
+Proper Definition and Best Practices for Power Planes:
+1. What Belongs on a Power Plane:
+   - Solid Copper Pours: A single, uninterrupted sheet of copper assigned to one voltage (e.g., +3.3V).
+   - Split Planes: Multiple distinct voltage zones divided by thin isolation gaps (puzzle pieces).
+   - Vias and Anti-Pads: Plated holes passing through the board, surrounded by circular voids (anti-pads) to prevent shorting.
+   - Thermal Reliefs: Spoked connections for vias or pins that connect to the plane, facilitating soldering.
+2. Why Signal Wires/Traces are Banned:
+   - Destroyed Return Paths: High-speed signals on adjacent layers couple to the solid plane below/above as return paths. Crossing a trace gap detours return currents, causing severe EMI and signal integrity issues.
+   - Compromised Power Delivery: Power planes should provide the lowest impedance path. Routing traces chops up the copper, creating bottleneck restrictions and voltage drops.
+
+2026-11-25 16:34:52.077 INFO   [E5876D\469085] Job 'E5876D\469085' started at 2026-11-26T00:34:52.076977Z.
+2026-11-25 16:34:52.174 INFO   New version available: v2.6.0
+2026-11-25 16:34:52.186 WARN   Design Warning: Board has 79 pre-existing clearance violation(s) in the loaded design (before routing):
+  - 79 unfixable violation(s) (cannot be resolved by Freerouting):
+      * 4 pin-to-pin clearance violations:
+          - J1.B4A9 [net VBUS_IN] <-> J1.B1A12 [net GND]
+          - J1.A4B9 [net VBUS_IN] <-> J1.A1B12 [net GND]
+          - J2.B4A9 [net VBUS_OUT] <-> J2.B1A12 [net GND]
+          - J2.A4B9 [net VBUS_OUT] <-> J2.A1B12 [net GND]
+      * 75 fixed trace/via clearance violations (first 5 shown):
+          - FixedVia#1379 [net VMOT] <-> FixedVia#1378 [net VMOT]
+          - FixedVia#1379 [net VMOT] <-> FixedVia#1378 [net VMOT]
+          - FixedVia#1379 [net VMOT] <-> FixedVia#1378 [net VMOT]
+          - FixedVia#1379 [net VMOT] <-> FixedVia#1378 [net VMOT]
+          - FixedVia#1376 [net VBUS_OUT] <-> FixedVia#1375 [net VBUS_OUT]
+          ... and 70 more
+  - 0 potentially fixable violations
+Notice: Freerouting does not modify component placement, board outlines, or fixed items.
+Resolving these 79 unfixable violation(s) is the responsibility of the board author in their EDA tool (e.g. KiCad).
+2026-11-25 16:34:52.219 INFO   [E5876D\469085] Pipeline thread limits: autorouter pass is single-threaded, optimizer.max_threads=9.
+2026-11-25 16:34:52.325 INFO   [E5876D\469085] Fanout stage started on board 'b1d7379746c9c1ca9fc238c072e7ccd5' with 347 of 414 SMD pins needing fanout (44 already connected, 23 netless).
+2026-11-25 16:34:58.018 WARN   BasicBoard.normalizeTraces: reached 2000 iterations for net 'VBUS_IN' — stopping to prevent hang. The board geometry for this net may be oscillating (split/combine cycle); traces are kept as-is and further normalization for this net is suppressed on this board candidate.
+2026-11-25 16:35:12.767 WARN   BasicBoard.normalizeTraces: reached 2000 iterations for net 'CHG_PMID' — stopping to prevent hang. The board geometry for this net may be oscillating (split/combine cycle); traces are kept as-is and further normalization for this net is suppressed on this board candidate.
+2026-11-25 16:35:17.866 WARN   BasicBoard.normalizeTraces: reached 2000 iterations for net 'CHG_SW2' — stopping to prevent hang. The board geometry for this net may be oscillating (split/combine cycle); traces are kept as-is and further normalization for this net is suppressed on this board candidate.
+2026-11-25 16:35:18.657 INFO   [E5876D\469085] Fanout pass #1 on board '54a25015f4ff29b716b6dfce7c0d5e5a' completed in 26.25 seconds with 228 SMD pins fanouted, 23 not routed, 0 insert errors, +23 extra vias (0 SMD pins still to check in pass, ripup costs=100).
+2026-11-25 16:35:20.509 INFO   [E5876D\469085] Fanout pass #2 on board '2a0eba5cb1ddb4dd902a0d0969d18ce0' completed in 1.84 seconds with 58 SMD pins fanouted, 23 not routed, 0 insert errors, +5 extra vias (0 SMD pins still to check in pass, ripup costs=200).
+2026-11-25 16:35:25.040 WARN   BasicBoard.normalizeTraces: reached 2000 iterations for net 'VSYS' — stopping to prevent hang. The board geometry for this net may be oscillating (split/combine cycle); traces are kept as-is and further normalization for this net is suppressed on this board candidate.
+2026-11-25 16:35:25.791 INFO   [E5876D\469085] Fanout pass #3 on board 'c260da348c0a244fcc1bdd7f04fad2e9' completed in 5.27 seconds with 44 SMD pins fanouted, 13 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=300).
+2026-11-25 16:35:26.898 INFO   [E5876D\469085] Fanout pass #4 on board 'd1ad8c3fbed5cee5129541f7fd164088' completed in 1.09 seconds with 41 SMD pins fanouted, 15 not routed, 0 insert errors, +3 extra vias (0 SMD pins still to check in pass, ripup costs=400).
+2026-11-25 16:35:27.959 INFO   [E5876D\469085] Fanout pass #5 on board '2e112f09a68692bfd3babbb7aba6ce69' completed in 1.05 seconds with 40 SMD pins fanouted, 13 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=500).
+2026-11-25 16:35:29.022 INFO   [E5876D\469085] Fanout pass #6 on board 'b69a384c91b2d1d2b1477253c4607f16' completed in 1.05 seconds with 39 SMD pins fanouted, 14 not routed, 0 insert errors, +1 extra via (0 SMD pins still to check in pass, ripup costs=600).
+2026-11-25 16:35:30.085 INFO   [E5876D\469085] Fanout pass #7 on board 'e12f2c16abc07ed29287861c9ff263be' completed in 1.05 seconds with 40 SMD pins fanouted, 13 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=700).
+2026-11-25 16:35:31.150 INFO   [E5876D\469085] Fanout pass #8 on board 'a2de75905e1cdc28de78b3b466ceb4ac' completed in 1.05 seconds with 39 SMD pins fanouted, 14 not routed, 0 insert errors, +1 extra via (0 SMD pins still to check in pass, ripup costs=800).
+2026-11-25 16:35:32.215 INFO   [E5876D\469085] Fanout pass #9 on board '13fc8288aaf1bef5f46932f3b8629d31' completed in 1.05 seconds with 40 SMD pins fanouted, 13 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=900).
+2026-11-25 16:35:33.261 INFO   [E5876D\469085] Fanout pass #10 on board '564ed728d26d0fd5d3153aa9ee4231df' completed in 1.03 seconds with 39 SMD pins fanouted, 14 not routed, 0 insert errors, +1 extra via (0 SMD pins still to check in pass, ripup costs=1000).
+2026-11-25 16:35:34.310 INFO   [E5876D\469085] Fanout pass #11 on board '27150744a7a1d51159780c59452899cb' completed in 1.03 seconds with 40 SMD pins fanouted, 13 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=1100).
+2026-11-25 16:35:35.346 INFO   [E5876D\469085] Fanout pass #12 on board '1cfdcc0a0481fa5b0a10f135446c7517' completed in 1.02 seconds with 39 SMD pins fanouted, 14 not routed, 0 insert errors, +1 extra via (0 SMD pins still to check in pass, ripup costs=1200).
+2026-11-25 16:35:36.401 INFO   [E5876D\469085] Fanout pass #13 on board '1bd658a8a67a73cef4880dbaed031ab4' completed in 1.04 seconds with 40 SMD pins fanouted, 13 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=1300).
+2026-11-25 16:35:37.440 INFO   [E5876D\469085] Fanout pass #14 on board '1929f0f6c80550ba4c6079fc981e27ce' completed in 1.02 seconds with 39 SMD pins fanouted, 14 not routed, 0 insert errors, +1 extra via (0 SMD pins still to check in pass, ripup costs=1400).
+2026-11-25 16:35:38.498 INFO   [E5876D\469085] Fanout pass #15 on board '1185da04a7923c36a4481d31effb54f1' completed in 1.04 seconds with 40 SMD pins fanouted, 13 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=1500).
+2026-11-25 16:35:39.543 INFO   [E5876D\469085] Fanout pass #16 on board '7a7b0a5de2f791ff43aa4f746e247c0a' completed in 1.03 seconds with 39 SMD pins fanouted, 14 not routed, 0 insert errors, +1 extra via (0 SMD pins still to check in pass, ripup costs=1600).
+2026-11-25 16:35:40.587 INFO   [E5876D\469085] Fanout pass #17 on board '91eee83e878ae24f4a9fc4cd3f6a6b49' completed in 1.03 seconds with 40 SMD pins fanouted, 13 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=1700).
+2026-11-25 16:35:41.638 INFO   [E5876D\469085] Fanout pass #18 on board '413ec61d13e078538ecb032a8586b11b' completed in 1.04 seconds with 39 SMD pins fanouted, 14 not routed, 0 insert errors, +1 extra via (0 SMD pins still to check in pass, ripup costs=1800).
+2026-11-25 16:35:42.681 INFO   [E5876D\469085] Fanout pass #19 on board '0f5fdfd853c2aeaa109a4a10e17657db' completed in 1.03 seconds with 40 SMD pins fanouted, 13 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=1900).
+2026-11-25 16:35:43.740 INFO   [E5876D\469085] Fanout pass #20 on board '84b6db82f8c2761bd0c6fc72fda97580' completed in 1.04 seconds with 39 SMD pins fanouted, 14 not routed, 0 insert errors, +1 extra via (0 SMD pins still to check in pass, ripup costs=2000).
+2026-11-25 16:35:43.889 INFO   [E5876D\469085] Fanout stage completed: started with 391 total SMD pins, completed in 51.50 seconds, escaped pins: 359/391 (91.8%), using 49.58 total CPU seconds, 47.91 GB total allocated, and 254.2 MB peak heap usage.
+2026-11-25 16:35:44.370 INFO   [E5876D\469085] Auto-routing stage started on board '84b6db82f8c2761bd0c6fc72fda97580' with baseline score 770.65 for 53 unrouted items.
+2026-11-25 16:35:51.639 WARN   BasicBoard.normalizeTraces: reached 2000 iterations for net 'VBAT' — stopping to prevent hang. The board geometry for this net may be oscillating (split/combine cycle); traces are kept as-is and further normalization for this net is suppressed on this board candidate.
+2026-11-25 16:35:58.229 INFO   [E5876D\469085] Auto-routing pass #1 on board '84b6db82f8c2761bd0c6fc72fda97580' was completed in 13.68 seconds with score 817.21 (42 unrouted and 79 violations), using 63.08 CPU seconds and the job allocated 62.79 GB of memory so far.
+2026-11-25 16:36:03.764 INFO   [E5876D\469085] Auto-routing pass #2 on board 'ac824b3fa55f0122a33374c4f9cb77b7' was completed in 5.36 seconds with score 453.02 (128 unrouted and 83 violations), using 69.06 CPU seconds and the job allocated 69.17 GB of memory so far.
+2026-11-25 16:36:08.555 INFO   [E5876D\469085] Auto-routing pass #3 on board '47b5805debf7347387a40d61c3fc2d9a' was completed in 4.72 seconds with score 584.41 (97 unrouted and 79 violations), using 74.05 CPU seconds and the job allocated 73.93 GB of memory so far.
+2026-11-25 16:36:12.763 INFO   [E5876D\469085] Auto-routing pass #4 on board 'd93f07b9d05d0ea2638cdf2d41363982' was completed in 4.12 seconds with score 432.03 (133 unrouted and 79 violations), using 78.04 CPU seconds and the job allocated 77.94 GB of memory so far.
+2026-11-25 16:36:17.248 INFO   [E5876D\469085] Auto-routing pass #5 on board '297f542c46790f9a7bf53567da53318f' was completed in 4.42 seconds with score 478.59 (122 unrouted and 79 violations), using 82.03 CPU seconds and the job allocated 81.79 GB of memory so far.
+2026-11-25 16:36:22.818 INFO   [E5876D\469085] Auto-routing pass #6 on board '20f08f9110afaf3afe22fed0f3a2781d' was completed in 5.51 seconds with score 448.96 (129 unrouted and 79 violations), using 88.01 CPU seconds and the job allocated 88.08 GB of memory so far.
+2026-11-25 16:36:27.496 INFO   [E5876D\469085] Auto-routing pass #7 on board '44cedf97d7dc063c425f491046f0fc77' was completed in 4.61 seconds with score 465.89 (125 unrouted and 79 violations), using 93.01 CPU seconds and the job allocated 93.08 GB of memory so far.
+2026-11-25 16:36:31.587 INFO   [E5876D\469085] Auto-routing pass #8 on board 'ac824b3fa55f0122a33374c4f9cb77b7' was completed in 0.00 seconds with score 817.21 (42 unrouted and 79 violations), using 97.00 CPU seconds and the job allocated 96.88 GB of memory so far.
+2026-11-25 16:36:35.959 INFO   [E5876D\469085] Auto-routing pass #9 on board 'ac824b3fa55f0122a33374c4f9cb77b7' was completed in 4.36 seconds with score 457.43 (127 unrouted and 79 violations), using 100.98 CPU seconds and the job allocated 101.43 GB of memory so far.
+2026-11-25 16:36:41.692 WARN   BasicBoard.normalizeTraces: reached 2000 iterations for net 'VBUS_IN' — stopping to prevent hang. The board geometry for this net may be oscillating (split/combine cycle); traces are kept as-is and further normalization for this net is suppressed on this board candidate.
+2026-11-25 16:36:46.739 INFO   [E5876D\469085] Auto-routing pass #10 on board '700bf3ef477dda905555c69b09ca7c5d' was completed in 10.72 seconds with score 609.81 (91 unrouted and 79 violations), using 111.63 CPU seconds and the job allocated 113.08 GB of memory so far.
+2026-11-25 16:36:50.674 INFO   [E5876D\469085] Auto-routing pass #11 on board '301b0903eabdef04f5108cf50a1f1a8e' was completed in 3.77 seconds with score 461.66 (126 unrouted and 79 violations), using 115.63 CPU seconds and the job allocated 117.13 GB of memory so far.
+2026-11-25 16:36:58.742 WARN   BasicBoard.normalizeTraces: reached 2000 iterations for net 'VBAT' — stopping to prevent hang. The board geometry for this net may be oscillating (split/combine cycle); traces are kept as-is and further normalization for this net is suppressed on this board candidate.
+2026-11-25 16:36:59.197 INFO   [E5876D\469085] Auto-routing pass #12 on board 'ac824b3fa55f0122a33374c4f9cb77b7' was completed in 0.00 seconds with score 817.21 (42 unrouted and 79 violations), using 123.61 CPU seconds and the job allocated 126.26 GB of memory so far.
+2026-11-25 16:37:04.078 INFO   [E5876D\469085] Auto-routing pass #13 on board 'ac824b3fa55f0122a33374c4f9cb77b7' was completed in 4.87 seconds with score 461.66 (126 unrouted and 79 violations), using 128.58 CPU seconds and the job allocated 131.75 GB of memory so far.
+2026-11-25 16:37:09.515 WARN   BasicBoard.normalizeTraces: reached 2000 iterations for net 'VBUS_IN' — stopping to prevent hang. The board geometry for this net may be oscillating (split/combine cycle); traces are kept as-is and further normalization for this net is suppressed on this board candidate.
+2026-11-25 16:37:15.194 INFO   [E5876D\469085] Auto-routing pass #14 on board 'c2c184e345a4866530ad7028dce0a060' was completed in 11.06 seconds with score 622.51 (88 unrouted and 79 violations), using 139.56 CPU seconds and the job allocated 143.73 GB of memory so far.
+2026-11-25 16:37:19.061 INFO   [E5876D\469085] Auto-routing pass #15 on board '9c6e9b61b5273c7287000ebe47585c24' was completed in 3.78 seconds with score 461.66 (126 unrouted and 79 violations), using 143.54 CPU seconds and the job allocated 147.63 GB of memory so far.
+2026-11-25 16:37:29.052 WARN   BasicBoard.normalizeTraces: reached 2000 iterations for net 'VSYS' — stopping to prevent hang. The board geometry for this net may be oscillating (split/combine cycle); traces are kept as-is and further normalization for this net is suppressed on this board candidate.
+2026-11-25 16:37:31.594 INFO   [E5876D\469085] Auto-routing pass #16 on board 'ac824b3fa55f0122a33374c4f9cb77b7' was completed in 0.00 seconds with score 817.21 (42 unrouted and 79 violations), using 155.48 CPU seconds and the job allocated 160.73 GB of memory so far.
+2026-11-25 16:37:36.594 INFO   [E5876D\469085] Auto-routing pass #17 on board 'ac824b3fa55f0122a33374c4f9cb77b7' was completed in 4.99 seconds with score 461.66 (126 unrouted and 79 violations), using 160.45 CPU seconds and the job allocated 166.24 GB of memory so far.
+2026-11-25 16:37:42.004 WARN   BasicBoard.normalizeTraces: reached 2000 iterations for net 'VBUS_IN' — stopping to prevent hang. The board geometry for this net may be oscillating (split/combine cycle); traces are kept as-is and further normalization for this net is suppressed on this board candidate.
+2026-11-25 16:37:47.422 INFO   [E5876D\469085] Auto-routing pass #18 on board '88be55da6393bf0fc88d19847602edc6' was completed in 10.77 seconds with score 630.97 (86 unrouted and 79 violations), using 171.43 CPU seconds and the job allocated 178.33 GB of memory so far.
+2026-11-25 16:37:47.439 INFO   [E5876D\469085] The router's best score (817.21) has not improved by more than 0.5 points since pass #8. Stopping the auto-router after 18 passes (42 items still unconnected).
+The following connections could not be routed -- please review your design (e.g. check pad clearances, trace width rules, and available routing space):
+  Net 'GND' (46 unrouted connections):
+    - U2-7  ->  U2-8
+    - U2-7  ->  U2-6
+    - conductionarea  ->  R50-2
+    - U2-6  ->  U2-4
+    - U2-4  ->  U2-2
+    - U2-32  ->  U2-30
+    - R13-2  ->  C9-2
+    - U2-10  ->  U2-8
+    - U2-32  ->  U2-2
+    - R13-2  ->  C30-2
+    - R41-2  ->  C25-2
+    - RT1-2  ->  J1-B1A12
+    - U6-8  ->  C9-2
+    - U2-6  ->  C13-2
+    - R32-2  ->  U2-32
+    - C3-2  ->  C2-2
+    - C37-2  ->  C16-2
+    - U8-2  ->  R1-2
+    - D2-2  ->  J4-3
+    - R36-2  ->  U7-8
+    - C24-2  ->  J2-B1A12
+    - C3-2  ->  C4-2
+    - J2-3  ->  D2-2
+    - C18-2  ->  C36-2
+    - C10-2  ->  C11-2
+    - C19-2  ->  conductionarea
+    - C11-2  ->  R15-2
+    - U3-4  ->  C20-2
+    - C38-2  ->  C17-2
+    - J1-4  ->  C1-2
+    - U2-4  ->  via
+    - U1-65  ->  C23-2
+    - C19-2  ->  C38-2
+    - J2-A1B12  ->  C25-2
+    - C18-2  ->  R9-2
+    - C39-2  ->  C30-2
+    - R34-2  ->  via
+    - U1-61@2  ->  C6-2
+    - via  ->  R1-2
+    - C18-2  ->  C16-2
+    - J2-2  ->  LED3-1
+    - R15-2  ->  R9-2
+    - C8-2  ->  D1-2
+    - R1-2  ->  C20-2
+    - J1-3  ->  SW1-2
+    - C35-2  ->  J3-5
+  Net 'VBUS_IN' (11 unrouted connections):
+    - conductionarea  ->  conductionarea
+    - conductionarea  ->  conductionarea
+    - U9-3  ->  U9-2
+    - C31-1  ->  via
+    - U9-9  ->  U9-8
+    - U9-8  ->  via
+    - U9-2  ->  conductionarea
+    - C1-1  ->  U4-1
+    - D1-1  ->  C1-1
+    - C30-1  ->  via
+    - C1-1  ->  R5-1
+  Net 'VMOT' (8 unrouted connections):
+    - C15-2  ->  C18-1
+    - C16-1  ->  via
+    - C17-1  ->  via
+    - C18-1  ->  via
+    - U6-6  ->  C10-1
+    - via  ->  R14-1
+    - C19-1  ->  C17-1
+    - conductionarea  ->  D2-1
+  Net 'OUT_CC1' (1 unrouted connection):
+    - R37-2  ->  via
+  Net 'OUT_CC2' (1 unrouted connection):
+    - R38-2  ->  via
+  Net '+3V3' (2 unrouted connections):
+    - via  ->  via
+    - R7-1  ->  R56-1
+  Net 'TMC_DRV_ENN' (1 unrouted connection):
+    - R17-2  ->  U1-22
+  Net 'VBAT_PACK' (2 unrouted connections):
+    - Q1-3  ->  J5-2
+    - J5-2  ->  R55-1
+  Net 'BAT_LED4' (1 unrouted connection):
+    - U1-44  ->  R63-1
+  Net 'CHG_INTn' (2 unrouted connections):
+    - U1-12  ->  R58-2
+    - U9-21  ->  R58-2
+  Net 'OUT_FLTn' (1 unrouted connection):
+    - U7-4  ->  U1-40
+  Net 'CHG_PMID' (2 unrouted connections):
+    - C33-1  ->  C34-1
+    - C34-1  ->  C35-1
+  Net 'VMOT_OVLO' (1 unrouted connection):
+    - R10-2  ->  R11-1
+  Net 'CHG_BTST1' (1 unrouted connection):
+    - U9-4  ->  C41-1
+  Net 'CHG_ILIM' (2 unrouted connections):
+    - U9-17  ->  R52-1
+    - R52-1  ->  R51-2
+  Net 'CHG_BATP' (1 unrouted connection):
+    - U9-18  ->  R55-2
+  Net 'CHG_BTST2' (1 unrouted connection):
+    - C42-1  ->  U9-19
+  Net 'VBAT' (1 unrouted connection):
+    - U9-22  ->  Q1-2
+  Net 'CHG_SW2' (1 unrouted connection):
+    - U9-26  ->  C42-2
+2026-11-25 16:37:48.097 INFO   [E5876D\469085] Auto-routing stage completed: started with 225 unrouted nets, completed in 175.72 seconds, final score: 817.21 (42 unrouted and 79 violations), using 172.43 total CPU seconds, 179.12 GB total allocated, and 381.2 MB peak heap usage.
+2026-11-25 16:37:48.261 INFO   [E5876D\469085] Skipping optimization stage: the board has 42 unrouted connection(s) (optimizer only runs on completely routed boards).
+2026-11-25 16:37:48.283 INFO   [E5876D\469085] Job 'E5876D\469085' finished with state: COMPLETED (elapsed: 2 minutes 56.21 seconds, finished at UTC: 2026-11-26T00:37:48.282923Z).
+2026-11-25 16:37:48.300 INFO   Saving output file '/Users/lindsay/Projects/bt-step/hardware/kicad-battery/bt-step-battery.ses' (SES)...
+2026-11-25 16:37:48.303 INFO   Successfully saved output file '/Users/lindsay/Projects/bt-step/hardware/kicad-battery/bt-step-battery.ses' (60520 bytes).
