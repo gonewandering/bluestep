@@ -1,0 +1,375 @@
+    A                         B   C   D   E      F                                                      G
+
+
+
+
+5                                                                                                                             5
+
+
+
+
+        Revision History
+          Version 1.0:
+             First release.
+
+
+
+
+4                                                                                                                             4
+
+
+
+
+3                                                                                                                             3
+
+
+
+
+2                                                                                                                             2
+
+
+
+
+1                                                                                                                             1
+
+                                                               OPEN SOURCE
+
+
+
+
+                                              Designed by:           Approved by:   Schematic title:        Revision:
+
+                                                        MM                     SK    TMC5240-EVAL                       1.0
+                                              Release date:                         Sheet title:            Sheet:
+
+                                                              2022-01-10             REVISION HISTORY                1/3
+    A                         B   C   D   E      F                                                      G
+    A                                                             B                                                                                      C                                                                                          D                                                                            E                                                                                                F                                                            G
+
+
+
+
+         Interface Connector                                                                                                                      Supply Connector                                                                                                                                                          VCC IO
+                                                                                                                                                                                                                                                                                                                                                         +5V_USB                              +VCC_IO                                     +3.3V_USB
+                                                                   J201                                   +5V_VM
+                                                                                                                                                                      J202                                                                                       +VM                                                                                                      R201                                         R202
+5                                                           43                 44                                                                                                                                                                                                                                                                                                                                                                                                                                    5
+                                                                                                                                                                                  1
+                                                            41                 42
+                                                NC
+                                                                                                                                                                                  2                                                                                                                                                                                            0R                                         0R
+                                                            39                 40                                                                                                                                                                                                                                                                                              0603                                       0603
+                                                NC                                           NC
+                                                                                                                                                             PT115-T330-02                                 1                          1                              1                                                                                                 Not mounted
+                                                            37                 38
+                  DIAG1/UART_RX                                                                           DIAG0                                                     PT115-T330-02
+
+                                                            35                 36
+                                                                                                                                                                                                               D201                         C201                         C202
+                             IREF_R2                                                                      IREF_R3                                                                                                                                                                                                                                                                             IC201
+                                                                                                                                                                                                               TPSMB36A                     150uF/50V                    150uF/50V
+                                                            33                 34                                                                                                                              SMB                          EL100                        EL100
+                         SPI_MISO                                                            NC
+                                                                                                                                                                                                           2                          2                              2                                                                                                          1                                         3
+                                                                                                                                                                                                                                                                                                                                                                                       IN                OUTPUT
+                                                            31                 32
+                             SPI_SCK                                                                      SPI_MOSI
+                                                                                                                                                                                                                                                                                                                                                                                5                                         4
+                                                                                                                                                                                                                                                                                                                                                                                       SHDN                       FB
+                                                            29                 30
+                                                NC                                                        SPI_CS_DRV                                                                       GND           GND                        GND                          GND
+                                                                                                                                                                                                                                                                                                                                                                                                                          6
+                                                                                                                                                                                                                                                                                                                                                 C207                                                         POK                     NC              C208
+                                                            27                 28
+                                                NC                                           NC                                                                                                                                                                                                                                                                                                 GND
+                                                                                                                                                                                                                                                                                                                                             1uF/16V                                                                                                  4.7uF/6.3V
+                                                            25                 26                                                                                                                                                                                                                                                                    0603                                                                                             0603
+                                                NC                                           NC                                                                                                                                                                                                                                                                                                          MAX8881EUT33
+                                                                                                                                                                                                                                                                                                                                                                                                     2
+                                                                                                                                                                                                                                                                                                                                                                                                         SOT23-6
+                                                            23                 24
+                                  CLK                                                        NC
+                                                            21                 22
+                             UART_TX                                                                      DIAG1/UART_RX                           Motor Connector                                                                                                                                                                                           GND                                 GND                                             GND
+                                                            19                 20
+                               SLEEP                                                                      UART_EN
+                                                            17                 18
+                             REFL_INT                                                                     REFR_INT
+                                                            15                 16                                                                                     J203
+                                                NC                                           NC                                                                                                                                                                                                                             EEPROM
+                                                            13                 14                                                                                                 1
+                                                NC                                           NC                                                                                                                                                                                               B1
+4                                               NC          11                 12
+                                                                                             NC                                                                                   2
+                                                                                                                                                                                                                                                                                              B2                                                                                                                                                                                                                     4
+                                                                                                                                                                                                                                                                                                                                                             +VCC_IO                                                                           +VCC_IO
+                                                            9                  10                                                                                                 3
+                                                NC                                           NC                                                                                                                                                                                               A1
+                                                            7                     8                                                                                               4                                                                                                                                                                                                   IC202
+                                                NC                                                        DRV_EN                                                                                                                                                                              A2
+                                                            5                     6                                                                                                                                                                                                                                                                                   1                                   6
+                                                                                                          SPI_CS_EEPROM                                      PT113-T182-04                                                                                                                                                        SPI_CS_EEPROM                                CS             SCK                      SPI_SCK
+                                                            3                     4
+                                                                                                                                                                    PT113-T182-04
+                                                                                                                                                                                                                                                                                                                                                                      3                                   5
+                                                                                                                                                                                                                                                                                                                                                                                                                                                      C209
+                                                                                             NC                                                                                                     C203                       C204                           C205                     C206                                                                                    WP               SI                     SPI_MOSI
+                                                                                                                                                                                                                                                                                                                                                                                                                                                      100nF/16V
+                                                            1                     2                                                                                                                 1nF/100V                   1nF/100V                       1nF/100V                 1nF/100V                                                                       7                                   2                                           0603
+                                                                                                                                                                                                                                                                                                                                                                               HOLD            SO                      SPI_MISO
+                                                                                                                                                                                                    0603                       0603                           0603                     0603
+
+                                               46-3492-44-3-00-10-PPTR                                                                                                                                                                                                                 Not mounted                                                                             GND; 4       +VCC_IO; 8
+                                                                HLE-122-02-F-DV
+                                                                                                                                                                                                                                                                                                                                                                          AT25128B-SSHL                                                         GND
+                                                                                                                                                                                                                                                                                                                                                                                       SO8
+
+              +5V_USB          +VM       GND                                                       GND                                                                                       GND                        GND                             GND                      GND
+
+
+
+
+        Encoder                                                                                                                                                                                                                                                                  Reference Switches
+         f(max) = 16MHz/2 = 8 MHz
+                                                                                                                                                                                                                                                                                                                                  +VCC_IO                                                                +VCC_IO
+         f(cutoff) = 10.6 MHz
+                                        +5V_VM
+
+3                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    3
+                                                                                                                                                                                                                                                                                                                                             R209                                                                  R210
+                                                                                                                                                                                                                                                                                                                                             4k7/1%                                                                4k7/1%
+                                                                                                                                                                                                                                                                                                                                             0603                                                                  0603
+
+                                                       R203                                R204                             R205
+                                                  4k7/1%                               4k7/1%                             4k7/1%                                                                                                                                                                                                                                                                                                                         REFL
+                J204                                       0603                               0603                               0603
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                         REFR
+                         1
+                                                                          R206                                                                                                         IC203                                                                                                                                             3
+                         2
+                                                                                                                                                                                                                                                                                                                                                 D203                                                         3
+                         3                                                1k/1%                                                                                           1                                7                                                                                                                                     BAT54A
+                                                                                                             R207                                                                 1A             1Y                  ENCA                                                                                                                                                                                              D204
+                                                                            0603                                                                                                                                                                                                                                                                 SOT23
+                                                                                                                                                                                                                                                                                                                  +5V_VM
+                         4                                                                                                                                                3                                5                                                                                                                         1       2                                                                         BAT54A
+                                                                                                                                                                                  2A             2Y                  ENCB
+                                                                                                                                                                                                                                                                                              J205                                                                                                                     SOT23
+                         5                                                                                   1k/1%                                                        6                                2                                                                                                                                                                                              1       2
+                                                                                                                                                R208                              3A             3Y                  ENCN
+                                                                                                                  0603                                                                                                                                                                                1
+                                                                                                                                                                                                                                    +VCC_IO                                                                                                                                     REFL_INT
+           HEADER-1X5                                                                                                                                                                                                                                                                                 2
+              HEADER-1X5_V                                                                                                                                                        GND; 4     +VCC_IO; 8                                                                                                                                                                         REFL_EXT                                                                 REFR_INT
+                                                                                                                                                1k/1%
+                                                                                                                                                   0603                            74LVC3G17                                                                                                          3
+                                                                                                                                                                                                                                                                                                                                                                                                                                                         REFR_EXT
+                                                                                                                                                                                        VSSOP8
+                                                                                                                                                                                                                                                                                                      4
+                                                C210                          C211                                 C212                              C213                                                                                       C214
+                                                1uF/16V                  15pF/50V                           15pF/50V                            15pF/50V                                                                                        100nF/16V                              HEADER-1X4                        C215
+                                                0603                                  0603                               0603                                0603                                                                               0603
+                                                                                                                                                                                                                                                                                         HEADER-1X4_V
+                                                                                                                                                                                                                                                                                                                         1uF/16V
+                                                                                                                                                                                                                                                                                                                         0603
+
+2                              GND       GND                                                 GND                                GND                                 GND                                                                   GND                                                                                                                                                                                                                                                                        2
+
+                                                                                                                                                                                                                                                                                                          GND      GND
+
+
+
+
+        Mounting Holes                                                                                                                Fiducials                                                                                                                                  Test Points
+
+                     PTH201                   PTH202                     PTH203                      PTH204                                FID201                         FID202                      FID203
+                     3.2 mm                   3.2 mm                     3.2 mm                      3.2 mm                                                                                                                                                                               +VM                      +5V_VM                            +VCC_IO
+                     PTH320_635               PTH320_635                 PTH320_635                  PTH320_635
+
+                                                                                                                                                1 mm                         1 mm                        1 mm
+                                                                                                                                                FID100                        FID100                     FID100                                                                                    PTH205                       PTH207                            PTH209
+               GND                      GND                        GND                        GND
+
+                                                                                                                                                                                                                                                                                                     1.1 mm                     1.1 mm                            1.1 mm
+                                                                                                                                                                                                                                                                                                     PTH110_190                 PTH110_190                        PTH110_190
+
+
+
+
+        ICT Test Points                                                                                                                                                                                                                                                                            PTH206                       PTH208                            PTH210
+                 +5V_VM                  +5V_USB                   +3.3V_USB                      +VCC_IO                   VDD1V8                        VCP                          +VM
+1                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    1
+                             TP201                 TP202                      TP203                       TP204                       TP205                         TP206                    TP207                      TP208                                                                        1.1 mm                     1.1 mm                            1.1 mm
+                                                                                                                                                                                                                                                                                                     PTH110_190                 PTH110_190                        PTH110_190                                                                      OPEN SOURCE
+
+                                                                                                                                                                                                                                                                                          GND                        GND                                 GND
+                             1.5 mm                1.5 mm                     1.5 mm                      1.5 mm                      1.5 mm                        1.5 mm                   1.5 mm                     1.5 mm
+                               TP150                   TP150                       TP150                     TP150                      TP150                        TP150                       TP150                      TP150
+
+                                                                                                                                                                                                                  GND
+                                                                                                                                                                                                                                                                                                                                                                                                                               Designed by:                  Approved by:   Schematic title:       Revision:
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                         MM                            SK    TMC5240-EVAL                      1.0
+                                                                                                                                                                                                                                                                                                                                                                                                                               Release date:                                Sheet title:           Sheet:
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                               2022-01-10                    I/O                            2/3
+    A                                                             B                                                                                      C                                                                                          D                                                                            E                                                                                                F                                                            G
+    A                                    B                                                                  C                                                              D                                                        E                                                                        F                                                                  G
+
+
+
+
+5                                                                                                                                                                                                                                                                                                                                                                                                     5
+                                                                                                                                                                                                                                        Brake Output
+                                                                                                                                                                                                                                                                                                                                      +VM
+
+
+
+
+        Motor Driver
+                                             +VCC_IO         +VCC_IO                                                                                                                                            +VM                                                                                             R317
+                                                                                                                                                                                                                                                                            1
+                                                                                                            C303                       C304                                                                                                                                                                     1k8/1W
+                                                                                                                                                                                                                                                                                                                2512
+                                                                                                                                                                                                          4.5-36V                                                                 D302
+                                                                                                                                                                                                                                                                                  MSS1P6
+                                                                                                                                                                                                                                                                                  MICROSMP               2
+                                       R312              R307                                            22nF/50V                     1uF/16V                                                                                                                               2
+                                                                                                             0603                        0603                  C305              C306              C307                   C308                 +5V_VM                                                           D301
+                                     4k7/1%             4k7/1%
+                                          0603              0603                      IC301 14                        15        16                             100nF/50V         100nF/50V         1uF/50V                1uF/50V                                                                               KPT-1608EC                       J303
+                                                                                                                                                               0603              0603              0603                   0603                                                                                  0603
+                                   Not mounted
+                                                                                                                                                                                                                                                                                                         1                                   1
+                                                                                                   CPI                    CPO   VCP
+                                                                                      9                                                      24                                                                                                                                                                                              2
+                DRV_EN                                                                     DRV_EN                                      VS4                                                                                                R308
+                                                                                                                                                         GND               GND               GND                    GND
+                                                                                      25                                                     21                                                                                          24k/1%
+                                                                              SLEEP        SLEEP                                       VS3                                                                                                                                  3                                                             PT113-T182-02
+                                                                                                                                                                                                                                              0603
+                                                                                                                                                                                                                                                                                                                                             PT113-T182-02
+                                                                                                                                             20
+                                                                                                                                       VS2                                                                                                                                         Q303
+                                                                                      30
+                                                                               CLK         CLK
+                                                                                                                                             17                                                                                                                      1             DMN6075S-7
+                                                                                                                                       VS1
+                                                                                                                                                                                                                                                                                   SOT23
+4                                                                                     10                                                                                                                                                                                    2                                                                                                                         4
+               UART_EN                                                                     UART_EN
+
+                                                                                      26                                                                                                                                                      R309
+                                                                         SPI_CS_DRV        CS/AD2
+                                                                                                                                                                                                                                                     0R
+                                                                                      27                                                                                                                                                             0603
+                                                                            SPI_SCK        SCK/AD1
+                                                                                                                                                                                                                                          Not mounted
+                                                                                      28
+                                                                           SPI_MOSI        SDI/AD0
+                                                                                      29                                                     19
+                                                                           SPI_MISO        SDO/NAO                                   OUT2B          B2
+                                                                                                                                                                                                                                                            GND             GND
+                                                                                                                                             18
+                                                                                                                                     OUT1B          B1
+                                                                                      8
+                                                                              ENCA         ENCA
+                                                                                      7
+                                                                              ENCB         ENCB
+                                                                                                                                             22
+                                                                                                                                     OUT2A          A2
+                                                                                      6
+                                                                              ENCN         ENCN
+                                                                                                                                             23
+                                                                                                                                     OUT1A          A1
+                                                                                      31
+                                                                               REFL        REFL                                                                                                                                         Analog Input
+                                             +VCC_IO          VDD1V8
+                                                                                      32                                                     13
+                                                                              REFR         REFR                                         OV
+                                                                                                                                                                                                                                                                                                        R318                                     J302
+                                                                                                                                                                                                                                                                                                                               0-1.25V
+                                                                                      11                                                        2                                                                                                                                                                                            1
+                  DIAG0                                                                    DIAG0                                       AIN
+                                                                                      12                                                                                                                                                                                                            100R/1%                                  2
+          DIAG1/UART_RX                                                                    DIAG1/SW
+                                                                                                                                                                                                                                                                                                         0603
+                                                                                                                                                1                                                                                                                         C309
+                          R306                                                                                                        IREF                                                                                                                                                                                                  HEADER-1X2
+                                                                                                                                                                                                                                                                         1nF/16V                                                              HEADER-1X2_V
+                                                                                      5                                                                                                                                                                                         0603
+               UART_TX                                                                     VCC_IO
+3                         1k/1%                                                       3                                                                                                                                                                                                                                                                                                               3
+                                                                                           VDD1V8
+                           0603
+                                                                                      4
+                                                                                           AGND                                                                                                                                                                                        GND                                            GND
+                                      C301              C302
+                                                                                                                    PAD
+                                  100nF/16V            1uF/16V
+                                         0603              0603
+                                                                                           TMC5240              33
+                                                                                                   TQFN32
+
+
+
+                                                 GND               GND         GND                                  GND
+                                                                                                                                                                                                                                        Current Scaling
+
+
+                                                                                                                                                                                                                                                       R301                          R303                          R305
+                                                                                                                                                                                                                                                     24k/1%                        24k/1%                        24k/1%
+                                                                                                                                                                                                                                                             0603                          0603                          0603
+
+
+
+
+                                                                                                                                                                                                                                                       R302                          R304
+                                                                                                                                                                                                                                                     24k/1%                        24k/1%
+                                                                                                                                                                                                                                                             0603                          0603                                  3
+
+                                                                                                                                                                                                                                                                                                                 Q302
+                                                                                                                                                                                                                                                                                                                2N7002                1
+                                                                                                                                                                                                                                                                                                   3                                             IREF_R3
+                                                                                                                                                                                                                                                                                                                       SOT23
+                                                                                                                                                                                                                                                                                                                                 2
+2                                                                                                                                                                                                                                                                                  Q301                                                                                                               2
+                                                                                                                                                                                                                                                                                  2N7002                 1
+                                                                                                                                                                                                                                                                                                                                                 IREF_R2
+                                                                                                                                                                                                                                                                                       SOT23
+                                                                                                                                                                                                                                                                                                   2
+
+
+
+                                                                                                                                                                                                                                                                    GND                           GND                           GND
+
+
+                                                                                                                                                                                                                                                                  IREF_R1                    IREF_R2                      IREF_R3                     IREF
+
+                                                                                                                                                                                                                                                                                                  LOW                           LOW                   48 k
+
+                                                                                                                                                                                                                                                                                               HIGH                             LOW                   24 k
+
+                                                                                                                                                                                                                                                                                                  LOW                          HIGH                   16 k
+
+                                                                                                                                                                                                                                                                                               HIGH                            HIGH                   12 k
+
+
+
+
+1                                                                                                                                                                                                                                                                                                                                                                                                     1
+
+                                                                                                                                                                                                                                                                                                                               OPEN SOURCE
+
+
+
+
+                                                                                                                                                                                                                                                                                                         Designed by:                 Approved by:           Schematic title:       Revision:
+
+                                                                                                                                                                                                                                                                                                                       MM                        SK           TMC5240-EVAL                      1.0
+                                                                                                                                                                                                                                                                                                         Release date:                                       Sheet title:           Sheet:
+
+                                                                                                                                                                                                                                                                                                                         2022-01-10                           DRIVER                         3/3
+    A                                    B                                                                  C                                                              D                                                        E                                                                        F                                                                  G
+

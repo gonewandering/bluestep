@@ -1,0 +1,1500 @@
+      MT6701
+      Hall Based Angle Position Encoder Sensor
+
+
+         Features and Benefits
+       ￭ Based on Hall Sensing Technology with
+          0°~360° Full Range Angle Sensing
+
+       ￭ Independent Output Interface: I2C, SSI, ABZ，
+          UVW, Analog/PWM and Push-Button
+          Function on Z-Axis
+
+       ￭ 14 bit Core Resolution
+
+       ￭ Maximum Rotation Speed 30,000 RPM
+
+       ￭ Output Propagation Delay <2 us                 General Description
+       ￭ Incremental ABZ Resolution 1~1024 Pulses
+                                                        The MagnTek rotary position sensor MT6701
+          per Revolution User Programmable
+                                                        is an IC based on Hall sensing technology. A
+       ￭ UVW Output Resolution 1~16 Pole-Pairs          rotating magnetic field in the x-y sensor plane
+          per Revolution User Programmable              delivers     two      sinusoidal      output     signals
+                                                        indicating the angle (α) between the sensor
+       ￭ RoHS Compliant 2011/65/EU
+                                                        and the magnetic field direction.
+       ￭ SOP-8 and QFN-16 Package
+
+                                                        The incremental ABZ output mode is available
+                                                        in this sensor series, making the chip suitable
+                                                        to replace various optical encoders. The
+                                                        maximum resolution is 1024 pulse/4096 steps
+                                                        per revolution in binary mode.
+
+
+                                                        A standard I2C or SSI interface allows a host
+                                                        microcontroller to read the 14 bit absolute
+                                                        angle      position   data     from    MT6701.      The
+                                                        absolute angle position is also provided as
+                                                        PWM        output     or     linear   analog     signal
+                                                        proportional to VDD from a 12 bit DAC.
+        Applications
+       ￭ Absolute Linear Position Sensor                Additionally, the PUSH output indicates the
+                                                        fast air-gap changes between the MT6701 and
+       ￭ Robotics Control
+                                                        magnet which can be used to implement a
+       ￭ Contactless Knob
+                                                        contactless pushbutton function in which the
+       ￭ Contactless Potentiometer                      knob can be pressed to move the magnet
+       ￭ Power Tools                                    toward the MT6701.
+
+www.magntek.com.cn | Magnetic Tech Makes Magic Change   1                                      Rev 0.1   2020.03
+      MT6701
+      Hall Based Angle Position Encoder Sensor
+
+                                           Table of Contents
+        Features and Benefits………….……………..……………...…………………………………….…….………1
+        Applications……………………………….……….…………………………………………………………….…….1
+        General Description……..………………..…………………………………….…………………………………1
+        1    Pin Configuration…………………………..…………………..……………………………..……….…….3
+               1.1   SOP-8 Package……...…………………….…………………...………………………………………………3
+               1.2 QFN-16 Package…….…………….…………………………………………………………………………….4
+        2    Function Diagram………….………………………………………………………….………………………5
+        3    Absolute Maximum Ratings……………………………………………………………………………..5
+        4    Electrical Characteristics…………………………………….……………………………………...……..6
+        5    Magnetic Input Specifications..………………………….……………………………………...……..8
+        6    Output Mode……………………………………………………………………………..…………..………….9
+               6.1   I/O Pin Configuration……..…………….…….…………………...………………………..…………….…9
+               6.2   Reference Circuit for ABZ/UVW/PWM/Analog Output….………………….……………...10
+               6.3 Quadrature A,B and Zero-Position Output Signal (ABZ Mode)………….…..……...11
+               6.4   UVW Output Mode……………………….………………………...………………………..……..….15
+               6.5   Analog Output Mode…………………….……………….………...……..…….………..……..……..….16
+               6.6 Pulse Width Modulation (PWM) Output Mode………...…………………………………….…17
+               6.7 I2C Interface………………..……………….……………………………....…….……………….………….…18
+                  6.7.1   I2C Timing Diagram……………..…..…...…….……………..…………………..…………..….19
+                  6.7.2   I2C Read Angle Registers….….…………………………...………………………………….…20
+                  6.7.3   I2C Burst Read………………….….…………………………...………………………………….…21
+                  6.7.4   I2C Write………………………..….….…………………………...………………………………….…21
+               6.8   SSI Interface…………….……………………..……..……………………..……………………….………….22
+                  6.7.1   SSI Timing Diagram…………………….………………..…….…………………………………….23
+                  6.7.2   SSI Read Angle………..………….……………………………...………………………………….…24
+               6.9 Pushbutton Output..…….……………………..……..…………..…..………………………….………….25
+        7   Mechanical Angle Direction….……….….…….…………………………………….……………………….26
+        8   Package Information……..……………..….…….………………….……………………………………...……..27
+               9.1   SOP-8 Package………………….…..…………………………...………………………………….…………27
+               9.2 QFN-16 Package…………..….…..………….……………………………………………………..….……. 28
+        9   Copy Rights and Disclaimer….….…….……………………………………………………….……...……..29
+        10 Revision History.……………………………….……………………………………………………….……...……..30
+
+
+www.magntek.com.cn | Magnetic Tech Makes Magic Change   2                       Rev 0.1   2020.03
+      MT6701
+      Hall Based Angle Position Encoder Sensor
+
+
+      1.       Pin Configuration
+      1. 1 SOP-8 Package
+
+
+
+                                             8        7            6    5
+
+                                                                                 Sensing Center at
+                                                                                 Geometry Center
+
+
+
+
+                                             1        2        3        4
+
+
+                                Figure 1: Pin Configuration for SOP-8 Package
+
+
+
+       Pin List
+        Name      #   Type                       Description
+        VDD       1   Power Supply               3.3~5.0V Supply
+        MODE      2   Digital Input              ABZ or I2C/SSI Selection
+        OUT       3   Analog/Digital Output      Analog or PWM Output
+        GND       4   Power Supply               Ground
+        PUSH      5   Digital Output             Push Button Function Output
+        A         6   Digital Input/Output       Incremental Signal A, or I2C data ‘SDA’, or SSI data ‘DO’
+        B         7   Digital Input/Output       Incremental Signal B, or I2C clock ‘SCL’, or SSI clock ‘CLK’
+        Z         8   Digital Input/Output       Incremental Signal Z, or SSI ‘CSN’
+
+
+
+
+       Family Members
+        Part Number       Description
+
+        MT6701CT-STD      SOP-8 Package, Tube Pack (100pcs/Tube) or Tape & Reel Pack (3000pcs/Reel)
+
+
+        *SOP-8 Reflow Sensitivity Classification: MSL-3
+
+
+
+www.magntek.com.cn | Magnetic Tech Makes Magic Change          3                                Rev 0.1   2020.03
+      MT6701
+      Hall Based Angle Position Encoder Sensor
+
+      1. 2 QFN-16 Package
+                        Top View                                                         Bottom View
+                  16        15   14      13                                         13   14   15      16
+              1                                12                              12                            1
+                                                        Sensing Center at
+                                                        Geometry Center
+              2                                11                              11                            2
+
+              3                                10                              10                            3
+
+              4                                9                               9                             4
+                   5        6     7      8                                          8     7    6       5
+
+                                 Figure 2: Pin Configuration for QFN-16 Package
+        Pin List
+         Name      #    Type                        Description
+         NA        1    -                           NA
+         NA        2    -                           NA
+         NA        3    -                           NA
+         NA        4    -                           NA
+         PUSH      5    Digital Output              Push Button Function Output
+         A         6    Digital Input/Output        Incremental Signal A, or I2C data‘SDA’, or SSI data‘DO’
+         B         7    Digital Input/Output        Incremental Signal B, or I2C clock‘SCL’, or SSI clock‘CLK’
+         Z         8    Digital Input/Output        Incremental Signal Z, or SSI ‘CSN’
+         W         9    Digital Output              Incremental Signal W, or -Z
+         -         10   -                           -
+         U         11   Digital Output              Incremental Signal U, or –A
+         V         12   Digital Output              Incremental Signal V, or –B
+         VDD       13   Power Supply                3.3~5.0V Supply
+         MODE      14   Digital Input               ABZ or I2C/SSI Selection
+         OUT       15   Analog/Digital Output       Analog or PWM Output
+         GND       16   Power Supply                Ground
+
+
+        Family Members
+         Part Number             Description
+
+         MT6701QT-STD            QFN-16 Package, Reel Pack (1000pcs/Reel)
+
+        *QFN-16 Reflow Sensitivity Classification: MSL-1
+
+www.magntek.com.cn | Magnetic Tech Makes Magic Change             4                                Rev 0.1   2020.03
+      MT6701
+      Hall Based Angle Position Encoder Sensor
+
+       2. Functional Diagram
+        The MT6701 is manufactured in a CMOS standard process and uses advanced magnet
+        sensing technology to sense the magnetic field distribution across the surface of the chip.
+        The integrated magnetic sensing element array is placed around the center of the device
+        and delivers a voltage representation of the magnetic field at the surface of the IC.
+                          VDD
+
+
+
+                           LDO            EEPROM              DSP          DAC        M
+                                                                                      U   OUT
+                                                              Angle                   X
+                                                                           PWM
+                                                            Calculation
+                         Magnetic
+                         Sensing     G           ADC                        Push
+                                                                           Button         PUSH
+                         Element
+                                                                                      M   U
+                                                                           UVW/       U
+                                                                           -A-B-Z         V
+                                                           Calibration                X
+                                     G           ADC                                      W
+
+                                                                           ABZ
+                                                                                      M   A
+                                                                            I2C       U   B
+                           I/V                             Interpolator                   Z
+                                           OSC                                        X
+                           REF
+                                                                            SSI
+
+
+
+                          VSS                                MODE
+
+                                                 Figure 3: Block Diagram
+
+          Figure 3 shows a simplified block diagram of the chip, consisting of the magnetic sensing
+          element modeled by two interleaved Wheatstone bridges to generate cosine and sine
+          signals, gain stages, analog-to-digital converters (ADC) for signal conditioning, and a
+          digital signal processing (DSP) unit for encoding. Other supporting blocks such as LDO, etc.
+          are also included.
+
+
+        3. Absolute Maximum Ratings (Non-Operating)
+         Stresses beyond those listed under “Absolute Maximum Ratings” may cause permanent
+         damage to the device. These are stress ratings only. Functional operation of the device at
+         these or any other conditions beyond those indicated under “Operating Conditions” is
+         not implied. Exposure to absolute maximum rating conditions for extended periods may
+         affect device reliability.
+
+          Name                                               Min.           Max.                 Unit
+
+          DC Voltage at Pin VDD                              -0.5                 7               V
+
+          DC Voltage at Pin HVPP                             -0.5                 8               V
+          Storage Temperature                                -55             150                  ℃
+          Operating Temperature                              -40             125                  ℃
+          Electrostatic Discharge (HBM)                          -           ±3.0                KV
+
+          Electrostatic Discharge (CDM)                          -           ±1.5                KV
+
+www.magntek.com.cn | Magnetic Tech Makes Magic Change        5                                Rev 0.1   2020.03
+      MT6701
+      Hall Based Angle Position Encoder Sensor
+
+      4. Electrical Characteristics
+      Operation conditions: Ta=-40 to 125℃, VDD=3.0~5.5V unless otherwise noted.
+
+       Symbol      Parameter                      Conditions/Notes     Min.   Typ.      Max.        Unit
+
+       VDD         Supply Voltage                 -                    3.0    3.3~5.0   5.5         V
+       Idd         Supply Current                 -                    -      10.0      -           mA
+       LSB         Resolution (ABZ Mode)          N Steps per Cycle           360°/N    -           °
+
+       INL         Integral Non-Linearity         Note (1)             -      ±0.5      -           °
+
+                   Differential Non-Linearity
+       DNL                                                             -      ±0.02     -           °
+                   (ABZ Mode), Figure 4
+
+       TN          Transition Noise (ABZ Mode)    25℃                  -      0.01                  °rms
+
+       Hyst        Hysteresis (ABZ Mode)                               -      0.088     -           °
+
+       TPwrUp      Power-Up Time                  VDD Ramp<10us        -      -         1.0         ms
+
+       TDelay      Propagation Delay              Constant Speed              1                     us
+
+       Analog Output Specification
+
+       ROUT        Analog Output Resistance       -                    -      15        30          Ω
+
+       RL          Pull-Up or Pull-Down           -                    1K     -         -           Ω
+
+       CL          Loading Capacitor              -                    -      -         100         nF
+
+       VSat_High   Saturation High Voltage        ILoad=1mA            95     98        -           %VDD
+
+       VSat_Low    Saturation Low Voltage         ILoad=1mA            -      2         5           %VDD
+
+       DAC_LSB     DAC LSB                        12 bit DAC           -      0.025                 %VDD
+
+       DAC_INL     DAC Integral Non-Linearity     -                    -      -         ±3          LSB
+                   DAC Differential Non-
+       DAC_DNL
+                   Linearity
+                                                  -                    -      -         ±1.5        LSB
+
+                                                  Ta=25℃, RMS Value
+       VNoise      Analog Output Noise            excluding DAC                         0.02        %VDD
+                                                  Quantization Noise
+
+       Erm         Ratiometric Error              Note (2)             -0.3   -         0.3         %
+
+       PWM Output Characteristics
+
+                                                                       -5%     994.4    +5%
+       FPWM        PWM Frequency                  Programmable                                      Hz
+                                                                       @27℃   /497.2    @27℃
+
+       TRise       Rising Time                    CL=1nF               -      -         1           us
+
+       TFall       Falling Time                   CL=1nF               -      -         1           us
+
+
+
+
+www.magntek.com.cn | Magnetic Tech Makes Magic Change         6                               Rev 0.1    2020.03
+      MT6701
+      Hall Based Angle Position Encoder Sensor
+
+
+      Digital I/O Characteristics (Push-Pull Type in Normal Mode)
+
+      VIH         High Level Input Voltage         -                  0.7*VDD   -     -             V
+      VIL         Low Level Input Voltage          -                  -         -     0.3*VDD       V
+                                                   Push-pull
+      VOH         GPIO Output High Level                              VDD-0.1   -     -             V
+                                                   (Iout=2mA)
+                                                   Push-pull
+      VOL         GPIO Output Low Level
+                                                   (Iout=2mA)
+                                                                      -         -     0.1           V
+
+      ILK         Input Leakage Current            -                  -         -     ±1            μA
+
+      Timing Specifications
+
+      Tiov        Incremental Output Valid Time    Programmable       -         -     1             μs
+
+
+     Note (1): The typical error value can be achieved at room temperature and with no off-axis
+     misalignment error. The maximum error value can be achieved over operation temperature range,
+     at maximum air gap and with worst-case off-axis misalignment error.
+
+
+     Note (2): The analog output is by design ratiometric, i.e. it is proportional to the supply voltage
+     VDD. The ratiometric error is calculated as follows.
+
+                                                𝑉𝑜𝑢𝑡 𝑉      𝑉𝑜𝑢𝑡 5V
+                                          Erm                       ∙ 100%
+                                                   𝑉           5𝑉
+
+
+
+
+                       Figure 4: Drawing Illustration INL, DNL and TN (for 10 bit case)
+
+
+
+
+www.magntek.com.cn | Magnetic Tech Makes Magic Change       7                             Rev 0.1   2020.03
+      MT6701
+      Hall Based Angle Position Encoder Sensor
+
+      5. Magnetic Input Specifications
+       Operation conditions: Ta=-40 to 125℃, VDD=3.0~5.5V unless otherwise noted, two-pole
+       cylindrical diametrically magnetized source.
+
+      Symbol      Parameter                   Conditions/Notes                  Min.   Typ.     Max.      Unit
+                                              Recommended Magnet: Ø8mm
+      Dmag        Diameter of Magnet                                            -      8.0      -         mm
+                                              x 2.5mm for Cylindrical Magnets
+
+      Tmag        Thickness of Magnet                                           -      2.5      -         mm
+
+                  Magnetic Input Field
+      Bpk                                     Measure at the IC Surface         300    -        800       Guass
+                  Amplitude
+      AG          Air Gap                     Magnetic to IC Surface Distance   -      -        2.0       mm
+      RS          Rotation Speed                                                -      -        30,000    RPM
+
+                                              Misalignment Error Between
+      DISP        Off Axis Misalignment       Sensor Sensing Center and         -      -        0.3       mm
+                                              Magnet Axis (See Figure 5)
+
+                  Recommended Magnet
+      TCmag1                                  NdFeB (Neodymium Iron Boron)      -      -0.12    -
+                  Material and Temperature                                                                %/℃
+      TCmag2      Drift Coefficient           SmCo (Samarium Cobalt)            -      -0.035   -
+
+
+
+
+                                          Figure 5: Magnet Arrangement
+
+
+
+www.magntek.com.cn | Magnetic Tech Makes Magic Change       8                                   Rev 0.1   2020.03
+      MT6701
+      Hall Based Angle Position Encoder Sensor
+
+
+      6. Output Mode
+        The MT6701 provides ABZ, SDI, UVW, Analog and PWM at output pins, also angle position
+        data could be transferred by I2C or SPI interface.
+
+
+
+       6.1 I/O Pin Configuration
+
+       For SOP-8 package, ABZ (Single-end), I2C and SSI are configured to Pin.6, Pin.7 and Pin.8.
+       Analog and PWM output is configured to Pin.3.
+
+       SOP-8 Package I/O Pin Configuration
+         Pin#           I2C            SSI          ABZ                  PWM     Analog        Push
+
+              3                                                          PWM     Analog
+
+              5                                                                                Push
+
+              6         SDA            DO               A
+
+              7         SCL            CLK              B
+
+              8                       CSN               Z
+
+
+
+
+       For QFN-16 package, ABZ (Single-end), I2C and SSI are configured to Pin.6, Pin.7 and Pin.8.
+       UVW and –A-B-Z are configured to Pin.9, Pin.11 and Pin.12. Analog and PWM output is
+       configured to Pin.15.
+
+       QFN-16 Package I/O Pin Configuration
+        Pin#      I2C     SSI    ABZ         ABZ+UVW        ABZ Differential   PWM   Analog      Push
+
+          5                                                                                      Push
+
+          6       SDA     DO      A             A                   A
+
+          7       SCL    CLK      B             B                   B
+
+          8              CSN      Z             Z                   Z
+
+          9                                    W                    -Z
+
+         11                                     U                   -A
+
+         12                                     V                   -B
+
+         15                                                                    PWM   Analog
+
+
+
+
+www.magntek.com.cn | Magnetic Tech Makes Magic Change           9                             Rev 0.1   2020.03
+      MT6701
+      Hall Based Angle Position Encoder Sensor
+
+
+       6.2 Reference Circuit for ABZ/UVW/PWM/Analog/Push Output
+
+
+
+
+                VDD                                        1                            8          Z
+                                     TVS(6V)
+                                                           2                            7          B
+
+                   0.1uf                 Analog
+                                                           3                            6          A
+                                         /PWM
+
+                                                           4                            5          Push
+
+                                         Recommended
+                                       for Better Reliability
+
+
+               Figure 6: MT6701CT(SOP-8) Reference Circuit for ABZ/PWM/Analog/Push Output
+
+
+
+
+                                                                V/-B U/-A NC W/-Z
+
+
+                                                                 12      11   10   9
+                VDD
+                                                         13                             8      Z
+                           TVS(6V)
+                                                         14                             7      B
+
+                              0.1uf     Analog
+                                        /PWM             15                             6      A
+
+                                                         16                             5     PUSH
+                          Recommended                                1   2    3    4
+                        for Better Reliability
+
+
+                                                                NC       NC   NC   NC
+
+          Figure 7: MT6701QT(QFN16) Reference Circuit for ABZ/UVW/PWM/Analog/Push Output
+
+
+
+www.magntek.com.cn | Magnetic Tech Makes Magic Change           10                          Rev 0.1    2020.03
+      MT6701
+      Hall Based Angle Position Encoder Sensor
+
+        6.3 Quadrature A, B and Index Output
+
+         As shown in Figure 8, when the magnet rotates counter-clock-wise (CCW), output B leads
+         output A by 1/4 cycle, when the magnet rotates clock-wise (CW), output A leads output B
+         by 1/4 cycle (or 1 LSB). Output Z indicates the zero position of the magnet.
+
+
+         After chip power-on, the ABZ output is blocked for 16ms to guarantee proper output.
+
+
+
+
+        VDD
+
+
+
+                                            CCW                                         CW
+
+        A
+
+
+
+
+        B
+
+                         30ms
+
+
+
+         Z
+
+                                                   360°
+
+
+
+                                    Figure 8: ABZ output with VDD power on
+
+
+
+
+www.magntek.com.cn | Magnetic Tech Makes Magic Change     11                             Rev 0.1   2020.03
+      MT6701
+      Hall Based Angle Position Encoder Sensor
+
+
+         Output Z indicates the zero position of the magnet and the pulse width of Z is selectable
+         as 1, 2, 4, 8, 12, 16 LSBs and 180° as shown in Figure 9 and Figure 10. It is guaranteed that
+         one Z pulse is generated for every rotation. The zero position is user programmable。
+
+
+
+                                                     CCW
+         A
+
+
+
+         B
+
+                            2LSB ...4LSB...8LSB...12LSB….16LSB               2LSB ...4LSB...8LSB...12LSB….16LSB
+                  1LSB                                                1LSB
+         Z
+
+                                              360°
+
+
+
+                    Figure 9: Typical ABZ Output w/i Z pules width=1,2,4,8,12 and 16 LSBs
+
+
+
+                                                     CCW
+
+         A
+
+
+
+         B
+
+
+
+         Z                             180°
+
+
+
+
+                                                     360°
+
+
+
+                            Figure 10: Typical ABZ Output w/i Z pules width=180°
+
+
+
+www.magntek.com.cn | Magnetic Tech Makes Magic Change            12                              Rev 0.1   2020.03
+      MT6701
+      Hall Based Angle Position Encoder Sensor
+
+
+         ABZ resolution is user programmable from 1~1024 PPR. The relationship between binary
+         bits, LSBs and PPR resolution of ABZ output are shown in Figure 11 and Figure 12.
+
+
+                                                    Per Revolution 360°
+
+
+
+
+                                            1                         255                   256          256 Pulses Per Revolution
+            A
+
+
+                                        1                         255                256
+            B                                                                                            256 Pulses Per Revolution
+
+
+                          LSB
+
+
+
+
+            Z
+                                1   2   3       4   5
+                                                                     1019
+                                                                     1020
+                                                                            1021
+                                                                                   1022
+                                                                                          1023
+                                                                                                 1024
+
+
+
+
+                                    10 bit=210 LSBs=1024 Steps=256 PPR
+
+                                    Figure 11: ABZ Output Resolution=10 bit
+
+
+
+                                                    Per Revolution 360°
+
+
+
+
+                                            1                        999                   1000
+            A                                                                                           1000 Pulses Per Revolution
+
+
+
+
+                                        1                         999               1000
+            B                                                                                           1000 Pulses Per Revolution
+
+
+
+                          LSB
+
+
+            Z
+                                1   2   3       4   5
+                                                                    3995
+                                                                    3996
+                                                                            3997
+                                                                                   3998
+                                                                                          3999
+                                                                                                 4000
+
+
+
+
+                                                    1000 PPR=4000 Steps
+
+                                    Figure 12: ABZ Output Resolution=1000 PPR
+
+
+www.magntek.com.cn | Magnetic Tech Makes Magic Change                13                                             Rev 0.1   2020.03
+      MT6701
+      Hall Based Angle Position Encoder Sensor
+
+
+        The Z/Index pulse width could be programmed
+
+        Z/Index Pulse Width Register (MTP)
+
+         Reg. Z_Pulse_Width<2:0>         Width (LSBs)    Reg. Z_Pulse_Width<2:0>    Width (LSBs)
+                     000                       1                   100                     12
+                     001                       2                   101                     16
+                     010                       4                   110                     180°
+                     011                       8                   111                       1
+
+
+
+
+        The mechanical zero position could be programmed, it is a 12 bits data for 0~360°.
+
+        Zero Position Register (EEPROM)
+
+          Register      bit7      bit6       bit5       bit4    bit3     bit2      bit1           bit0
+
+        Zero_MSB        NA          Z_Pulse_Width<2:0>                    Zero<11:8>
+         Zero_LSB                                          Zero<7:0>
+
+
+
+
+        The resolution of ABZ could be programmed by a 10 bit register ‘ABZ_RES’
+
+        ABZ Resolution Register (EEPROM)
+
+          Register      bit7      bit6       bit5       bit4     bit3    bit2       bit1            bit0
+
+          ABZ_RES                  UVW_Res<3:0>                  NA       NA         ABZ_RES<9:8>
+          ABZ_RES                                         ABZ_RES<7:0>
+
+
+
+
+www.magntek.com.cn | Magnetic Tech Makes Magic Change      14                             Rev 0.1    2020.03
+      MT6701
+      Hall Based Angle Position Encoder Sensor
+
+        6.3 UVW Output Mode
+
+        The MT6701 provides U, V and W pulses which are 120° (electrical) out of phase as shown in
+        Figure 13. The cycles of UVW per rotation can be programmed.
+
+
+
+
+        U                                                    U
+
+
+         V                                                   V
+
+
+        W                                                    W
+
+               0°   60°   120° 180° 240° 300°   360°             360°   300° 240° 180° 120°     60°     0°
+
+
+                    Counter Clockwise                                            Clockwise
+
+
+                           Figure 13: Typical Output Waveform for UVW Mode
+
+         UVW Pole Pairs Register (EEPROM)
+                      Reg. UVW_RES<3:0>                             UVW Pole Pairs
+                               0000                                         1
+                               0001                                         2
+                               0010                                         3
+                               0011                                         4
+                               0100                                         5
+                               0101                                         6
+                               0110                                         7
+                               0111                                         8
+                               1000                                         9
+                               1001                                         10
+                               1010                                         11
+                               1011                                         12
+                               1100                                         13
+                               1101                                         14
+                               1110                                         15
+                               1111                                         16
+
+
+
+
+www.magntek.com.cn | Magnetic Tech Makes Magic Change   15                                    Rev 0.1   2020.03
+      MT6701
+      Hall Based Angle Position Encoder Sensor
+
+       6.4 Analog Output Mode
+
+       The MT6701 provides a rail-to-rail linear analog output by a build-in 12 bit DAC as shown in
+       Figure 14. It’s a linear transfer function of absolute angle and output voltage. To enable
+       analog output, register ‘Output Mode’ should be programmed to low.
+                               VDD
+
+                          100%
+
+
+
+
+                              0                                                360°
+                                         Figure 14: Default Analog Output
+
+            Analog or PWM Output Control Register (EEPROM)
+
+                Reg. Output Mode                        Pin.3 (SOP-8), Pin.15 (QFN-16)
+
+                         0                                         Analog
+                         1                                          PWM
+
+
+        The angle and voltage value of start-point, Clamp_Low (0% or 10%) and Clamp_High (100% or
+        90%) could be user programmed, also the Zero Point could be user programmed as shown in
+        Figure 15.
+                                   VDD                          Analog Output
+
+                        Clamp_High
+
+
+
+
+                        Clamp_Low
+
+                                  0°    A_Start                 A_Stop         360° A_Start   Degrees
+                                                                          DP
+
+                                       Figure 15: Analog Output Transfer Function
+
+
+www.magntek.com.cn | Magnetic Tech Makes Magic Change      16                                   Rev 0.1   2020.03
+      MT6701
+      Hall Based Angle Position Encoder Sensor
+
+       6.5 Pulse Width Modulation (PWM) Output Mode
+
+         The MT6701 provides a digital Pulse Width Modulation (PWM) output, whose duty cycle is
+         proportional to the measured angle as shown in Figure 16. PWM is a default output of
+         Pin.10.
+
+
+         The PWM output consists of a frame of 4119 PWM clock periods. The angle data is
+         represented with 12 bit resolution in the frame. One PWM clock period represents 0.088°
+         and has a typical duration of 244ns which also could be programmed to be 122ns.
+
+
+
+
+                                       PWM Frame 994.4Hz or 497.2Hz
+
+                                                                 4090
+                                                                 4091
+                                                                 4092
+                                                                 4093
+                                                                 4094
+                                                                 4095
+                     Start                                                              End
+                                      1
+                                      2
+                                      3
+                                      4
+                                      5
+                                      6
+
+
+
+
+                    Pattern                                                            Pattern
+
+
+
+                                                                                                       Time
+
+                     16 Clock                                                          8 Clock
+                   Periods High                                                      Periods Low
+
+
+                                             Figure 16: PWM Output Frame
+
+
+
+           PWM Frequency (EEPROM)
+
+                       Reg. PWM_Freq                           PWM Frame Frequency
+
+                                  0                                   994.4 Hz
+
+                                  1                                   497.2 Hz
+
+
+
+
+www.magntek.com.cn | Magnetic Tech Makes Magic Change     17                               Rev 0.1   2020.03
+      MT6701
+      Hall Based Angle Position Encoder Sensor
+
+       6.6 I2C Interface
+
+       The MT6701 provides a slave I2C interface for host MCU to read back digital absolute angle
+       information from its internal registers. The reference circuit for I2C interface is shown in
+       Figure 17, whether the need for pull-up resistor on SCL is determined by MCU, for MT6701
+       SCL is a digital input.
+
+
+
+
+                                                                                                   5K      5K
+          VDD                                        1                               8        NC
+                           TVS(6V)                               MT6701                                         MCU
+                                                                                              SCL
+                                                     2                               7
+
+            0.1uf                  Analog                                                     SDA
+                                                     3                               6
+                                   /PWM
+                                                                                                                Master
+                                                     4              Slave            5             Push
+
+                                   Recommended
+                                 for Better Reliability
+
+
+                                  Figure 17: I2C Reference Circuit of SOP-8 Package
+
+
+
+
+                                                               V/-B U/-A NC W/-Z
+
+                                                                                                    5K    5K
+                                                               12    11     10   9
+                VDD
+                                                          13         MT6701              8     NC
+                        TVS(6V)                                                                                 MCU
+                                                                                             SCL
+                                                          14                             7
+
+                           0.1uf       Analog                                                SDA
+                                       /PWM               15                             6
+                                                                                                                Master
+                                                          16             Slave           5     PUSH
+                        Recommended                             1    2      3    4
+                      for Better Reliability
+
+
+                                                               NC   NC      NC   NC
+
+                                  Figure 18: I2C Reference Circuit of QFN3x3 Package
+
+www.magntek.com.cn | Magnetic Tech Makes Magic Change               18                                    Rev 0.1   2020.03
+      MT6701
+      Hall Based Angle Position Encoder Sensor
+
+       6.6.1 I2C Timing Diagram
+
+
+
+
+                                            Figure 19: I2C Timing Diagram
+
+
+
+
+            I2C Timing Parameter
+
+                Parameter                  Notes               Min.         Max.     Unit
+
+                   TSCL        SCL Clock Period                 1            -         μs
+
+                  THD.STA      Hold Time of ‘START’            250           -         ns
+
+                   TLOW        Low Phase of SCL                250           -         ns
+
+                   THIGH       High Phase of SCL               250           -         ns
+                                                                                       ns
+                  TSU.DA       Setup Time of SDA               100           -
+                                                                                       ns
+                  THD.DA       Hold Time of SDA                 50           -
+                                                                                       ns
+                    TR         Rising Time of SDA/SCL           -           150
+                                                                                       ns
+                    TF         Falling Time of SDA/SCL          -           150
+                                                                                       ns
+                  TSU.STP      Setup Time of ‘Stop’            250           -
+
+
+
+
+www.magntek.com.cn | Magnetic Tech Makes Magic Change    19                        Rev 0.1   2020.03
+      MT6701
+      Hall Based Angle Position Encoder Sensor
+
+       6.6.2 I2C Read Angle Registers
+
+
+        The default slave ID of MT6701 is b’0000110 in 7 bit binary form(It could be programmed
+        to b’0100110) . The 14 bits angle data is stored in internal register 0x03 and 0x04. Please
+        follow the I2C timing of Figure 20 to read the angle data from 0x03 and 0x04 registers.
+        Note: Please read Register 0x03 first and then read 0x04
+
+
+
+
+                                            Figure 20: I2C Single Byte Read
+
+
+
+       Angle Data Register
+
+        Reg. Addresss      Bit7      Bit6      Bit5     Bit4        Bit3         Bit2   Bit1        Bit0
+
+             0x03                                       Angle<13:6>
+
+             0x04                                 Angle<5:0>                            NA           NA
+
+
+        0~360° absolute angle θ could be calculated by the below formula:
+
+
+                                             13
+
+                                              Angle  i 2        i
+
+
+                                        = i 0                          360
+                                                      16384
+
+
+
+
+www.magntek.com.cn | Magnetic Tech Makes Magic Change          20                              Rev 0.1   2020.03
+      MT6701
+      Hall Based Angle Position Encoder Sensor
+
+       6.6.3 I2C Burst Read
+
+        The MT6701 provides an I2C burst read mode as shown in Figure 21 for faster data rate than single
+        byte read mode.
+
+
+
+
+                                             Figure 21: I2C Burst Read
+
+
+
+
+       6.6.4 I2C Write
+
+
+
+
+                                                   Figure 22: I2C Write
+
+
+
+
+www.magntek.com.cn | Magnetic Tech Makes Magic Change     21                               Rev 0.1   2020.03
+      MT6701
+      Hall Based Angle Position Encoder Sensor
+
+       6.7 SSI Interface
+
+         The MT6701 also provides an SSI interface for host MCU to read back digital absolute
+         angle information from its internal registers. The reference circuits for SSI interface are
+         shown in Figure 23 and Figure 24.
+
+
+
+
+                                                     1                           8        CSN
+          VDD
+                            TVS(6V)                             MT6701
+                                                     2                           7
+                                                                                          CLK            MCU
+
+            0.1uf                  Analog                                                 DO
+                                                     3                           6
+                                   /PWM
+                                                                                                         Master
+                                                     4              Slave        5        Push
+
+                                   Recommended
+                                 for Better Reliability
+
+
+                           Figure 23: SSI Interface Reference Circuit of SOP-8 Package
+
+
+
+
+                                                               V/-B U/-A NC W/-Z
+
+
+                                                               12    11     10   9
+          VDD                                                                                   CSN
+                                                          13         MT6701           8                   MCU
+                     TVS(6V)
+                                                                                                CLK
+                                                          14                          7
+
+                         0.1uf       Analog                                                     DO
+                                     /PWM                 15                          6                   Master
+
+                                                          16           Slave          5     PUSH
+                      Recommended                               1     2     3    4
+                    for Better Reliability
+
+
+                                                               NC    NC     NC   NC
+
+                            Figure 24: SSI Interface Reference Circuit of QFN-16 Package
+
+
+
+
+www.magntek.com.cn | Magnetic Tech Makes Magic Change                 22                              Rev 0.1   2020.03
+      MT6701
+      Hall Based Angle Position Encoder Sensor
+
+       6.7.1 SSI Timing Diagram
+
+        The MT6701 SSI is shown in Figure 25, a data transfer starts when CSN is pulled to logic
+        ‘Low’. The MT6701 transfers data on the falling edge of CLK, and the data transfer finally
+        stops when CSN is pulled to logic ‘High’
+
+
+
+
+                   CSN
+                 (Input)
+
+                               TL
+                                                        TCLK         TCLKL   TCLKH              TH
+
+
+                   CLK
+                 (Input)
+                                     TDV
+
+                DO
+                                                  Data N        Data N+1
+              (Output)
+
+                                                           TR                TF
+                                               0.8VDD
+              CSN, CLK, DO
+                                               0.2VDD
+
+
+
+                                             Figure 25: SSI Timing Diagram
+
+
+        SSI Timing Parameter
+
+         Symbol                                Notes                                  Min.      Typ.     Max.    Unit
+            TL       Time between CSN falling edge and CLK falling edge                100                 -       ns
+           TCLK      Clock period                                                      64                  -       ns
+           TCLKL     Low period of clock                                               30                  -       ns
+           TCLKH     High period of clock                                              30                  -       ns
+            TH       Time between SCK last rising edge and CSN rising edge           0.5•TSCK              -       ns
+            TR       Rise Time of Digital Signal (with 20pf Loading Condition)          -       10         -       ns
+            TF       Fall Time of Digital Signal (with 20pf Loading Condition)          -       10         -       ns
+           TDV       Data valid time of MISO (with 20pf Loading Condition)              -        -        15       ns
+
+
+
+
+www.magntek.com.cn | Magnetic Tech Makes Magic Change           23                                     Rev 0.1   2020.03
+      MT6701
+      Hall Based Angle Position Encoder Sensor
+
+       6.7.2 SSI Read Angle
+
+
+      CSN
+
+
+
+     CLK              0   1   2   3    4   5    6     7    8    9    10    11       12    13    14   15   16   17   18   19    20   21    22    23
+
+
+
+
+                                                                                                Mg Mg Mg Mg CRC CRC CRC CRC CRC CRC
+      DO             D13 D12 D11 D10 D9    D8   D7 D6      D5   D4    D3    D2       D1    D0
+                                                                                                 3  2        5   4   3   2   1   0
+                                                                                                       1  0
+
+
+                                       14 bit angle data                                             4 bit Status             6 bit CRC
+
+
+                                                       Figure 26: SSI Data Format
+
+       An SSI data transfer starts when CSN is pulled to logic ‘Low’, as shown in Figure 26. CLK is the
+       Serial Port Clock and it is controlled by the SSI master, it is high when there is no SSI
+       transmission. DO (Data Output) is the Serial Port Data Output from MT6701, it is driven at the
+       rising edge of CLK and should be captured at the falling edge of CLK.
+
+
+       Bit 0-13:    14 bit Angle Data D[13:0]
+       Bit 14-17: 4 bit Magnetic Field Status Mg[3:0]
+       Bit 18-23: 6 bit CRC Code CRC[5:0]
+
+
+       0~360° absolute angle θ could be calculated by the below formula with D[13:0]:
+                                                          13
+
+                                                           D  i  2          i
+
+
+                                                     = i 0                          360
+                                                               16384
+      Mg[3:0] Magnetic Field Status Truth Table:
+
+       Mg[1:0]                Status                       Mg[2]                          Status                         Mg[3]            Status
+            0                 Normal
+                                                                0                         Normal                          0              Normal
+            1      Magnetic Field is too Strong
+            2      Magnetic Field is too Weak                                       Push Button is
+                                                                1                                                         1         Loss of Track
+            3                     -                                                      Detected
+
+
+
+        CRC Data Range: D[13:0] and Mg[3:0] total 18 bit, D[13] is the MSB, Mg[0] is the LSB
+        CRC polynomials: X6+X+1, MSB steam in first.
+
+
+
+
+www.magntek.com.cn | Magnetic Tech Makes Magic Change                     24                                                     Rev 0.1       2020.03
+      MT6701
+      Hall Based Angle Position Encoder Sensor
+
+       6.8 Pushbutton Output
+        The MT6701 implements a pushbutton detection function through a dynamic and relative
+        measurement of the orthogonal magnetic field strength. This pushbutton detection function
+        drives the PUSH output pin high when the MT6701 detects a fast (which is less than the time
+        defined by‘PUSH_DIFF_DLY’) increase of the magnetic field (which is larger than the
+        percentage defined by‘PUSH_THRD’). After a fast decrease of the magnetic field, the
+        PUSH output is driven low.
+
+          Magnetic Field
+
+          Push
+         Pressed
+
+          Push
+        Threshold
+                     PUSH_THRD
+          Push
+        Released
+                                         PUSH_TIME_OUT
+
+
+
+                               PUSH_DIFF_DLY       PUSH_DIFF_DLY
+
+               0°
+                                                                        Time
+               Push
+
+
+
+
+                                                  Figure 27: Pushbutton Function
+
+           PUSH_THRD Register (EEPROM)
+                    Reg. PUSH_THRD                                 Change Percentage
+                           0                                                   +44%
+                           1                                                   +50%
+                           2                                                   +38%
+                           3                                                   +31%
+
+           PUSH_DIFF_DLY Register (EEPROM)
+               Reg. PUSH_DIFF_DLY                                       Time (Second)
+                           0                                                   0.5
+                           1                                                   0.25
+
+            PUSH_TIME_OUT Register (EEPROM)
+               Reg. PUSH_TIME_OUT                                        Time (Second)
+                           0                                                    8
+                           1                                                    16
+                           2                                                    4
+                           3                                                    2
+
+
+www.magntek.com.cn | Magnetic Tech Makes Magic Change              25                    Rev 0.1   2020.03
+      MT6701
+      Hall Based Angle Position Encoder Sensor
+
+       7. Mechanical Angle Direction
+
+                                                        Top View
+                                  0 degree                                      90 degree
+
+                             8      7    6     5                       8         7       6       5
+                                         N
+
+
+
+
+                                                                                N
+                                   S
+
+
+
+
+                                                                                     S
+                             1      2    3     4                       1         2       3       4
+
+
+                                 180 degree                                     270 degree
+
+                             8      7    6     5                       8         7       6       5
+
+                                                                                 S
+                                         S
+
+
+
+
+                                                                                         N
+                                    N
+
+
+
+
+                             1      2    3     4                       1         2       3       4
+
+
+
+                                                        Top View                90 degree
+                                   0 degree
+                             16     15   14   13                           16     15     14      13
+
+                         1                         12              1                                  12
+                                                                                  S
+
+
+
+
+                         2                                         2                                  11
+                                         S
+
+
+
+
+                                                   11
+                                                                                         N
+                                    N
+
+
+
+
+                         3                         10              3                                  10
+
+
+                         4                         9               4                                  9
+
+                             5      6    7     8                           5         6       7   8
+
+
+
+                                  180 degree                                    270 degree
+                             16     15   14   13                       16         15     14      13
+
+                        1                          12              1                                  12
+
+
+                        2                          11              2                                  11
+                                         N
+
+
+
+
+                                                                                N
+
+
+
+
+                        3                          10              3                                  10
+                                  S
+
+
+
+
+                                                                                         S
+
+
+
+
+                        4                          9               4                                  9
+
+                             5      6    7     8                           5         6   7       8
+
+
+
+
+www.magntek.com.cn | Magnetic Tech Makes Magic Change        26                                            Rev 0.1   2020.03
+      MT6701
+      Hall Based Angle Position Encoder Sensor
+
+
+       8. Package Information
+       8.1 SOP-8 Package
+
+
+
+                                                                                             Z
+
+
+
+
+                                 Dimensions in Millimeters                 Dimensions in Inches
+                 Symbol
+                                    Min.                Max.         Min.                        Max
+                    A              1.450                1.750        0.057                   0.069
+                    A1             0.100                0.250        0.004                   0.010
+                    A2             1.350                1.550        0.053                   0.061
+                     b             0.330                0.510        0.013                   0.020
+                     c             0.170                0.250        0.007                   0.010
+                    D              4.700                5.100        0.185                   0.201
+                     E             5.800                6.200        0.228                   0.244
+                    E1             3.800                4.000        0.150                   0.157
+                     e                     1.270(BSC)                           0.050(BSC)
+                     L             0.400                1.270        0.016                   0.050
+                     θ               0˚                  8˚           0˚                         8˚
+                     Z              0.42                0.62         0.016                   0.024
+
+
+
+www.magntek.com.cn | Magnetic Tech Makes Magic Change           27                               Rev 0.1   2020.03
+      MT6701
+      Hall Based Angle Position Encoder Sensor
+
+        8.2 QFN-16 Package
+
+
+
+
+                                              Z
+
+
+
+                                       Dimensions in Millimeters       Dimensions in Inches
+                      Symbol
+                                          Min.               Max.    Min.                Max.
+                         A                0.700              0.800   0.028               0.031
+                        A1                0.000              0.050   0.000               0.002
+                        A3                        0.203REF                    0.008REF
+                         D                2.900              3.100   0.114               0.122
+                         E                2.900              3.100   0.114               0.122
+                        D1                1.600              1.800   0.063               0.071
+                        E1                1.600              1.800   0.063               0.071
+                         k                        0.275REF                    0.011REF
+                         b                0.180              0.300    0.007               0.012
+                         e                        0.500REF                    0.020REF
+                         L                0.300              0.500    0.012               0.020
+                         Z                0.420              0.620    0.016               0.024
+
+
+
+
+www.magntek.com.cn | Magnetic Tech Makes Magic Change         28                            Rev 0.1   2020.03
+      MT6701
+      Hall Based Angle Position Encoder Sensor
+
+
+        9. Copy Rights and Disclaimer
+        1. This document may not be reproduced or duplicated, in any form, in whole or in
+           part    without prior written consent of MagnTek . Copyrights © 2020, MagnTek
+           Incorporated.
+
+
+        2. MagnTek reserves the right to make changes to the information published in this
+           document at anytime without notice.
+
+
+        3. MagnTek’s products are limited for use in normal commercial applications.
+           MagnTek’s products are not to be used in any device or system, including but not
+           limited to medical life support equipment and system.
+
+
+        For the latest version of this document, please visit our website: www.magntek.com.cn
+
+
+
+
+www.magntek.com.cn | Magnetic Tech Makes Magic Change   29                       Rev 0.1   2020.03
+      MT6701
+      Hall Based Angle Position Encoder Sensor
+
+
+        10. Revision History
+
+         Revision Number                 Date                             Comments
+                 0.1                   2020.03          Initial Release
+
+
+
+
+www.magntek.com.cn | Magnetic Tech Makes Magic Change     30                         Rev 0.1   2020.03
+
