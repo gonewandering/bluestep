@@ -1,0 +1,70 @@
+cover 42.3 x 42.3 mm, motor 42.3 mm: flush sides
+back face at z = 15.2 mm behind the motor (anchors at 15.2)
+overall length 55.2 mm without the shaft, was 40.0
+board underside at z = 6.0, top at 7.6, lid underside at 14.0
+anchor style 'round': M3 stud 47.7 mm long + round M3 standoff 4.5 x 6 mm, flush in the cover
+motor cable: PHR-6 to PHR-4, 51 mm leads, looping 15.3 mm out from the motor's side
+
+PASS cover is flush with the motor sides (overhang +0.00 mm per side)
+PASS magnet to MT6701 air gap 1.50 mm (0.5 to 2.0)
+PASS round standoffs end flush with the back face
+PASS cover floor under each standoff 1.60 mm, clamped between standoff and board
+PASS print around each standoff: 3.20 mm to the sides, 2.71 to the corner face, 1.85 to the inside
+PASS thread left in each standoff for an anchor screw: 3.0 mm
+PASS standoff bears on 6.8 mm2 of the cover: tighten snug, not hard (15 MPa at 100 N)
+PASS USB pocket leaves 1.37 mm of wall under the lid
+PASS USB collar clear of the corner blocks
+PASS cable overmold stops 0.28 mm in front of the socket mouth, so the plug seats fully
+PASS pocket takes an overmold up to 6.5 mm thick
+PASS motor socket sits within the rear end cap (z -8.8 to -4.0)
+PASS motor plug stays below the cover's skirt
+PASS motor cable: 51 mm leads loop 15.3 mm out from the motor's side (shortest lead that makes the bend: 33 mm, 6.2 mm out)
+
+26 modelled solids, 196 solids in the board file
+  Stepper (17HS4401S)  Rear end cap                 vol   14993.9 mm3  x[-21.15, 21.15] y[-21.15, 21.15] z[ -9.00,  0.00]  valid=True
+  Stepper (17HS4401S)  Stator                       vol   36726.3 mm3  x[-20.95, 20.95] y[-20.95, 20.95] z[-31.00, -9.00]  valid=True
+  Stepper (17HS4401S)  Front end cap                vol   16043.7 mm3  x[-21.15, 21.15] y[-21.15, 21.15] z[-42.00,-31.00]  valid=True
+  Stepper (17HS4401S)  Shaft                        vol    1246.0 mm3  x[ -2.50,  2.50] y[ -2.50,  2.50] z[-64.00,  0.50]  valid=True
+  Stepper (17HS4401S)  Socket (6-pin JST PH)        vol     400.3 mm3  x[ -6.95,  6.95] y[-22.15,-16.15] z[ -8.80, -4.00]  valid=True
+  Encoder magnet       Magnet 8 x 2.5               vol     125.7 mm3  x[ -4.00,  4.00] y[ -4.00,  4.00] z[  0.50,  3.00]  valid=True
+  PCB                  C10 47uF (EEH-ZA, 5.8 mm)    vol     204.3 mm3  x[-10.80, -4.20] y[ -9.50, -2.90] z[  7.60, 13.40]  valid=True
+  Cover                Cover                        vol    5138.7 mm3  x[-21.15, 21.15] y[-21.15, 21.15] z[  0.30, 15.20]  valid=True
+  Spacers              Spacer 1                     vol     118.3 mm3  x[ 12.50, 18.50] y[ 12.50, 18.50] z[  0.00,  6.00]  valid=True
+  Spacers              Spacer 2                     vol     118.3 mm3  x[-18.50,-12.50] y[ 12.50, 18.50] z[  0.00,  6.00]  valid=True
+  Spacers              Spacer 3                     vol     118.3 mm3  x[-18.50,-12.50] y[-18.50,-12.50] z[  0.00,  6.00]  valid=True
+  Spacers              Spacer 4                     vol     118.3 mm3  x[ 12.50, 18.50] y[-18.50,-12.50] z[  0.00,  6.00]  valid=True
+  Fasteners            M3 stud 1                    vol     315.1 mm3  x[ 14.05, 16.95] y[ 14.05, 16.95] z[-35.50, 12.20]  valid=True
+  Fasteners            M3 round standoff 1 (anchor) vol      53.0 mm3  x[ 13.25, 17.75] y[ 13.25, 17.75] z[  9.20, 15.20]  valid=True
+  Fasteners            M3 stud 2                    vol     315.1 mm3  x[-16.95,-14.05] y[ 14.05, 16.95] z[-35.50, 12.20]  valid=True
+  Fasteners            M3 round standoff 2 (anchor) vol      53.0 mm3  x[-17.75,-13.25] y[ 13.25, 17.75] z[  9.20, 15.20]  valid=True
+  Fasteners            M3 stud 3                    vol     315.1 mm3  x[-16.95,-14.05] y[-16.95,-14.05] z[-35.50, 12.20]  valid=True
+  Fasteners            M3 round standoff 3 (anchor) vol      53.0 mm3  x[-17.75,-13.25] y[-17.75,-13.25] z[  9.20, 15.20]  valid=True
+  Fasteners            M3 stud 4                    vol     315.1 mm3  x[ 14.05, 16.95] y[-16.95,-14.05] z[-35.50, 12.20]  valid=True
+  Fasteners            M3 round standoff 4 (anchor) vol      53.0 mm3  x[ 13.25, 17.75] y[-17.75,-13.25] z[  9.20, 15.20]  valid=True
+  Motor cable          Plug at J3 (PHR-4)           vol      84.9 mm3  x[ -3.45,  6.45] y[-21.20,-19.25] z[  8.30, 12.70]  valid=True
+  Motor cable          Plug at motor (PHR-6)        vol     121.1 mm3  x[ -6.90,  6.90] y[-24.15,-22.20] z[ -8.65, -4.15]  valid=True
+  Motor cable          Lead 1                       vol      67.2 mm3  x[ -5.73, -0.77] y[-36.42,-21.00] z[ -7.10, 11.20]  valid=True
+  Motor cable          Lead 2                       vol      66.8 mm3  x[ -1.72,  1.22] y[-36.42,-21.00] z[ -7.10, 11.20]  valid=True
+  Motor cable          Lead 3                       vol      66.8 mm3  x[  0.28,  3.22] y[-36.42,-21.00] z[ -7.10, 11.20]  valid=True
+  Motor cable          Lead 4                       vol      66.7 mm3  x[  3.79,  5.71] y[-36.42,-21.00] z[ -7.10, 11.20]  valid=True
+
+Overlaps (mm3):
+  none
+
+Gaps from the cover to its neighbours (mm, the 14 smallest):
+   0.000  Fasteners / M3 round standoff 1 (anchor)
+   0.000  Fasteners / M3 round standoff 2 (anchor)
+   0.000  Fasteners / M3 round standoff 3 (anchor)
+   0.000  Fasteners / M3 round standoff 4 (anchor)
+   0.090  PCB / bt-step_board_PCB
+   0.250  PCB / CONN-SMD_SR1.00-WS-3P
+   0.250  PCB / USB-C_SMD-TYPE-C-31-M-027
+   0.250  PCB / USB-C_SMD-TYPE-C-31-M-12
+   0.250  Fasteners / M3 stud 1
+   0.250  Fasteners / M3 stud 2
+   0.250  Fasteners / M3 stud 3
+   0.250  Fasteners / M3 stud 4
+   0.300  Stepper (17HS4401S) / Rear end cap
+   0.318  PCB / R_0402_1005Metric002
+
+Cover: 42.3 x 42.3 x 14.9 mm, 5.14 cm3 (about 5.5 g in ASA), one solid: True

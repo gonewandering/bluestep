@@ -1,0 +1,13 @@
+{
+	"autodeskProduct":	"Fusion360",
+	"type":	"script",
+	"id":	"185d96f2-3087-4aab-b25c-9c1aa961d16c",
+	"author":	"",
+	"description":	{
+		"":	"Builds the BT-Step model: stepper, board, rear cover, spacers and fasteners as separate components"
+	},
+	"version":	"0.2",
+	"runOnStartup":	false,
+	"supportedOS":	"windows|mac",
+	"editEnabled":	true
+}

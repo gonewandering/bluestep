@@ -1,0 +1,34 @@
+2026-11-25 14:17:41  BT-Step Fusion build
+cover 42.3 x 42.3 mm, motor 42.3 mm: flush sides
+back face at z = 15.2 mm behind the motor (anchors at 15.2)
+overall length 55.2 mm without the shaft, was 40.0
+board underside at z = 6.0, top at 7.6, lid underside at 14.0
+anchor style 'round': M3 stud 47.7 mm long + round M3 standoff 4.5 x 6 mm, flush in the cover
+motor cable: PHR-6 to PHR-4, 51 mm leads, looping 15.3 mm out from the motor's side
+PASS cover is flush with the motor sides (overhang +0.00 mm per side)
+PASS magnet to MT6701 air gap 1.50 mm (0.5 to 2.0)
+PASS round standoffs end flush with the back face
+PASS cover floor under each standoff 1.60 mm, clamped between standoff and board
+PASS print around each standoff: 3.20 mm to the sides, 2.71 to the corner face, 1.85 to the inside
+PASS thread left in each standoff for an anchor screw: 3.0 mm
+PASS standoff bears on 6.8 mm2 of the cover: tighten snug, not hard (15 MPa at 100 N)
+PASS USB pocket leaves 1.37 mm of wall under the lid
+PASS USB collar clear of the corner blocks
+PASS cable overmold stops 0.28 mm in front of the socket mouth, so the plug seats fully
+PASS pocket takes an overmold up to 6.5 mm thick
+PASS motor socket sits within the rear end cap (z -8.8 to -4.0)
+PASS motor plug stays below the cover's skirt
+PASS motor cable: 51 mm leads loop 15.3 mm out from the motor's side (shortest lead that makes the bend: 33 mm, 6.2 mm out)
+26 bodies in 7 components, 0.2 s
+board STEP imported: 1 occurrence(s), 2.7 s
+interference check: 15 raw result(s), 0 between different components
+picture 1_back_three_quarter ok
+picture 2_cover_off ok
+picture 3_back_face ok
+picture 4_cover_inside ok
+picture 5_other_side ok
+wrote bt-step_cover.stl
+wrote bt-step_spacer_x4.stl
+wrote bt-step_assembly.step
+wrote bt-step_assembly.f3d
+STATUS OK
